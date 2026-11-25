@@ -1,10 +1,10 @@
 # German Jewish Bible Commentary
 
-<p align="center">
-  <img src="portraits/philippson.jpg" alt="Ludwig Philippson" height="160">
-  <img src="portraits/herxheimer.jpg" alt="Salomon Herxheimer" height="160">
-  <img src="portraits/zunz.jpg" alt="Leopold Zunz" height="160">
-</p>
+<table>
+  <tr><td align="center"><img src="portraits/philippson.jpg" alt="Ludwig Philippson" height="140"><br>Ludwig Philippson</td><td align="center"><img src="portraits/herxheimer.jpg" alt="Salomon Herxheimer" height="140"><br>Salomon Herxheimer</td><td align="center"><img src="portraits/zunz.jpg" alt="Leopold Zunz" height="140"><br>Leopold Zunz</td><td align="center"><img src="portraits/mendelssohn.jpg" alt="Moses Mendelssohn" height="140"><br>Moses Mendelssohn</td></tr>
+  <tr><td align="center"><img src="portraits/samson_raphael_hirsch.jpg" alt="Samson Raphael Hirsch" height="140"><br>Samson Raphael Hirsch</td><td align="center"><img src="portraits/julius_hirsch.jpg" alt="Julius Hirsch" height="140"><br>Julius Hirsch</td><td align="center"><img src="portraits/joseph_breuer.jpg" alt="Joseph Breuer" height="140"><br>Joseph Breuer</td><td align="center"><img src="portraits/raphael_breuer.jpg" alt="Raphael Breuer" height="140"><br>Raphael Breuer</td></tr>
+  <tr><td align="center"><img src="portraits/wolf.jpg" alt="Benedikt Pinchas Wolf" height="140"><br>Benedikt Pinchas Wolf</td><td align="center"><img src="portraits/goldschmidt.jpg" alt="Lazarus Goldschmidt" height="140"><br>Lazarus Goldschmidt</td><td align="center"><img src="portraits/hoffmann.jpg" alt="David Zvi Hoffmann" height="140"><br>David Zvi Hoffmann</td><td align="center"><img src="portraits/bamberger.jpg" alt="Selig Pinchas Bamberger" height="140"><br>Selig Pinchas Bamberger</td></tr>
+</table>
 
 [English](README.md) · **Deutsch**
 
@@ -77,4 +77,4 @@ Der Safran-Export akzeptiert ausschließlich getrackte öffentliche Quellen und 
 
 Die ursprünglichen Angaben bleiben erhalten: 58 Textdateien sind als Public Domain gekennzeichnet, 3 als `unknown`; bei 204 fehlt ein Lizenzfeld. Neue redaktionelle Aufbereitung und Dokumentation stehen unter CC BY 4.0, Skripte unter MIT. Diese Angaben ersetzen keine bestehenden Rechte an den Quellen. Einzelheiten stehen in [LICENSE.md](LICENSE.md).
 
-Bitte [CITATION.cff](CITATION.cff) verwenden und den benutzten Commit oder die veröffentlichte Version nennen. Neben dem Herausgeber der Sammlung sind die ursprünglichen Übersetzer und Ausgaben zu würdigen. Die erste Veröffentlichung ist Version **1.0.0**. Eine DOI wird ergänzt, sobald die Archivierung bestätigt ist.
+Bitte [CITATION.cff](CITATION.cff) verwenden und den benutzten Commit oder die veröffentlichte Version nennen. Neben dem Herausgeber der Sammlung sind die ursprünglichen Übersetzer und Ausgaben zu würdigen. Die erste Veröffentlichung ist Version **1.0.0**. Archivierte Version: [10.5281/zenodo.24532254](https://doi.org/10.5281/zenodo.24532254).

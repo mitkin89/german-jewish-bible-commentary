@@ -1,10 +1,10 @@
 # German Jewish Bible Commentary
 
-<p align="center">
-  <img src="portraits/philippson.jpg" alt="Ludwig Philippson" height="160">
-  <img src="portraits/herxheimer.jpg" alt="Salomon Herxheimer" height="160">
-  <img src="portraits/zunz.jpg" alt="Leopold Zunz" height="160">
-</p>
+<table>
+  <tr><td align="center"><img src="portraits/philippson.jpg" alt="Ludwig Philippson" height="140"><br>Ludwig Philippson</td><td align="center"><img src="portraits/herxheimer.jpg" alt="Salomon Herxheimer" height="140"><br>Salomon Herxheimer</td><td align="center"><img src="portraits/zunz.jpg" alt="Leopold Zunz" height="140"><br>Leopold Zunz</td><td align="center"><img src="portraits/mendelssohn.jpg" alt="Moses Mendelssohn" height="140"><br>Moses Mendelssohn</td></tr>
+  <tr><td align="center"><img src="portraits/samson_raphael_hirsch.jpg" alt="Samson Raphael Hirsch" height="140"><br>Samson Raphael Hirsch</td><td align="center"><img src="portraits/julius_hirsch.jpg" alt="Julius Hirsch" height="140"><br>Julius Hirsch</td><td align="center"><img src="portraits/joseph_breuer.jpg" alt="Joseph Breuer" height="140"><br>Joseph Breuer</td><td align="center"><img src="portraits/raphael_breuer.jpg" alt="Raphael Breuer" height="140"><br>Raphael Breuer</td></tr>
+  <tr><td align="center"><img src="portraits/wolf.jpg" alt="Benedikt Pinchas Wolf" height="140"><br>Benedikt Pinchas Wolf</td><td align="center"><img src="portraits/goldschmidt.jpg" alt="Lazarus Goldschmidt" height="140"><br>Lazarus Goldschmidt</td><td align="center"><img src="portraits/hoffmann.jpg" alt="David Zvi Hoffmann" height="140"><br>David Zvi Hoffmann</td><td align="center"><img src="portraits/bamberger.jpg" alt="Selig Pinchas Bamberger" height="140"><br>Selig Pinchas Bamberger</td></tr>
+</table>
 
 **English** · [Deutsch](README.de.md)
 
@@ -24,7 +24,7 @@ Talmud, Mishnah, Midrash, Mishneh Torah and historical works are outside this re
 | `interlinear/` | 120 series/book files in nine German alignment series |
 | `base/` | Hebrew OSHB/Westminster word sequences for the 39 aligned biblical books |
 | Embedded illustrations | All 507 original image occurrences retained inside text JSON |
-| `portraits/` | 12 unchanged portraits and source matching metadata |
+| `portraits/` | 12 portraits and source matching metadata |
 | `references/` | 150 existing TSV reference files; not the full texts of linked works |
 | `outlines/` | 39 existing outlines |
 | `editorial/` | Audit reports, recorded corrections, source checks and retained-reading decisions |
@@ -77,4 +77,4 @@ The Safran export accepts only tracked public source files and rejects modified 
 
 Original notices are preserved: 58 files are marked Public Domain, 3 `unknown`, and 204 have no source license field. New editorial preparation and documentation are CC BY 4.0; scripts are MIT. These terms do not replace underlying source-specific rights. See [LICENSE.md](LICENSE.md).
 
-Use [CITATION.cff](CITATION.cff) and cite the commit or released version used. Credit the original translators and editions as well as the collection editor. The first release is version **1.0.0**. A DOI will be added once archival registration is confirmed.
+Use [CITATION.cff](CITATION.cff) and cite the commit or released version used. Credit the original translators and editions as well as the collection editor. The first release is version **1.0.0**. Archived release: [10.5281/zenodo.24532254](https://doi.org/10.5281/zenodo.24532254).
