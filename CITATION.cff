@@ -10,3 +10,5 @@ url: "https://github.com/mitkin89/german-jewish-bible-commentary"
 license: CC-BY-4.0
 keywords: [Hebrew Bible, German, Jewish studies, Bible commentary, interlinear, text alignment, Safran]
 abstract: "A reproducible snapshot of 264 public German Safran text files plus the German Sefaria edition of Rashi on Genesis, historical translations and commentaries, nine German interlinear series, preserved illustrations, reference links, outlines and editorial correction records. Source-specific rights remain documented separately in LICENSE.md and the catalog."
+version: "1.0.0"
+date-released: 2026-11-25

@@ -77,4 +77,4 @@ Der Safran-Export akzeptiert ausschließlich getrackte öffentliche Quellen und 
 
 Die ursprünglichen Angaben bleiben erhalten: 58 Textdateien sind als Public Domain gekennzeichnet, 3 als `unknown`; bei 204 fehlt ein Lizenzfeld. Neue redaktionelle Aufbereitung und Dokumentation stehen unter CC BY 4.0, Skripte unter MIT. Diese Angaben ersetzen keine bestehenden Rechte an den Quellen. Einzelheiten stehen in [LICENSE.md](LICENSE.md).
 
-Bitte [CITATION.cff](CITATION.cff) verwenden und den benutzten Commit oder die veröffentlichte Version nennen. Neben dem Herausgeber der Sammlung sind die ursprünglichen Übersetzer und Ausgaben zu würdigen. Vor der Einrichtung einer Veröffentlichung werden keine Version und keine DOI behauptet.
+Bitte [CITATION.cff](CITATION.cff) verwenden und den benutzten Commit oder die veröffentlichte Version nennen. Neben dem Herausgeber der Sammlung sind die ursprünglichen Übersetzer und Ausgaben zu würdigen. Die erste Veröffentlichung ist Version **1.0.0**. Eine DOI wird ergänzt, sobald die Archivierung bestätigt ist.

@@ -77,4 +77,4 @@ The Safran export accepts only tracked public source files and rejects modified 
 
 Original notices are preserved: 58 files are marked Public Domain, 3 `unknown`, and 204 have no source license field. New editorial preparation and documentation are CC BY 4.0; scripts are MIT. These terms do not replace underlying source-specific rights. See [LICENSE.md](LICENSE.md).
 
-Use [CITATION.cff](CITATION.cff) and cite the commit or released version used. Credit the original translators and editions as well as the collection editor. No version or DOI is asserted before a release has been registered.
+Use [CITATION.cff](CITATION.cff) and cite the commit or released version used. Credit the original translators and editions as well as the collection editor. The first release is version **1.0.0**. A DOI will be added once archival registration is confirmed.
