@@ -1,0 +1,32 @@
+{
+  "title": "German Jewish Bible Commentary: German texts, commentaries and interlinear alignments from Safran",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Itkin, Igor Mendel"
+    }
+  ],
+  "description": "German Jewish Bible translations and Bible commentaries: 264 public Safran text files and the German Bamberger edition of Rashi on Genesis from Sefaria, edited by Igor Itkin. Includes nine German interlinear series, preserved illustrations, source metadata and documented editorial corrections. Raschi covers all five Torah books; the available Hertz commentaries cover Exodus, Numbers and Deuteronomy. Source-specific rights are retained; CC BY 4.0 applies to new editorial preparation. See LICENSE.md.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Hebrew Bible",
+    "German translations",
+    "Jewish studies",
+    "Bible commentary",
+    "interlinear alignment",
+    "Safran"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mitkin89/Safran/tree/47c3a2fd1aac61c3c53b9f9e4c9b1d7a8f30b198",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Rishonim%20on%20Tanakh/Rashi/Torah/Rashi%20on%20Genesis/English/Raschis%20Pentateuchkommentar%2C%20trans.%20Rabb.%20Dr.%20Selig%20Bamberger%2C%20Hamburg%2C%201922.%20Edited%20by%20Igor%20Itkin%20%5Bde%5D.json",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open"
+}

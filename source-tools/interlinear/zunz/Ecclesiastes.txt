@@ -1,0 +1,222 @@
+1:1	1:Worte | 2:des Kohelet, | 3:Sohnes | 4:Dawid, | 5:Königs | 6:in Jeruschalajim.
+1:2	1:Eitelkeit | 2:der Eitelkeiten! | 3:sprach | 4:Kohelet, | 5:Eitelkeit | 6:der Eitelkeiten, | 7:Alles | 8:ist eitel.
+1:3	1:Was ist | 3:des Menschen | 2:Gewinn | 4:bei all | 5:seiner Mühe, | 6:womit er sich müht | 7:unter | 8:der Sonne?
+1:4	1:Ein Geschlecht | 2:geht | 3:und ein Geschlecht | 4:kommt, | 5:und die Erde | 7:bleibt | 6:ewiglich.
+1:5	1:Und aufgeht | 2:die Sonne, | 3:und untergeht | 4:die Sonne, | 5:und | 7:keucht | 5,6:ihrer Stätte zu, | 10:wo | 9:sie | 8:wieder aufgeht.
+1:6	1:Es geht | 2:nach | 3:Süden | 4:und kreiset | 5:nach | 6:Norden, | 7,8:im Kreise stets | 9:geht | 10:der Wind, | 11:und zu | 12:seinen Kreisen | 13:kehrt | 14:der Wind | 13:zurück.
+1:7	1:All | 2:die Flüsse | 3:gehen | 4,5:ins Meer, | 6:und doch wird das Meer | 7:nicht | 8:voll; | 9:an | 10:den Ort, | 11:wohin die Flüsse | 12:gehen, | 13:dorthin | 15:werden | 14:sie | 15:ferner | 16:gehen.
+1:8	1:All | 2:die | 3:treibenden | 2:Dinge | 5:vermag | 4,6:kein Mensch | 7:auszusprechen; | 10:das Auge | 9:wird | 8:nicht | 9:satt | 11:vom Sehen, | 12:und | 14:das Ohr | 12:nicht | 13:voll | 15:vom Hören.
+1:9	1:Was | 2:gewesen ist, | 3:dasselbe | 4:wird seyn, | 5:und was | 6:geschehen ist, | 7:dasselbe | 8:wird geschehen, | 9,10:und nichts | 11:Neues | 9:giebt es | 12:unter | 13:der Sonne.
+1:10	1:Ist | 2:ein Ding, | 3:von dem man spricht: | 4:Schau, | 5:das | 7:ist | 6:neu! | -:— | 8:längst | 9:war es | 10:in den Zeiten, | 11:die | 13:vor uns | 12:gewesen.
+1:11	2:Man denkt | -:(nur) | 1:nicht | 3:an das Frühere, | 4:und auch | 5:an das Spätere, | 6:das seyn wird, | 8,9:wird man | 7:nicht | 10:denken | 11:bei dem, | 12:was | 13:noch später | 12:seyn wird.
+1:12	1:Ich, | 2:Kohelet, | 3:war | 4:König | 5:über | 6:Jisraél | 7:in Jeruschalajim.
+1:13	1:Und ich richtete | 2,3:meinen Sinn | 1:darauf, | 4:zu forschen | 5:und nachzuspüren | 6:durch die Weisheit | 7,8:allem, | 9:was | 10:geschieht | 11:unter | 12:dem Himmel; | -:— | 15:ein leidiger | 14:Drang | 13:ist das, | -:den | 17:Gott | 18,19:den Menschenkindern | 16:gegeben, | 20:sich | 21:damit | 20:zu quälen. | -:—
+1:14	1:Betrachtete ich | -:(nun) | 2,3:alles | 4:Geschehene, | 5:was | 6:unter | 7:der Sonne | 5:geschieht, | 8:siehe, da war | 9:alles | 10:eitel, | 11:und Haschen | 12:nach Wind.
+1:15	1:Krummes | 3:kann | 2:nicht | 4:gerade werden, | 5:und das Fehlende | 7:kann | 6:nicht | 8:mitgezählt werden.
+1:16	2:Ich | 1:redete | 3:mit | 4:meinem Herzen | 5:also: | 7:Siehe, | 6:ich habe | 8:größere | 9:und mehr | 10:Weisheit | 8:erlangt, | 11:als | 12:Alle, | 13:die | 15:vor mir | 14:waren | 16:über | 17:Jeruschalajim, | 18:und mein Herz | 19:hat geschauet | 20:viel | 21:Weisheit | 22:und Einsicht.
+1:17	1:Und ich richtete | 2:meinen Sinn | 1:darauf, | 4:Weisheit | 3:zu erkennen, | 6:und Thorheit | 7:und Unverstand | 5:zu erkennen, | -:(und) | 8:ich erkannte, | 9:daß auch | 10:das | 12:ein Haschen | 13:nach Wind | 11:ist.
+1:18	1:Denn | 2:bei viel | 3:Weisheit | 4:ist viel | 5:Gram, | 6:und wer | 7:Kenntniß | 6:mehrt, | 8:mehrt | 9:Weh.
+2:1	1:Da sprach | 2:ich | 3:in meinem Herzen: | 4,5:Auf denn, | 6:ich will es versuchen | 7:mit der Freude | 8:und mit dem Genuß | 9:des Guten; | 10:und siehe, | 11:auch | 12:das war | 13:Eitelkeit.
+2:2	1:Zu dem Lachen | 2:sprach ich: | 3:Toll! | 4:und zu der Freude: | 5:Was | 7:schafft | 6:die!
+2:3	1:Ich ersah | 2:in meinem Herzen, | 4:durch Wein | 3:zu strecken | 5,6:meinen Leib, | 7:und indem mein Herz | 8:es veranstaltete | 9:mit Weisheit, | 10:festzuhalten | 11:die Thorheit, | 12:bis | 13:daß | 14:ich sähe, | 15:was wohl | 17:gut | 16:ist | 18,19:den Menschenkindern, | 20:das | 21:sie thun könnten | 22:unter | 23:dem Himmel, | 24:die zählligen | 25:Tage | 26:ihres Lebens.
+2:4	1:Ich machte große | 2:Werke; | 3:ich bauete | 4:mir | 5:Häuser; | 6:pflanzte | 7:mir | 8:Weinberge;
+2:5	1:Machte | 2:mir | 3:Gärten | 4:und Lustgehege, | 5:und pflanzte | 6:darin | 8:allerlei | 7,9:Fruchtbäume;
+2:6	1:Ich machte | 2:mir | 3,4:Wasserteiche, | 5:zu bewässern | 6:daraus | 7:einen Wald, | 9:in Bäumen | 8:aufsprießend.
+2:7	1:Ich kaufte | 2:Knechte | 3:und Mägde, | 4,5:und Hausgeborne, | 6:hatte | 7:ich, | 8:auch | 9:Heerden | 10:von Rindern | 11:und Schafen | 13:hatte | 14:ich | 12:mehr, | 15:denn Alle, | 16:die | 17:vor mir | 16:waren | 18:in Jeruschalajim.
+2:8	1:Ich sammelte | 2:mir | 3:auch | 4:Silber | 5:und Gold | 6:und Auserlesenes | 7:der Könige | 8:und Länder; | 9:ich schaffte | 10:mir | 11:Sänger | 12:und Sängerinnen | 13:und — die Wollust | 14,15:der Menschenkinder | -:— | 16:Sklavinnen | 17:in Menge.
+2:9	1:Und ich schaffte Größeres | 2:und mehr, | 3:denn Alle, | 4:die | 5:vor mir | 6:in Jeruschalajim | 4:waren; | 7:überdies | 9:verblieb | 10:mir | 8:meine Weisheit.
+2:10	1,5:Und nichts, | 2:was | 4:meine Augen | 3:verlangten, | 6:entzog ich | 7:ihnen, | 9:ich versagte | 10,11:meinem Herzen | 8,12:keine | 13:Freude; | 14:denn | 15:daß mein Herz | 16:sich freue | 17:all | 18:meiner Mühen, | 19:eben das | 20:war | 21:mein Antheil | 22:an all | 23:meiner Mühe.
+2:11	1:Aber wandte | 2:ich | 1:mich | 3:zu all | 4:meinen Werken, | 5:die | 6:meine Hände | 5:gemacht, | 7:und zu dem Mühevollen, | 8,9:womit ich mich gemühet, | 10:siehe | 11:alles | 12:war Eitelkeit | 13:und Haschen | 14:nach Wind, | 15:und kein | 16:Gewinn | 17:unter | 18:der Sonne.
+2:12	1,2:Und ich wandte mich, | 3:zu beschauen | 4:Weisheit | 5:und Thorheit | 6:und Unverstand | -:— | 7:denn | 8:was vermag | 9:ein Mensch, | 10:der | 11:nach | 12:dem Könige | 10:kommt? | 13,14:Das, was | 16:sie | 15:längst | 16:gethan.
+2:13	1:Und | 2:ich | 1:sah, | 3:daß | 5:die Weisheit | 4:einen Vorzug hat | 6:vor | 7:der Thorheit, | 8:wie | 9:das Licht | 8:einen Vorzug hat | 10:vor | 11:der Finsterniß.
+2:14	1:Der Weise hat | 2:seine Augen | 3:im Kopfe; | 4:und der Thor | 6:wandelt | 5:im Finstern. | 7,9:Aber ich erkannte | 8:denn auch, | 10:daß | 11:Ein | 10:Geschick | 13,14:sie alle | 12:trifft.
+2:15	1:Da dachte | 2:ich | 3:in meinem Herzen: | 4:Das Geschick | 5:des Thoren | 8:wird | 6:auch | 7:mich | 8:treffen, | 9:und wozu | 10:bin | 11:ich | 12:denn | 13:weiser | 10:gewesen? | 14:Und ich sprach | 15:in meinem Herzen, | 16:daß auch | 17:das | 18:Eitelkeit sei.
+2:16	1:Denn | 3:man denkt | 4:an den Weisen, | 5:wie an | 6:den Thoren, | 2:nicht | 7:ewig, | 8:da das vorlängst Gewesene | 9:in den | 10:kommenden | 9:Tagen | 11:alles | 12:vergessen ist; | 13:wie | 14:stirbt doch | 15:der Weise | 16:mit | 17:dem Thoren!
+2:17	1:Und ich haßte | 2,3:das Leben, | 4:denn | 6:mir | 5:mißfiel | 7:das, | 8:was | 9:unter | 10:der Sonne | 8:geschieht, | 11:da | 12:alles | 13:Eitelkeit | 14:und Haschen | 15:nach Wind ist.
+2:18	1:Und | 2:ich | 1:haßte auch | 3,4:all | 5:mein Mühen, | 6:womit ich | 7:mich gemühet | 8:unter | 9:der Sonne, | 10:daß ich es lassen soll | 11:einem Menschen, | 12:der | 13:nach mir | 12:seyn wird, | -:—
+2:19	1:Und wer | 2:weiß, | 4:ob er | 3:ein Weiser | 4:seyn wird, | 5:oder | 6:ein Thor? | -:— | 7:und schalten wird | 8:über all | 9:meine Mühe, | 10:was ich mühsam | 11:und weise | 10:errungen | 12:unter | 13:der Sonne. | 14:Auch | 15:das ist | 16:Eitelkeit.
+2:20	1:Da lenkte | 2:ich | 1:um, | 3:zu verzichten | 4,5:in meinem Herzen | 6:auf | 7:alles | 8:Mühen, | 9:womit ich mich gemühet | 10:unter | 11:der Sonne.
+2:21	1:Denn | 2:es giebt | 3:Manchen, | 4:der sich mühet | 5:mit Klugheit | 6:und Einsicht | 7:und Tüchtigkeit, | 8:und einem Menschen, | 9:der sich gar nicht | 11:darum | 10:gemühet, | 12:giebt er es | 13:zu Theil; | 14:auch | 15:das ist | 16:Eitelkeit | 17:und ein | 18:großes | 17:Uebel.
+2:22	1:Denn | 2:was | 3:wird | 4:dem Menschen | 5:für all | 6:sein Mühen | 7:und das Tichten | 8:seines Herzens, | 9:womit er | 10:sich abmühet | 11:unter | 12:der Sonne?
+2:23	1:Daß | 2:all | 3:seine Tage | 4:Leiden sind, | 5:und Gram | 6:sein Treiben, | 7:auch | 8:in der Nacht | 11:sein Herz | 9:nicht | 10:ruhet. | 12:Auch | 13:das | 15:ist | -:(also) | 14:Eitelkeit.
+2:24	1:Nicht | 3:in dem Menschen liegt | 2:das Gut, | 4:daß er esse | 5:und trinke, | 6:und | 7,8:seine Seele | 9:Gutes | 6:genießen lasse | 10:von seiner Mühe. | 11:Auch | 12:das | 13:sehe | 14:ich, | 15:daß | 18:es | 16:aus der Hand | 17:Gottes | -:kommt; —
+2:25	1:Denn | 2:wer | 3:könnte | -:(sonst) | 3:essen | 4:und wer | 5:genießen, | 6:wenn nicht | 7:ich? | -:—
+2:26	1:Daß er | 2:dem Menschen, | 3:der | 4:ihm | 3:wohlgefällt, | 5:gegeben hat | 6:Klugheit | 7:und Einsicht | 8:und Frohsinn, | 9:und dem Sünder | 10:hat er gegeben | 11:den Drang | 12:zum Sammeln | 13:und Einscharren, | 14:um es | 15,16,17:dem Gottgefälligen | 14:zu geben. | 18:Auch | 19:das ist | -:(also) | 20:Eitelkeit | 21:und Haschen | 22:nach Wind.
+3:1	1:Alles hat | 2:seine bestimmte Zeit, | 3:und ihre Zeit hat | 4:jegliche | 5:Angelegenheit | 6:unter | 7:dem Himmel.
+3:2	1:Eine Zeit hat | 2:Gebären, | 3:und eine Zeit hat | 4:Sterben; | 5:eine Zeit hat | 6:Pflanzen, | 7:und eine Zeit hat | 8:Ausreißen | 9:des Gepflanzten.
+3:3	1:Eine Zeit hat | 2:Erschlagen | 3:und eine Zeit | 4:Heilen; | 5:eine Zeit | 6:Einreißen | 7:und eine Zeit | 8:Aufbauen.
+3:4	1:Eine Zeit hat | 2:Weinen | 3:und eine Zeit | 4:Lachen; | 5:eine Zeit ist | 6:des Klagens | 7:und eine Zeit | 8:des Tanzens.
+3:5	1:Eine Zeit hat | 3:Steine | 2:Wegwerfen, | 4:und eine Zeit | 6:Steine | 5:Auflesen; | 7:eine Zeit | 8:Umarmen, | 9:und eine Zeit | 10:Fernbleiben | 11:der Umarmung.
+3:6	1:Eine Zeit hat | 2:Aufsuchen, | 3:und eine Zeit | 4:verloren Geben; | 5:eine Zeit hat | 6:Aufbewahren | 7:und eine Zeit | 8:Wegwerfen;
+3:7	1:Eine Zeit | 2:Zerreißen | 3:und eine Zeit | 4:Heften; | 5:eine Zeit | 6:Schweigen | 7:und eine Zeit | 8:Reden.
+3:8	1:Eine Zeit hat | 2:Lieben | 3:und eine Zeit | 4:Hassen; | 5:eine Zeit ist | 6:des Krieges | 7:und eine Zeit | 8:des Friedens.
+3:9	1:Welchen | 2:Gewinn hat nun | 3:der Geschäftige | 4:in dem, worin | 5:er | 6:sich mühet?
+3:10	1:Ich sah | 2,3:den Drang, | 4:den | 6:Gott | 7,8:den Menschenkindern | 5:gegeben, | 9:sich | 10:damit | 9:zu quälen.
+3:11	1,2:Alles | 3:hat er | 4:schön | 3:gemacht | 5:für seine Zeit, | 6:gleichwohl | 9:hat er | 7,8:die Ewigkeit | 10:ihnen aus Herz | 9:gelegt, | 11,13:ohne | 12:daß | 15:der Mensch | 14:ausfindet | 16,17:an dem Werk, | 18:das | 20:Gott | 19:gemacht, | 21:weder Anfang | 22:noch | 23:Ende.
+3:12	1:Ich habe erkannt, | 2:daß es | 5:unter ihnen | 3:kein | 4:Gut | 3:giebt, | 6,7:als | 8:sich zu freuen, | 9:und | 10:Gutes | 9:zu erlangen | 11:während seines Lebens.
+3:13	1:Und auch, | 4:daß Essen | 5:und Trinken, | 6:und | 7:Gutes | 6:genießen | 8:von | 9:seiner Mühe, | 2:bei allen | 3:Menschen | 10:eine Gabe | 11:Gottes | 12:sei.
+3:14	1:Ich habe erkannt, | 2:daß | 3:alles, | 4:was | 6:Gott | 5:macht, | 7:so | 8:bleibt | 9:auf ewig, | 10:hinzu | 11:ist nichts | 12:zu thun | 13:und davon | 14:ist nichts | 15:zu nehmen; | 16:Gott aber | 17:hat es so gemacht, | 18:daß man sich fürchte | 19:vor ihm.
+3:15	1:Was | 2:war, | 4:das war | 3:längst gewesen, | 5:und was | 6:noch seyn soll, | 8:war | 7:längst | 8:gewesen; | 9:so | 10:sucht | 9:Gott | 11,12:das Hinweggeeilte | 10:auf.
+3:16	1:Und ferner | 2:sah ich | 3:unter | 4:der Sonne: | 5:an der Stätte | 6:des Rechts | 7:war | 8:das Unrecht, | 9:und an der Stätte | 10:der Gerechtigkeit | 11:war | 12:die Ungerechtigkeit.
+3:17	1:Da dachte | 2:ich | 3:in meinem Herzen: | 4,5:Den Gerechten | 6,7:und den Ungerechten | 8:wird | 9:Gott | 8:richten, | 10:denn | 12:jegliche | 13:Angelegenheit | 11:hat ihre Zeit, | 14:und | 17:dort auch | 15:jegliche | 16:That.
+3:18	2:Ich | 1:dachte das | 3:in meinem Herzen | 4,5:nach den Reden | 6,7:der Menschenkinder, | 8:daß | 9:Gott | 8:sie ausgesondert; | 10:aber um einzusehen, | 11:daß sie | 13,14:sind, | 12:was das Vieh ist.
+3:19	1:Denn | 2:das Geschick | 3,4:der Menschenkinder | 5:ist wie das Geschick | 6:des Viehes, | 7:und | 8:Ein | 7:Geschick | 9:haben sie; | 10:wie | 11:der | 10:stirbt, | 12:so | 13:stirbt | 14:jenes, | 15:und | 16:Einen | 15:Geist | 17:haben sie Alle, | 18:und der Vorjug | 19:des Menschen | 20:vor | 21:dem Vieh | 22:ist ein Nichts, | 23:denn | 24:Alles | 25:ist eitel.
+3:20	1:Alles | 2:geht | 3:nach | 5:einem | 4:Orte, | 6:Alles | 7:ist geworden | 8:aus | 9:dem Staube, | 10:und Alles | 11:kehrt zurück | 12:in | 13:den Staub.
+3:21	1:Wer | 2:weiß, ob | 3:der Geist | 4,5:der Menschenkinder | 8:in die Höhe | 6,7:steigt, | 9:und ob der Geist | 10:des Viehes | 13:in die Tiefe | 11,12:steigt, | 14:zur Erde?
+3:22	1:So sah ich, | 2:daß | 3:nichts | 4:besser sei, | 5:als daß | 7:der Mensch | 6:froh sei | 8:seiner Werke, | 9:denn | 10:das ist | 11:sein Antheil; | 12:denn | 13:wer | 14:will ihn hinführen, | 15:daß er ansehe, | 16:was | 18:nach ihm | 17:seyn wird?
+4:1	1:Aber | 3:sah | 2:ich | 1:wiederum | 4,5:all | 6:die Unterdrückten, | 7:die | 8:gemacht werden | 9:unter | 10:der Sonne, | 11:und siehe, | 12:die Thräne | 13:der Unterdrückten, | 15:die | 14:Niemand | 16:tröstet, | 17:und | 19:Gewalt | 17:von der Hand | 18:ihrer Unterdrücker, | 20:und Niemand | 22:tröstet | 21:sie:
+4:2	1:Da pries | 2:ich | 1:glücklicher | 3,4:die Todten, | 5:daß sie längst | 6:gestorben, | 7:als | 8:die Lebenden, | 9:daß | 10:sie | 12:noch | 11:leben;
+4:3	1:Und glücklicher | 2:als beide, | 3,4:wer | 5:noch | 6:gar nicht | 7:geworden, | 8:daß er | 9:nicht | 10:gesehn | 11,12:das | 13:böse | 12:Thun, | 14:das | 16:unter | 17:der Sonne | 15:geschieht.
+4:4	1:Und dann sah | 2:ich | 3,4:alles | 5:Mühen | 6,7:und alle | 8,9:Werk-Tüchtigkeit, | 10:daß | 11:sie sei | 12:die Eifersucht | 13:des Einen | 14:gegen den Andern. | 15:Auch | 16:das ist | 17:Eitelkeit | 18:und Haschen | 19:nach Wind.
+4:5	1:Der Narr | 2:verschränkt | 3,4:seine Hände | 5:und zehrt | 6,7:von seinem eigenen Fleische.
+4:6	1:Besser | 3:eine Hand | 2:voll | 4:Ruhe, | 5:als | 6:beide Fäuste | 5:voll | 7:Mühe | 8:und Haschen | 9:nach Wind.—
+4:7	1:Dann | 3:sah | 2:ich | 1:wieder | 4:eine Eitelkeit | 5:unter | 6:der Sonne.
+4:8	1:Da ist | 2:ein Einzelner | 3:und hat keinen | 4:Zweiten, | 5:auch | 9:hat er | 8:weder | 6:Sohn | 7:noch Bruder, | 10:und doch ist | 12,13:seines Mühens | 10:kein | 11:Ende, | 14:auch | 15,16:sein Auge | 18:bekommt | 19:den Reichthum | 17:nicht | 18:satt. | 20:Nun, für wen | 22:mühe | 21:ich mich | 23:und lasse es | 24,25:meiner Seele | 23:fehlen | 26:an Wohlleben? | 27:Auch | 28:das | 32:ist | 29:Eitelkeit | 30:und ein | 31:leidiger | 30:Drang.
+4:9	1:Besser ist | 2:zu Zweien seyn | 3:als | 4:allein, | 5:weil | 7:ihnen | 8:ein | 9:guter | 8:Lohn | 6:wird | 10:für ihre Mühe.
+4:10	1:Denn | 2:wenn | 3:sie fallen, | 5:wird | 4:der Eine | 6,7:seinen Genossen | 5:aufheben; | 8:aber weh | 9:dem Einzelnen, | 10:wenn er fällt | 11:und kein | 12:Zweiter | 11:da ist, | 13:ihn aufzuheben!
+4:11	1:Auch | 2:wenn | 4:zwei | 3:beisammenschlafen, | 5:so ist | 6:ihnen | 5:warm, | 7:aber | 8:wie | 9:soll | 7:dem Einzelnen | 9:warm werden?
+4:12	1:Und wenn | 2:Jemand | 3:den Einzelnen | 2:überwältigt, — | 4:die zwei | 5:werden | 6:vor ihm | 5:bestehen, | 7:und der | 8:dreifache | 7:Faden | 11:wird | 9:nicht | 10:so schnell | 11:zerreißen. —
+4:13	1:Besser | 2:ein Jüngling, | 3:der ein Bettler, | 4:aber weise, | 5:als ein | 6:alter | 5:König, | 7:aber ein Thor dabei, | 8:der | 9:nicht | 12:mehr | 10:fähig ist, | 11:belehrt zu werden.
+4:14	1:Wie | -:(dieser) | 2:aus dem | 3:Kerker | 4:heraus gekommen | 5:zur Regierung, | 6:so ist | -:(jener) | 7:auch | 8:mit seiner Königswürde | 10:ein arm | 9:Geborener.
+4:15	1:Ich sah | 2,3:all | 4:die Lebenden, | 5:die wandeln | 6:unter | 7:der Sonne, | 8:zur Seite | 9:des | 10:zweiten | 9:Kindes, | 11:das | 13:an seiner Statt | 12:auftreten wird.
+4:16	1:Kein | 2:Ende | -:nahm | 3:all | 4:dem Volke | 5:Jeglicher, | 6:der | 8:vor ihnen | 7:war; | 9:auch | 10:die Spätern | 12:werden | 11:keine | 12:Freude | 13:an diesem | 12:haben; | 14:denn | 15:auch | 16:das ist | 17:Eitelkeit | 18:und Haschen | 19:nach Wind. —
+4:17	1:Wahre | 2,3:deinen Fuß, | 4:wenn | 5:du gehest | 6:in | 7:das Haus | 8:Gottes, | 9:und wo er nahe ist, | 10:auf dich zu hören | 11:mehr als ob der Gabe | 12:der Thoren, | 13:dem Opfer: | 14:denn | 15:sie wollen nicht | 16:erkennen, | 17:um | 18:Böses | 17:zu thun.
+5:1	2:Sei | 1:nicht | 2:vorschnell | 3:mit | 4:deinem Munde, | 5:und dein Herz | 7:sei | 6:nicht | 7:geschwind, | 8:auszustoßen | 9:ein Wort | 10:vor | 11:Gott; | 12:denn | 13:Gott ist | 14:im Himmel | 15:und du bist | 16:auf | 17:Erden, | 18,19:darum | 20:seien | 21:deiner Worte | 22:wenig.
+5:2	1:Denn | 3:der Traum | 2:kommt | 4:mit vieler | 5:Geschäftigkeit, | 6:und die Stimme | 7:der Thoren | 8:mit vielen | 9:Worten. —
+5:3	1:Wenn | 2:du | 4:Gott | 3:ein Gelübde | 2:thuest, | 6:zögere | 5:nicht, | 7:es zu bezahlen, | 8:denn | 9:er hat keine | 10:Lust | 11:an solchen Thoren; | 12,13:was | 14:du gelobest, | 15:bezahle!
+5:4	1:Besser, | 2:daß | 4:du | 3:nicht | 4:gelobest, | 5:als daß du gelobest | 6:und nicht | 7:bezahlest.
+5:5	2:Gestatte | 1:nicht | 3,4:deinem Munde, | 5:in Sünde zu bringen | 6,7:deinen Leib; | 8:und | 9:sprich | 8:nicht | 10:vor | 11:dem Boten, | 12:daß | 14:es | 13:ein Versehen | 14:war. | 15:Warum | 16:soll | 17:Gott | 16:zürnen | 18:über | 19:deine Stimme, | 20:und zerstören | 21,22:das Werk | 23:deiner Hände!
+5:6	1:Denn | 2:bei vielen | 3:Träumen | -:ist | 4:Eitles, | 5:so bei | 6:vielen | 5:Worten; | 7:aber | 8,9:Gott | 10:fürchte. —
+5:7	1:Wenn | 2:Druck | 3:des Armen | 4:und Vorenthaltung | 5:des Rechtes | 6:und der Gerechtigkeit | 7:du | 8:in einer Landschaft | 7:siehst, | 10:wundere dich | 9:nicht | 11:über | 12:das Ding; | 13:denn | 14:ein Hoher, | 15:hoch über | 16:den Hohen | 17:wacht, | 18:und | 19:über ihnen | 18:die höchste Gewalt.
+5:8	1:Aber ein Vorzug | 2:des Landes | 4,5:ist, daß er | 3:überall | -:ist; | 6:ein König | 7:über ein Ackerfeld | 8:und es wird bestellt. —
+5:9	1:Wer | 2:das Silber | 1:liebt, | 4:bekommt | 5:das Silber | 3:nicht | 4:satt, | 6:und wer | 8:Reichthum | 7:liebt, | 9:nicht | 10:den Ertrag; | 11:auch | 12:das ist | 13:eitel.
+5:10	1:Ist | 2:des Guten | 1:viel, | 3:sind auch | 4:der Esser | 3:viel, | 5:und welchen | 6:Nutzen | 7:hat der Besitzer, | 8,9:es sei denn | 10,11:das Anschauen | 12:mit den Augen!
+5:11	1:Süß ist | 2:der Schlaf | 3:des Ackerbauers, | 4:er | 8:esse | 5:wenig | 6:oder | 7:viel; | 9:doch der Ueberfluß | 10:des Reichen | 12:läßt | 13:ihm | 11:keine | 12:Ruhe | 14:zu schlafen.
+5:12	1:Es giebt | 2:ein | 3:arges | 2:Uebel, | 4:ich sah es | 5:unter | 6:der Sonne: | 7:Reichthum | 8:bewacht | 9:von seinem Besitzer | 10:zu seinem Unheil.
+5:13	1:Und | 3:dieser | 2:Reichthum | 1:geht verloren | 4:durch | 5:unglückliches | 4:Treiben, | 6:und er hat | 7:einen Sohn | 6:gezeugt, | 8:und hat nicht | 10:das Geringste | 9:in seiner Hand.
+5:14	1:So wie | 2:er hervor ging | 3:aus | 4:seiner Mutter | 3:Schoß, | 5:nackt | 6,7:kehrt er wieder zurück, | 8:so wie er gekommen, | 9:und | 10:nicht | 9:das Geringste | 11:trägt er davon | 12:von seiner Mühe, | 13:das er | 14:mit sich | 13:führte.
+5:15	1:Nicht nur | 2:das ist | 3:ein | 4:arges | 3:Uebel, | -:daß er | 5:ganz, | 6:wie | 7:er gekommen, | 8,9:weggehen muß, | 10:denn welchen | 11:Gewinn | 12:hat er, | 13:daß er | 14:in den Wind | 13:gearbeitet? —
+5:16	-:Sondern | 5:er hat | 1:auch | 2:all | 3:seine Lebenstage | 4:im Finstern | 5:gegessen | 6:und sich | 7:viel | 6:gehärmt, | 8:und seine Krankheit | -:war | 9:der Verdruß.
+5:17	1:Siehe, | 2:was | 4:ich | 3:ersehen habe, | 5:als ein Gut, | 6:das | 7:anständig ist: | 8:Essen | 9:und Trinken | 10:und | 11:Gutes | 10:genießen, | 12:von all | 13:der Mühe, | 14:die man ermühet | 15:unter | 16:der Sonne | 17:seine zähligen | 18,19,20:Lebenstage, | 21:die | 24:Gott | 23:ihm | 22:gegeben, | 25:denn | 26:das ist | 27:sein Theil.
+5:18	1:Ferner | 2:jeder | 3:Mensch, | 4,6:welchem | 7:Gott | 5:gegeben | 8:Reichthum | 9:und Güter, | 10:und hat ihm die Macht verliehen, | 12:davon | 11:zu genießen | 13:und | 14,15:seinen Theil | 13:hinzunehmen | 16:und froh zu werden | 17:seiner Mühe, | 18:das | 21:ist | 19:eine Gabe | 20:Gottes.
+5:19	1:Daß | 2:nicht | 3:viel | -:sind | 5,6,7:seiner Lebenstage, | 4:bedenke er, | 8:daß | 9:Gott | 10:darnieder drückt | 11:die Freude | 12:seines Herzens.
+6:1	1:Es giebt | 2:ein Uebel, | 3:das | 4:ich gesehen | 5:unter | 6:der Sonne, | 7:und groß | 8:ist es | 9:für | 10:die Menschen.
+6:2	1,2,4:Manchem | 3:giebt | 5:Gott | 6:Reichthum | 7:und Güter | 8:und Ehre, | 9:und nichts | 10:fehlt | 11:seiner Seele | 12:von allem, | 13:was | 14:er sich wünscht; | 15:aber | 17:Gott | 16:hat ihm | 15:nicht | 16:die Macht verliehen, | 19:davon | 18:zu genießen, | 20:sondern | 21:ein | 22:fremder | 21:Mensch | 23:wird es genießen, | 24,28:das ist | 25:Eitelkeit | 26:und eine | 27:böse | 26:Krankheit.
+6:3	1:Wenn | 3:ein Solcher | 4:hundert | -:Kinder | 2:zeugte | 7:und lebte | 6:viele | 5:Jahre, | 8:und so viel | 10,11:seiner Lebenstage | 9:gewesen, | 12:seine Seele | 14:sich | 13:nicht | 14:gesättigt hat | 15:am | 16:Guten, | 17:und selbst | 18:eine Grabstätte | 21:ihm | 19:nicht | 20:geworden, | 22:so sage ich: | 23:Glücklicher | 24:als er | -:ist | 25:die Fehlgeburt.
+6:4	1:Wohl | -:ist sie | 2:für's Eitele | 3:gekommen, | 4:und | 5:sie geht hin | 4:in Finsterniß, | 6:und mit Finsterniß | 8:wird | 7:ihr Name | 8:bedeckt.
+6:5	1:Auch | 4:hat sie | 2:die Sonne | 3:nicht | 4:erblickt | 5:und nicht | 6:empfunden: | -:doch ist | 8:ihr | 7:wohler | 9:als jenem.
+6:6	1:Ja wenn er auch | 3:tausend | 4:Jahre | 5:zweimal | 2:gelebt | 6:und hätte | 7:kein | 6:Gutes | 8:genossen — | 14:geht | 9:nicht | 13:Alles | 10:an | 12:einen | 11:Ort? —
+6:7	1:Alles | 2:Mühen | 3:des Menschen | -:ist | 4:für seinen Mund, | 5:gleichwohl | 8:wird | 6:die Gier | 7:nicht | 8:gestillt.
+6:8	1:Denn | 2:was | 3:hat | 4:der Kluge | 3:voraus | 5:vor | 6:dem Thoren? | 7:Was | 9:der verständige | 8:Arme hat, | 12:dem Leben | 11:an die Hand | 10:zu gehen.
+6:9	1:Besser | 2:was | 3:die Augen | 2:sehen, | 4:als wonach | 5:die Seele | 4:verlangt; | -:(denn) | 6:auch | 7:das ist | 8:Eitelkeit | 9:und Haschen | 10:nach Wind. —
+6:10	1:Was | 2:geworden ist, | 5:dessen Name | 4:ist | 3:längst | 4:genannt, | 6:und | 7:wer | 9:ein Mensch | 8:geboren ist, | 6:ist (längst) erkannt; | -:darum | 11:kann er | 10:nicht | 12:rechten | 13:mit | 14,15:dem, der gewaltiger ist | 16:als er. —
+6:11	1:Denn | 2:es giebt | 4:viele | 3:Dinge, | 5:die | 6:Eitelkeit | 5:mehren; | 7:was | 8:bringen sie | 9:dem Menschen | 8:ein?
+6:12	1:Denn | 2:wer | 3:weiß, | 4:was | 6:dem Menschen | 5:gut ist | 7:im Leben, | 8:die zähligen | 9:Tage | 11:seines eiteln | 10:Lebens, | 12:daß er sie hinbringe, | 13:wie der Schatten? | 14:denn | 15:wer | 16:will | 17:dem Menschen | 16:sagen, | 18:was | 20:nach ihm | 19:seyn wird | 21:unter | 22:der Sonne?
+7:1	1:Besser | 2:guter Name | 3:als | 4:köstlich | 3:Oel | 5:und der Tag | 6:des Todes, | 7:als der Tag | 8:seiner Geburt.
+7:2	1:Besser | 2:zu gehen | 3:in | 4:das Haus | 5:der Trauer | 6:als zu gehn | 7:in | 8:das Haus | 9:des Mahls, | 10:indem | 11:es | 12:das Ende | 13:aller | 14:Menschen ist, | 15:und der Lebende | 16:nehme | -:sich das | 17:zu | 18:Herzen.
+7:3	1:Besser | -:(diese) | 2:Betrübniß | 3:als Lachen, | 4:denn | 5:bei trübem | 6:Gesicht | 7:ist | 8:dem Herzen | 7:wohl.
+7:4	1:Das Herz | 2:des Weisen | -:ist | 3:im Hause | 4:der Trauer, | 5:und das Herz | 6:der Thoren | 7:im Hause | 8:der Freude.
+7:5	1:Besser | 2:zu hören | 3:das Schelten | 4:des Weisen, | 5:als ein Mensch | -:zu sehn, | 6:der | 7,8:Narrenlieder | 6:anhört.
+7:6	1:Denn | 2:wie das Knistern | 3:der Nesseln | 4:unter | 5:dem Kessel, | 6:so ist | 7:das Lachen | 8:des Narren, | 9:auch | 10:das ist | 11:eitel.
+7:7	1,3:Macht | 2:der Druck | 4:den Weisen | 3:zum Thoren, | 5:so bringt | 8:Bestechung | 5:um | 6,7:den Verstand. —
+7:8	1:Besser | 2:der Ausgang | 3:einer Sache | 4:als ihr Anfang; | 5:besser | 6,7:der Langmüthige | 8,9:als der Hochmüthige.
+7:9	2:Sei | 1:nicht | 2:rasch | 3:mit deinem Gemüth | 4:zu zürnen, | 5:denn | 6:Zorn | 9:ruhet | 7:im Busen | 8:der Narren.
+7:10	2:Sprich | 1:nicht: | 3:Wie | 4:ging es zu, | 5:daß die | 6:frühern | 5:Zeiten | 8:besser | 7:waren, | 9:als diese? | 10:denn | 11:nicht | 12:aus Weisheit | 13:frägst du | 14,15:danach. —
+7:11	1:Gut ist | 2:Weisheit | 3:bei | 4:Besitz, | 5:und ein Vorzug ist sie | 6,7:den Sonne-Schauenden.
+7:12	1:Denn | 2:bald im Schatten | 3:der Weisheit, | 4:bald im Schatten | 5:des Silbers; | 6:doch der Vorzug | 7:des Wissens | -:ist: | 8:die Weisheit | 9:erhält | 10:ihren Eigner. —
+7:13	1:Siehe | 2,3:das Werk | 4:Gottes | 1:an: | 5:denn | 6:wer | 7:kann | 8:gerade machen, | 9,10:was | 11:er gekrümmt?
+7:14	1:Am Tage | 2:des Glückes | 3:sei | 4:glücklich, | 5:und am Tage | 6:des Unglücks | 7:schaue zu, — | 8:auch | 9,10:dieses | 11:dicht an | 12:jenem | 13:hat | 14:Gott | 13:gemacht — | 15,16:weil | 19:der Mensch | 20:nach ihm | 17:nicht | 21:das Geringste | 18:ausfinden kann.
+7:15	1,2:Alles | 3:habe ich gesehen | 4:in meinen Tagen | 5:der Eitelkeit: | 6:da war | 7:ein Gerechter, | 8:zu Grund gehend | 9:durch seine Gerechtigkeit, | 10:und da war | 11:ein Frevler, | 12:lange lebend | 13:durch seine Bosheit.
+7:16	2:Sei | 1:nicht | 4:zu | 3:gerecht | 5:und | 6:mache dich | 5:nicht | 7:zu | 6:weise, | 8:warum | 9:willst du wahnsinnig werden?
+7:17	2:Frevle | 1:nicht | 3:zu sehr | 4:und | 5:sei | 4:kein | 6:Thor, | 7:warum | 8:willst du sterben | 9:vor | 10:deiner Zeit?
+7:18	1:Es ist gut, | 2:daß du | 4:das eine | 3:ergreifst | 5:und auch | 6:vom andern | 7:nicht | 8,9,10:lässest; | 11:denn | 12,13:der Gottesfürchtige | 14:kommt | 15,16:durch dies alles | 14:durch. —
+7:19	1:Die Weisheit | 2:giebt Schutz | 3:dem Weisen, | 4:mehr als zehn | 5:Gewaltige, | 6:die | 8:in der Stadt | 7:sind. —
+7:20	1:Ja | 3:da ist kein | 2:Mensch | 4:gerecht | 5:auf Erden, | 6:der | 8:das Gute | 7:thue | 9:und nimmer | 10:fehle! —
+7:21	1:Auch | 6:nicht | 2:auf alle | 3:Worte, | 4:welche | 5:man redet, | 7:richte | 8:deinen Sinn, | 9:daß du | 10:nicht | 11:hörest, | 12:wenn | 13:dein Knecht | 14:dir flucht.
+7:22	1:Denn | 3,4:vielmals | 2:auch | -:geschah es — | 6:dein Herz | 5:weiß es — | 7:daß | 8:auch | 9,10:du | 12:Andern | 11:fluchtest.
+7:23	1:All | 2:dies | 3:habe ich erprobt | 4:durch die Weisheit; | 5:ich dachte | 6:zu erklügeln, | 7:was | 9:mir | 8:zu fern ist.
+7:24	1:Aber fern | -:blieb, | 2:was | -:fern | 3:war, | 4:und tief, | 5:tief, | 6:wer | 7:will es finden? —
+7:25	2:Ich | 1:wandte mich | 3:mit meinem Herzen, | 4:zu erkunden | 5:und zu erspähen | 6:und aufzusuchen | 7:weise | 8:Berechnung; | 9:aber nur um zu erfahren: | 10:Frevel ist | 11:Dünkel | 12:und Thorheit ist | 13:Wahnsinn.
+7:26	1:Auch fand | 2:ich | 3:bitterer | 4:als den Tod | 5,6:das Weib, | 7:welche | 8:selbst | 9:eine Falle ist | 10:und Netze | 11:ihr Herz, | 12:Bande | 13:ihre Hände; | 14:wer gefällig ist | 15:vor | 16:Gott, | 17:entrinnt | 18:ihr, | 19:aber der Sünder | 20:wird gefangen | 21:in ihr. —
+7:27	1:Siehe, | 2:das | 3:hab' ich gefunden, | 4:sagte | 5:Kohelet: | 6:Eine | 7:und noch Eine, | 8:um | 9:die Berechnung | 8:zu finden;
+7:28	1:Die | 4:meine Seele | 2:stets | 3:suchte, | -:die | 6:fand ich | 5:nicht. | 8:Einen | 7:Mann | 10:habe ich | 9:aus Tausend | 10:gefunden, | 11:aber ein Weib | 15:hab' ich | 12:unter all | 13:diesen | 14:nicht | 15:gefunden.
+7:29	1:Außerdem | 4:habe ich | 2,3:das | 4:gefunden: | 5:daß | 7:Gott | 8,9:die Menschen | 10:schlicht | 6:geschaffen, | 11:sie aber | 12:suchen | 14:viele | 13:Berechnungen.
+8:1	1:Wer doch wäre, | 2:wie der Weise, | 3:und wer doch | 4:wüßte | 5:das Mittelmaß | 6:in den Dingen! | 7:die Weisheit | 8:des Menschen | 9:erleuchtet | 10:sein Angesicht, | 11:und der Trotz | 12:seines Angesichts | 13:wird gemildert. | -:—
+8:2	1:Meinen, | 3:des Königs | 2:Ausspruch | 4:beobachte, | 5:und das | 6:wie | 7,8:einen Gottesschwur.
+8:3	1:Nicht | 4:gehe | 2:in Taumel | 3:von ihm, | 6:stehe | 5:auch nicht | 8:dem bösen | 7:Ausspruch, | 9:denn | 10:alles, | 11:was | 12:er begehrt, | 13:thut er.
+8:4	1:Weil | 3:des Königs | 2:Wort | 4:eine Gewalt ist, | 5:und wer | 6:möchte | 7:ihm | 6:sagen: | 8:was | 9:thust du?
+8:5	1:Wer | 2:das Gebot | 1:beobachtet, | 4:erfährt | 3:nichts | 5,6:Böses, | 7:und Zeit | 8:und Schicklichkeit | 9:kennt | 10:der Sinn | 11:des Weisen.
+8:6	1:Ja | 2:für jegliches | 3:Ding | 4:giebt es | 5:Zeit | 6:und Schicklichkeit, | 7:aber | 10:groß ist | 8:das Leid | 11:auf | 9:dem Menschen;
+8:7	1:Denn | 3:weiß er | 2:nicht, | 4:was | 5:seyn wird, | 9:wer | 10:will | 11:ihm | 10:sagen, | 6,7:wie | 8:es seyn wird?
+8:8	1:Kein | 2:Mensch | 3:ist Herr | 4:über den Geist, | 6,7:den Geist | 5:zu halten, | 8:und es gilt keine | 9:Gewalt | 10:am Tage | 11:des Todes, | 12:und es gilt keine | 13:Beute | 14:im Kriege, | 15:und | 17:das Unrecht | 16:rettet | 18,19:seinen Herrn | 15:nicht.
+8:9	1,2:Alles | 3:dies | 4:sah ich | 5:und richtete | 6,7:meinen Sinn | 8:auf jegliche | 9:That, | 10:die | 12:unter | 13:der Sonne | 11:geschah, | 14:zur Zeit, | 15:da | 17:ein Mensch | 18:den andern | 16:beherrschte | 19:zu | 20:seinem | 19:Unglück.
+8:10	1:Dann | 2:sah ich | 3:Frevler | 4:begraben | 5:und sie waren untergegangen, | 6:aber von | 7:heiliger | 6:Stätte | 8:zogen weg | 9:und wurden vergessen | 10:in derselben Stadt, | 11:die | 12:recht | 13:gehandelt hatten; | 14:auch | 15:das | 16:ist Eitelkeit.
+8:11	1:Weil | 2:nicht | 3:vollstreckt wird | 4:das Urtheil | 6:der bösen | 5:That | 7:sogleich, | 8,9:darum | 10:ist voll | 11:das Herz | 12,13:der Menschenkinder | 14:in ihnen, | 16:Böses | 15:zu thun.
+8:12	1:Weil | 2:der Sünder | 4:Böses | 3:thut | 5:hundert Mal, | 6:und er ist langmüthig | 7:gegen ihn; | 8,9:dennoch | 10:weiß | 11:ich, | 12:daß | 14:es gut | 13:seyn wird | 15,16:für die Gottesfürchtigen, | 17:daß | 18:sie sich gefürchtet haben | 19:vor ihm.
+8:13	1:Und | 2:nicht | 1:gut | 3:wird es | 4:für den Frevler | 3:seyn, | 6:er wird | 5:nicht | 6:so lange | 7:leben, | 8:wie ein Schatten, | 9:daß | 11:er sich | 10:nicht | 11:gefürchtet hat | 12:vor | 13:Gott.
+8:14	1:Es ist | 2:eine Eitelkeit, | 3:die | 5:auf | 6:Erden | 4:geschieht: | 7:daß | 8:es | 9:Gerechte | 8:giebt, | 10,12:denen | 11:widerfährt | 13:nach der That | 14:der Frevler, | 15:und es | 16:Frevler | 15:giebt, | 18:denen | 17:widerfährt | 19:nach der That | 20:der Gerechten; | 21:ich dachte, | 22:daß auch | 23:das | 24:Eitelkeit ist.
+8:15	1:So lobe | 2:ich mir | 3,4:die Freude, | 5:daß | 6:nichts | 7:gut sei | 8:für den Menschen | 9:unter | 10:der Sonne, | 11,12:es sei denn | 13:zu essen | 14:und zu trinken | 15:und froh zu seyn, | 16:und das | 17:möge ihn begleiten | 18:bei seiner Mühe | 19:die Tage | 20:seines Lebens, | 21:die | 24:Gott | 23:ihm | 22:gegeben | 25:unter | 26:der Sonne.
+8:16	1:Als | 2:ich | 3,4:meinen Sinn | -:darauf | 2:richtete, | 5:zu erkennen | 6:Weisheit | 7:und einzusehen | 8,9:das Treiben, | 10:das | 12:auf | 13:Erden | 11:geschieht, | 14,15:obwohl | 21:man | 20:weder | 16:bei Tage | 17:noch bei Nacht | 18:Schlaf | 19:in seinen Augen | 21:siehet:
+8:17	1:Da sah ich | 2,3:an allem | 4:Werke | 5:Gottes, | 6:daß | 9:der Mensch | 7:nicht | 8:vermöge | 10:auszufinden | 11,12:das Werk, | 13:das | 15:unter | 16:der Sonne | 14:geschieht; | 17,18:wie sehr | 19:sich auch | 20:der Mensch | 19:mühe, | 21:zu suchen, | 23:er wird es | 22:nicht | 23:finden; | 24:und selbst | 27:der Weise, | 25:wenn | 26:er meinte, | 28:es zu erkennen, | 30:er vermag | 29:nicht, | 31:es zu finden.
+9:1	2,3:Alles | 4:dies | 1:nun | 5:habe ich mir | 6,7:zu Herzen | 5:genommen, | 8:um | 9,10:alles | 11:dies | 8:klar zu machen, | 12:daß | 13:die Gerechten | 14:und die Weisen | 15:und ihre Werke | 16:in | 17:Gottes | 16:Hand sind; | 18:so auch | 19:Liebe | 20:wie | 21:Haß | 23:erkennt | 24:der Mensch | 22:nicht. | 25:Alles | 26:ist ihnen vorgezeichnet.
+9:2	1:Alles, | 2:wie | 3:Allen | -:es werden soll. | 5:Ein | 4:Begegniß | -:trifft | 6:den Gerechten | 7:wie den Frevler, | 8:den Guten | 9:und Reinen | 10:wie den Unreinen, | 11:den, der opfert, | 12:wie den, der | 13:nicht | 14:opfert, | 15:den Guten | 16:wie den Sünder, | 17:den Schwörenden, | 18:wie den, der | 19:einen Schwur | 20:scheuet.
+9:3	1:Das ist | 2:das Aergste | 3:von allem, | 4:was | 6:unter | 7:der Sonne | 5:geschieht, | 8:daß | 10:Ein | 9:Begegniß | 11:Alle | -:trifft; | 12:daher auch | 16:ist | 13:das Herz | 14,15:der Menschenkinder | 16:voll | 17:des Bösen, | 18:und Wahn ist | 19:in ihrem Herzen | 20:bei ihrem Leben, | 21:und nach ihm | -:geht es | 22:zu | 23:den Todten.
+9:4	1:Denn | 2:wer | 3:irgend noch | 4,5:verbunden ist | 6,7:mit den | 8:Lebendigen, | 9:hat | 10:Hoffnung; | 11:ja | 12:einem | 13:lebendigen | 12:Hunde | 14:ist | 15:wohler | 16:als | 18:einem todten | 17:Löwen.
+9:5	1:Denn | 2:die Lebenden | 3:wissen, | 4:daß sie sterben werden, | 5:und die Todten | 7:wissen | 6:nicht | 8:das Geringste, | 9:und | 11:sie haben | 9:keinen | 12:Lohn | 10:mehr, | 13:denn | 14:vergessen ist | 15:ihr Andenken.
+9:6	1:So | 2:ihre Liebe, | 3:wie | 4:ihr Haß, | 5:wie | 6:ihr Eifer | 8:ist | 7:längst | 8:geschwunden, | 9:und | 13:nimmer | 10,11:haben sie | 12:ferner | 9:Theil | 14:an allem, | 15:was | 16:geschieht | 17:unter | 18:der Sonne.
+9:7	1:Geh, | 2:iß | 3:in Freuden | 4:dein Brod, | 5:und trinke | 6:mit | 7:frohem | 6:Herzen | 8:deinen Wein; | 9:denn | 10:längst | 11:hat | 12:Gott | 11:beliebt | 13,14:dein Thun.
+9:8	1:Zu jeder | 2:Zeit | 3:seien | 4:deine Kleider | 5:weiß, | 6:und Oel | 10:fehle | 9:nicht | 7:auf | 8:deinem Haupte.
+9:9	1:Genieße | 2:das Leben | 3:mit | 4:einem Weibe, | 5:das | 6:du liebst, | 7:alle | 8:Tage | 10:deines eitelen | 9:Lebens, | 11:die | 12:er | 13:dir | 12:gegeben hat | 14:unter | 15:der Sonne, | 16:alle | 18:deine eitelen | 17:Tage, | 19:denn | 20:das ist | 21:dein Antheil | 22:am Leben | 23:und an deiner Mühe, | 24:womit | 25:du | 26:dich mühest | 27:unter | 28:der Sonne.
+9:10	1:Alles, | 2:was | 4:deine Hand | 3:erreicht, | 5:zu thun | 6:mit deiner Kraft, | 7:thue! | 8:denn | 9:nicht | 10:That | 11:und Berechnung | 12:und Kenntniß | 13:und Weisheit | 9:giebt es | 14:in dem Grabe, | 15,18:wohin | 16:du | 17:gehst. | -:—
+9:11	1:Wiederum | 2:sah ich | 3:unter | 4:der Sonne, | 5:daß | 7:die Leichtfüßigen | 6:nicht | -:haben | 8:den Lauf, | 9:und nicht | 10:die Starken | 11:den Krieg, | 12:und auch | 13:nicht | 14:die Klugen | 15:Brod, | 16:und auch | 17:nicht | 18:die Einsichtigen | 19:Reichthum, | 20:und auch | 21:nicht | 22:die Kundigen | 23:Gunst, | 24:sondern | 25:Geschick | 26:und Zufall | 27:trifft | 28,29:sie alle.
+9:12	1:Ja | 3:nicht | 2:einmal | 4:kennt | 5:der Mensch | 6,7:sein Geschick; | 8:wie die Fische | 9:sich verfangen | 10:in dem | 11:argen | 10:Netz, | 12:und wie die Vögel | 13:gefangen werden | 14:in den Schlingen, | 15:gleich ihnen | 16:werden | 17,18:die Menschenkinder | 16:verstrickt | 19:zur Zeit | 20:des Unglücks, | 21:wenn es | 22:sie | 23:plötzlich | 21:überfällt.
+9:13	1:Auch | 2:so | 3:sah ich | 4:die Weisheit | 5:unter | 6:der Sonne, | 7:und groß | -:kam | 8:sie | 9:mir | -:vor:
+9:14	1:Eine | 2:kleine | 1:Stadt, | 3:und der Leute | 5:wenig | 4:darin, | 6:und da kam | 7:gegen sie | 9:ein großer | 8:König, | 10:und umringte | 11:sie | 12:und bauete | 13:um sie | 15:große | 14:Bollwerke.
+9:15	1:Aber er traf | 2:darin | 3:auf einen | 5:klugen | 4:Bettler, | 6:und | 7:dieser | 6:rettete | 8,9:die Stadt | 10:durch seine Weisheit; | 11:doch | 12:kein | 11:Mensch | 13:gedenkt | 17:jenes | 14,15,16:Bettlers.
+9:16	1:Da dachte | 2:ich, | 3:besser | 4:Weisheit | 5:als Stärke, | 6:und: die Weisheit | 7:des Bettlers | 8:ist verachtet, | 9:und seine Worte | 11:werden | 10:nicht | 11:gehört.
+9:17	1:Worte | 2:der Weisen | 3:bei Ruhe | 4:werden eher gehört, | 5:als das Geschrei | 6:des Herrschers | 7:unter den Thoren.
+9:18	1:Besser | 2:Weisheit, | 3,4:als Kriegeswaffen; | 5:aber | 6:ein | 5:Sünder | 7:vernichtet | 9:viel | 8:Gut.
+10:1	2:Todte | 1:Fliegen | 3:machen | 5:das Oel | 6:des Salbenmischers | 3:stinkend | 4:und gährend, | -:(so) | 7:überwiegt | 8:die Weisheit | 9:und den Ruhm | 11:ein wenig | 10:Thorheit.
+10:2	2:Der Weise | -:hat | 1:das Herz | 3:zu seiner Rechten, | 4:aber das Herz | 5:des Thoren | -:ist | 6:zu seiner Linken.
+10:3	1:Und | 2:auf welchem Wege | 1:auch | 3,4:ein Thor | 5:gehe, | 7:fehlt | 6:ihm sein Verstand | 8:und sagt | 9:zu allen, | 11:er sei | 10:ein Thor. | -:—
+10:4	1:Wenn | 2:der Zorn | 3:des Herrschers | 4:aufsteigt | 5:wider dich, | 8:verlaß | 6:deinen Ort | 7:nicht; | 9:denn | 10:Nachgiebigkeit | 11:beschwichtigt | 13:große | 12:Vergehen.
+10:5	1:Es giebt | 2:ein Uebel, | 3:ich sah es | 4:unter | 5:der Sonne, | 6:gleich einem Versehen, | 7:das | 8:dem | 9:Herrscher | 7:war entschlüpft:
+10:6	-:Daß | 2:die Thorheit | 3:in | 4:viele | 3:Ehrenstellen | 1:eingesetzt ward, | 5:und Reiche | 7:saßen | 6:niedrig.
+10:7	1:Ich sah | 2:Knechte | 3:auf | 4:Rossen, | 5:und Fürsten | 8:auf | 9:der Erde | 6:gehen, | 7:wie Knechte.
+10:8	1:Wer | 2:eine Grube | 1:gräbt, | 4:der fällt | 3:hinein, | 5:und wer | 6:eine Mauer | 5:durchbricht, | 7:den beißt | 8:eine Schlange.
+10:9	1:Wer | 2:Steine | 1:bricht, | 3:thut sich wehe | 4:daran; | 5:wer | 6:Holz | 5:spaltet, | 7:gefährdet sich | 8:daran. | -:—
+10:10	1:Wenn | 3:das Eisen | 2:stumpf ist, | 4:und er | 5:nicht | 6:die Schneide | 7:schärft, | 9:so muß er | 8:die Kräfte | 9:anstrengen; | 13:die Weisheit | -:(giebt) | 10:den Vorzug | 11,12:des Zurechtmachens.
+10:11	1:Wenn | 3:die Schlange | 2:sticht, | 4:weil keine | 5:Beschwörung | 4:da war, | 6:so hat | 8:der Mann | 9:mit der Zunge | 6:keinen | 7:Vorzug. | -:—
+10:12	1:Die Worte | 2:vom Munde | 3:des Klugen | 4:sind Gunst; | 5:aber die Lippen | 6:des Thoren | 7:verderben ihn.
+10:13	1:Der Anfang | 2:der Worte | 3:seines Mundes | 4:ist Thorheit, | 5:und | 6:sein Mund | 5:endigt | -:mit | 8:böser | 7:Tollheit.
+10:14	1:Ein Thor nur | 2:macht viele | 3:Worte. | 6:Der Mensch | 5:weiß | 4:nicht, | 7:was | 8:seyn wird, | 12:und wer | 9:von denen, die | 11:nach ihm | 10:seyn werden, | 13:kann es | 14:ihm | 13:sagen?
+10:15	1:Das Mühen | 2:der Thoren | 3:macht ihn matt, | 4:weil er | 5:nicht | 6:weiß | 8:zur | 9:Stadt | 7:zu gehen. | -:—
+10:16	1:Weh | 2:dir, | 3:Land, | 4:dessen König | 5:ein Bube ist, | 6:und dessen Fürsten | 7:am Morgen | 8:essen!
+10:17	1:Heil dir, | 2:Land, | 3:dessen König | 4,5:von edler Abkunft ist, | 6:und dessen Fürsten | 7:zur Zeit | 8:essen; | 9:in der Tapferkeit | 10:und nicht | 11:im Trinken | -:(Fürsten) sind.
+10:18	1:Durch Trägheit | 2:senkt sich | 3:das Gebälke, | 4:und durch Schlaffheit | 5:der Hände | 6:trieft es | 7:ins Haus. | -:—
+10:19	1:Zur Lust | 2:bereiten sie | 3:ein Essen, | 4:und Wein | 5:erfreuet | 6:das Leben; | 7:aber das Silber | 8:entspricht | 9,10:allem. | -:—
+10:20	1:Auch | 2:in deinem Gedanken | 5:fluche | 4:nicht | 3:dem König, | 6,7:und in deinen Schlafgemächern | 9:fluche | 8:nicht | 10:dem Reichen; | 11:denn | 12:der Vogel | 13:des Himmels | 14:entführt | 15,16:den Laut, | 17,18,19:und der Beschwingte | 20:verkündet | 21:das Wort.
+11:1	1:Wirf hin | 2:dein Brod | 3,4:über | 5:die Wasser, | 6:denn | 7:auf die Länge | 8:der Zeit | 9:wirst du es wiederfinden.
+11:2	1:Gieb | 2:einen Theil | 3:an sieben | 4:und auch | 5:an acht, | 6:denn | 8:du weißt | 7:nicht, | 9:welches | 11:Unheil | 10:entsteht | 12:auf | 13:Erden. | -:—
+11:3	1:Wenn | 2:sich | 3:die Wolken | 2:füllen | 4:mit Regen, | 7:werden sie ihn ausleeren | 5:auf | 6:die Erde, | 8:und wenn | 10:ein Holz | 9:fällt | 11:in Süden | 12:oder | 13:Norden | -:— | 14:wohin | 16:das Holz | 15:fällt, | 17:dort | 18:bleibt es.
+11:4	1:Wer | 2:den Wind | 1:beobachtet, | 4:wird | 3:nicht | 4:säen, | 5:und wer | 6:die Wolken | 5:betrachtet, | 8:wird | 7:nicht | 8:erndten.
+11:5	1:So wie | 2:du nicht | 3:weißt, | 4:welches | 5:der Weg | 6:des Windes, | -:noch | 7:die Gebeine | 8:im Leibe | 9:der Schwangern: | 10:so | 12:weißt du | 11:nicht | 13,14:das Werk | 15:Gottes, | 16:der | 18,19:das Ganze | 17:machen wird.
+11:6	1:Am Morgen | 2:säe | 3,4:deine Saat, | 5:auch am Abend | 7:laß | 8:deine Hand | 6:nicht | 7:rasten; | 9:denn | 11:du weißt | 10:nicht, | 12:welches | 13:da | 14:gelingt, | 15:ob dies | 16:oder | 17:jenes, | 18:oder ob | 19:beide | 20:zugleich | 21:gut werden.
+11:7	1:Und süß ist | 2:das Licht | 3:und angenehm | 4:für die Augen, | 6,7:die Sonne | 5:zu sehen.
+11:8	1:Denn | 2:wenn auch | 4:viele | 3:Jahre | 6:der Mensch | 5:lebt, | 8:er freue sich | 7:ihrer aller, | 9:und denke | 10,11:der Tage | 12:der Finsterniß, | 13:daß | 14:ihrer viel | 15:seyn werden, | 16:Alles, | 17:was noch kommt, | 18:ist eitel.
+11:9	1:Freue dich, | 2:Jüngling, | 3:deiner Kindheit, | 4:und sei frohen | 5:Herzens | 6:in den Tagen | 7:deiner Jugend, | 8:und wandle | 9:auf den Wegen | 10:deines Herzens | 11:und nach dem Anschauen | 12:deiner Augen, | 13:aber wisse, | 14:daß | 15:ob | 16:all | 17:diesem | 18:dich | 19:Gott | 18:führen wird | 20:ins Gericht.
+11:10	1:Und schaffe | 2:Gram | 3:aus deinem Herzen, | 4:und beseitige | 5:das Leiden | 6:von deinem Leibe, | 7:denn | 8:Kindheit | 9:und Jugendzeit | 10:sind eitel.
+12:1	1:Und gedenke | 2,3:deines Schöpfers | 4:in den Tagen | 5:deiner Jugend, | 6,7,8:ehe denn | 9:herankommen | 10:die Tage | 11:des Leidens | 12:und | 13:Jahre | 12:herannahen, | 14:da | 15:du sprechen wirst: | 17:Ich habe | 16:keinen | 19:Gefallen | 18:daran.
+12:2	1,2,3:Ehe denn | 4:finster wird | 5:die Sonne | 6:und das Licht | 7:und der Mond | 8:und die Sterne, | 9:und | 10:die Wolken | 9:wiederkommen | 11:nach | 12:dem Regen.
+12:3	1:An dem Tage, | 2:da | 3:die Hüter | 4:des Hauses | 2:wanken, | 5:und sich krümmen | 6,7:die Kriegsmänner, | 8:und | 9:die Müllerinnen | 8:feiern, | 10:weil | 11:ihrer immer weniger werden, | 12:und finster werden | 13:die | 14:durch die Gitter | 13:Schauenden.
+12:4	1:Und geschlossen werden | 2:die Thüren | 3:nach dem Markte, | 4:ob dem dumpfen | 5:Rauschen | 6:des Mahlens, | 7:und er starret | 8:bei dem Tone | 9:des Vogels, | 10:und gedämpft sind | -:(ihm) | 11:alle | 12:Töchter | 13:des Gesanges.
+12:5	1:Auch | 2:vor jeder Höhe | 3:fürchten sie sich, | 4:und Schrecknisse sind | 5:auf jedem Wege, | 6:und es verschmähet | 7:die Mandel, | 8:und es zeigt sich träge | 9:die Heuschrecke, | 10:und es versagt | 11:das Reizmittel, | 12:denn | -:bald | 13:geht | 14:der Mensch | 15:in | 17:sein ewiges | 16:Haus, | 18:und halten einen Umzug | 19:auf dem Markt | 20:die Klageleute.
+12:6	1,2,3:Ehe denn | 4,5:reißt | 7:die silberne | 6:Schnur, | 8:und bricht | 10:die goldene | 9:Schale, | 11:und zertrümmert wird | 12:der Krug | 13:an | 14:dem Quell, | 15:und zerschlagen | 16:das Rad | 17:an | 18:dem Born;
+12:7	1:Und zurückkehrt | 2:der Staub | 3:zur | 4:Erde, | 5:so wie er gewesen, | 6:und der Geist | 7:kehrt | 8:zu | 9:Gott, | 10:der | 11:ihn gegeben. | -:—
+12:8	1:Eitelkeit | 2:der Eitelkeiten, | 3:spricht | 4:der Kohelet, | 5:Alles | 6:ist Eitelkeit! | -:—
+12:9	1:Und was mehr darthut, | 2:daß | 3:Kohelet | 4:ein Weiser | 2:war, | 5:fortwährend | 6:lehrte er | 8,9:das Volk | 7:Erkenntniß | 10:und erwog | 11:und forschte, | 12:verfaßte | 14:viele | 13:Sprüche.
+12:10	1:Es trachtete | 2:Kohelet | 4,5:Werthvolles | 3:zu finden, | 6:was aufgezeichnet wird | 7:mit Recht, | 8:Worte | 9:der Wahrheit,
+12:11	1:Worte | 2:der Weisen, | 3:wie die Stacheln | 4:und wie | 5:eingeschlagene | 4:Nägel, | 6:der Männer | 7:der Versamlungen, | 8:die gegeben worden | 9:von | 10:einem | 9:Hirten.
+12:12	1:Was aber | 2:darüber ist, | 3:mein Sohn, | 4:da laß dich verwarnen; | 7:des vielen | 5,6:Büchermachens | -:nähme | 8:kein | 9:Ende, | 10:und | 11:vieles | 10:Predigen | 12:ermüdet | 13:den Leib.
+12:13	1:Im Schluß | 2:der Rede | 4:wird | 3:das Ganze | 4:verstanden: | 5,6:Gott | 7:fürchte | 8,9:und seiner Gebote | 10:wahre, | 11:denn | 12:dies ist | 13:der ganze | 14:Mensch.
+12:14	1:Denn | 2,3:jegliche | 4:That | 6:wird | 5:Gott | 6:bringen | 7:vor das Gericht | 8:über | 9:alles | 10:Verborgene, | 11:sie sei | 12:gut | 13:oder | 14:böse.

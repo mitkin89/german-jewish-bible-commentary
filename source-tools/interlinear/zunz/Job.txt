@@ -1,0 +1,1070 @@
+1:1	1:Ein Mann | 2:war | 3:im Lande | 4:Uz, | 5:Ijob | 6:mit Namen. | 7:Und es war | 8,9:derselbige Mann | 10:unschuldig | 11:und redlich, | 12,13:gottesfürchtig | 14:und | 15:das Böse | 14:meidend.
+1:2	1:Und es wurden | 2:ihm | 1:geboren | 3:sieben | 4:Söhne | 5:und drei | 6:Töchter.
+1:3	1:Und es war | 2:sein Viehstand: | 3,4:sieben tausend | 5:Schafe | 6,7:und drei tausend | 8:Kamele, | 9,10:und fünf hundert | 11,12:Joch Rinder | 13,14:und fünf hundert | 15:Eselinnen, | 16:und ein | 18:sehr | 17:zahlreiches | 16:Gesinde. | 19:Und es war | 20,21:derselbige Mann | 22:groß | 23:vor allen | 24,25:Söhnen des Morgenlandes.
+1:4	1:Und gingen | 2:seine Söhne | 3:und machten | 4:ein Gastmahl | 5:im Hause | 6:eines Jeglichen, | 7:seines Tages; | 8:so schickten sie hin | 9:und luden | 10:ihre drei | 11,12:Schwestern, | 13:zu essen | 14:und zu trinken | 15:mit ihnen.
+1:5	1:Und es geschah, | 2:wenn | 3:sie | 4,5:die Tage des Gastmahls | 3:hatten umgehen lassen, | 6:so schickte | 7:Ijob | 6:hin | 8:und rüstete sie, | 9:und machte sich | 10:am andern Morgen | 9:auf, | 11:und brachte | 12:Ganzopfer | 13,14:nach der Zahl Aller; | 15:denn, | 16,17:sprach Ijob, | 18:vielleicht | 19:haben | 20:meine Kinder | 19:gesündigt, | 21:und sich von | 22:Gott | 21:losgesagt | 23:in ihrem Herzen. | 24:So | 25:machte es | 26:Ijob | 27,28:alle Zeit.
+1:6	1:Und es geschah | 2:eines Tages, | 3:da kamen | 4,5:die Söhne Gottes, | 6:sich zu stellen | 7,8:vor den Ewigen, | 9:und es kam | 10:auch | 11:der Ankläger | 12:unter ihnen.
+1:7	1:Und | 2:der Ewige | 1:sprach | 3,4:zu dem Ankläger: | 5:Wo | 6:kommst du | 5:her? | 7:Da antwortete | 8:der Ankläger | 9,10:dem Ewigen, | 11:und sprach: | 12:Vom Streifen | 13:durch die Erde | 14:und von der Wanderung | 15:durch sie.
+1:8	1:Da sprach | 2:der Ewige | 3,4:zum Ankläger: | 5:Hast du | 6:Acht | 5:gehabt | 7:auf | 8,9:meinen Knecht Ijob, | 10:daß | 14:Keiner | 11:ist | 13:auf Erden | 12:wie er, | 15:unschuldig | 16:und redlich, | 17,18:gottesfürchtig | 19:und | 20:das Böse | 19:meidend?
+1:9	1:Da antwortete | 2:der Ankläger | 3,4:dem Ewigen, | 5:und sprach: | 6:Wohl umsonst | 7:fürchtet | 8:Ijob | 9:Gott?
+1:10	2:Hast | 3:du | 1:nicht | 4:eingehegt | 5:ihn, | 6,7:sein Haus | 8,9:und Alles, | 10,11:was sein ist, | 12:ringsum? | 13,14:Seiner Hände Werk | 15:hast du gesegnet, | 16:und seine Heerde | 17:ist weitverbreitet | 18:im Lande.
+1:11	1:Doch | 2:strecke | 3:nur | 4:deine Hand | 2:aus, | 5:und taste | 6:Etwas von | 7,8:dem Seinigen | 5:an | -:— | 9:ob er | 10:dir nicht | 11,12:ins Angesicht | 13:entsagen werde.
+1:12	1:Da sprach | 2:der Ewige | 3,4:zum Ankläger: | 5:Sieh, | 6:all | 7,8:das Seine | 9:ist in deiner Hand; | 10:nur | 11:an ihn | 13:lege | 12:nicht | 14:deine Hand! | 15:Und | 16:der Ankläger | 15:ging weg | 17:von | 18:dem Angesichte | 19:des Ewigen.
+1:13	1:Und es geschah | 2:eines Tages, | 3:als seine Söhne | 4:und seine Töchter | 5:aßen | 6:und | 7:Wein | 6:tranken | 8:im Hause | 9,10:ihres ältesten Bruders;
+1:14	2:Da kam | 1:ein Bote | 3,4:zu Ijob | 5:und sprach: | 6:Die Rinder | 7,8:pflügten | 9:und die Eselinnen | 10:weideten | 11,12:an ihrer Seite:
+1:15	1:Da fielen | 2:Scheba | 1:ein | 3:und führten sie fort, | 4,5:und die Buben | 6:schlugen sie | 7:mit der Schärfe | 8:des Schwertes; | 9:und ich entrann, | 10:nur | 11:ich | 12:allein, | 13,14:um es dir zu melden.
+1:16	1:Noch | 3:redete | 2:dieser, | 4:da | 5:kam | 4:ein anderer | 6:und sprach: | 7,8:Ein Feuer Gottes | 9:fiel | 10,11:vom Himmel | 12:und brannte | 13:an den Schafen | 14:und den Buben | 15:und verzehrte sie; | 16:und ich entrann, | 17:nur | 18:ich | 19:allein, | 20,21:um es dir zu melden.
+1:17	1:Noch | 3:redete | 2:dieser, | 4:da | 5:kam | 4:ein anderer | 6:und sprach: | 7:Die Kasdim | 8:stellten | 9:drei | 10:Haufen | 8:auf, | 11:und zogen | 12:über | 13:die Kamele | 11:her | 14:und führten sie fort, | 15,16:und die Buben | 17:schlugen sie | 18:mit der Schärfe | 19:des Schwertes; | 20:und ich entrann, | 21:nur | 22:ich | 23:allein, | 24,25:um es dir zu melden.
+1:18	1:Noch | 3:redete | 2:dieser, | 4:da | 5:kam | 4:ein anderer | 6:und sprach: | 7:Deine Söhne | 8:und deine Töchter | 9:aßen | 10:und tranken | 11:Wein | 12:im Hause | 13,14:ihres ältesten Bruders:
+1:19	1:Sieh, | 4:da kam | 2,3:ein gewaltiger Wind | 5:über | 6:die Wüste | 5:her, | 7:und stieß | 8:an die vier | 9:Zinnen | 10:des Hauses, | 11:daß es einstürzte | 12:über | 13:die jungen Leute | 14:und sie starben; | 15:und ich entrann, | 16:nur | 17:ich | 18:allein, | 19,20:um es dir zu melden.
+1:20	1:Da erhob sich | 2:Ijob, | 3:und zerriß | 4,5:sein Oberkleid | 6:und schor sich | 7,8:das Haupt, | 9:und fiel | 10:zur Erde | 11:und betete an,
+1:21	1:Und sprach: | 2:Nackt | 3,4:ging ich | 5:aus dem Leibe | 6:meiner Mutter, | 7:und nackt | 8:werde ich | 9:dorthin | 8:zurückkehren! | 10:Der Ewige | 11:gab, | 12:der Ewige | 13:nahm; | 14:es sei | 15:der Name | 16:des Ewigen | 17:gepriesen!
+1:22	1,2:Bei all dem | 4:sündigte | 5:Ijob | 3:nicht, | 6:und | 7:ließ | 6:nichts | 8:Thörichtes | 7:aus | 9:gegen Gott.
+2:1	1:Und es geschah | 2:eines Tages, | 3:da kamen | 4,5:die Söhne Gottes | 6:sich zu stellen | 7,8:vor den Ewigen, | 9:und es kam | 10:auch | 11:der Ankläger | 12:unter ihnen, | 13:sich zu stellen | 14,15:vor den Ewigen.
+2:2	1:Und | 2:der Ewige | 1:sprach | 3,4:zum Ankläger: | 5,6:Von wo | 7:kommst du her? | 8:Da antwortete | 9:der Ankläger | 10,11:dem Ewigen, | 12:und sprach: | 13:Vom Streifen | 14:durch die Erde | 15:und von der Wanderung | 16:durch sie.
+2:3	1:Da sprach | 2:der Ewige | 3,4:zum Ankläger: | 5:Hast du | 6:Acht | 5:gehabt | 7:auf | 8,9:meinen Knecht Ijob, | 10:daß | 14:keiner | 11:ist | 13:auf Erden | 12:wie er, | 15:unschuldig | 16:und redlich, | 17,18:gottesfürchtig | 19:und | 20:das Böse | 19:meidend? | 21:Und noch | 22:hält er fest | 23:an seiner Schuldlosigkeit, | 24:und so hast du mich gereizt | 25:wider ihn, | 26:ihn zu verderben, | 27:unverdient.
+2:4	1:Da antwortete | 2:der Ankläger | 3,4:dem Ewigen, | 5:und sprach: | 6:Haut | 7:vor | 8:Haut, | 9:und alles, | 10:was | 11:der Mensch hat, | 12:giebt er | 13:für | 14:sein Leben.
+2:5	1:Doch | 2:strecke | 3:nur | 4:deine Hand | 2:aus, | 5:und taste | 6,7:sein Bein | 8,9:und sein Fleisch | 5:an, | 10:ob er | 11:dir nicht | 12,13:ins Angesicht | 14:entsagen werde.
+2:6	1:Da sprach | 2:der Ewige | 3,4:zum Ankläger: | 5:Sieh, er | 6:ist in deiner Hand, | 7:nur | 8,9:seines Lebens | 10:wahre!
+2:7	1:Und | 2:der Ankläger | 1:ging weg | 3:von | 4:dem Angesichte | 5:des Ewigen, | 6,7:und schlug | 8:Ijob | 9,10:mit bösem Geschwür | 11,12:vom Fußballen | 13,14,15:bis zum Scheitel.
+2:8	1:Und er nahm | 2:sich | 3:eine Scherbe, | 4:um sich | 5:damit | 4:zu schaben; | 6,7:und saß | 8,9:in der Asche.
+2:9	1:Da sprach | 3:sein Weib | 2:zu ihm: | 4:Noch | 5:hältst du fest | 6:an deiner Schuldlosigkeit? | 7:preise | 8:Gott | 9:und stirb!
+2:10	1:Da sprach er | 2:zu ihr: | 3:Wie | 4:eine | 5:der Niederträchtigen | 6:redet, so redest du! | 7,8,9:Das Gute | 10:wollten wir annehmen | 11,12:von Gott, | 13,14:und das Böse | 16:wollten wir | 15:nicht | 16:annehmen? | 17,18:Bei all dem | 20:sündigte | 21:Ijob | 19:nicht | 22:mit seinen Lippen.
+2:11	1:Als | 2:drei | 3:Freunde | 4:Ijob's | 1:hörten | 5,6:all | 8:dieses | 7:Unglück, | 9:das | 10:über ihn | 9:gekommen, | 11:kamen sie | 12:ein jeglicher | 13:von seinem Orte, | 14,15:Elifas aus Teman | 16,17:und Bildad aus Schuach | 18,19:und Zofar aus Naamah, | 20:und verabredeten sich | 21:zusammen, | 22:hinzugehen, | 23,24:ihn zu bemitleiden | 25:und ihn zu trösten.
+2:12	1:Da hoben sie | 2,3:ihre Augen | 1:auf | 4:von ferne, | 5:und | 6:erkannten ihn | 5:nicht; | 7:und sie erhoben | 8:ihre Stimme | 9:und weinten. | 10:Und sie zerrissen | 11:ein jeglicher | 12:sein Oberkleid, | 13:und streueten | 14:Staub | 15,16:über ihre Häupter | 17:himmelwärts.
+2:13	1:Und sie saßen | 2:bei ihm | 3:auf der Erde | 4:sieden | 5:Tage | 6:und sieben | 7:Nächte, | 8:und Keiner | 9:redete | 10:zu ihm | 11:ein Wort, | 12:weil | 13:sie sahen, | 14:daß | 16:der Schmerz | 17:sehr | 15:groß war.
+3:1	1,2:Hernach | 3:that | 4:Ijob | 5,6:seinen Mund | 3:auf, | 7:und verfluchte | 8,9:seinen Tag.
+3:2	1:Und | 2:Ijob | 1:sing an | 3:und sprach:
+3:3	1:Es verschwinde | 2:der Tag, | 4:an dem | 3:ich geboren ward, | 5:und die Nacht, | 6:die gesprochen hat: | 8:Ein Männliches | 7:ist empfangen!
+3:4	1,2:Selbiger Tag | 3:sei | 4:finster! | 5:nicht | 6:bedenke ihn | 7:Gott | 8:von oben, | 9:und nicht | 10,11:bescheine ihn | 12:das Frühlicht.
+3:5	1:Es fordern ihn zurück | 2:Finsterniß | 3:und Todesschatten; | 4:es lagere sich | 5:über ihm | 6:Gewölk, | 7:es erschrecken ihn | 8:die Verdüsterer | 9:des Tageslichtes.
+3:6	1,2:Selbige Nacht | 3:entführe | 4:das Dunkel; | 5:nicht | 6:freue sie sich | 7:unter den Tagen | 8:des Jahres, | 9:unter der Zahl | 10:der Monde | 12:trete sie | 11:nicht | 12:auf.
+3:7	1:Siehe, | 2,3:selbige Nacht | 4:sei | 5:öde, | 7:es komme | 6:kein | 8:Jubel | 9:in sie.
+3:8	1:Es verwünschen sie | 2:die Verflucher | 3:des Geschicks: | 4:die bereit sind | 6:den Liwjatan | 5:aufzuregen!
+3:9	1:Es verfinstern sich | 2:die Sterne | 3:ihrer Morgendämmerung: | 4:sie harre | 5:des Sonnenlichts, | 6:und keins sei da; | 7:ja sie | 8:schaue | 7:nicht | 10:des Frühroths | 9:Wimpern.
+3:10	1:Weil sie | 2:nicht | 3:verschlossen | 4:die Pforten | 5:meines Mutterleibes, | 6:und nicht verhüllt | 7:das Mühsal | 8:vor meinen Augen.
+3:11	1:Warum | 4:starb ich | 2:nicht | 3:vom Mutterschoße weg? | 5:Wie ich aus dem Leibe | 6:kam, | 1:warum | 7:verschied ich | 2:nicht!
+3:12	1:Warum | 2:nahm mich | 3:der Schoß | 2:auf? | 4:und warum | 5:die Brüste, | 6:daß | 7:ich sog?
+3:13	1,2:Denn jetzt | 3:läg' ich | 4:und ruhete; | 5:ich schliefe, | 6:dann | 7,8:wäre mir wohl,
+3:14	1,2:Bei Königen | 3,4:und Gebietern der Erde, | 5:die | 6:Trümmer | 5:aufbauen | 7:für sich;
+3:15	1:Oder | 2:bei | 3:Fürsten, | 4:die Gold | 5:haben, | 6:die | 7:ihre Häuser | 6:füllen | 8:mit Silber.
+3:16	1:Oder | 2,3:gleich verscharrter Fehlgeburt | 5:wäre ich | 4:nicht | 5:da; | 6:gleich Kindern, | 7:die noch nicht | 9:das Licht | 8:geschauet.
+3:17	1:Dort, | 2:wo die Unruhigen | 3:aufhören | 4:zu toben, | 5:und dort, | 6:wo sich erholen | 8:an Kraft | 7:Ermattete;
+3:18	1:Allzumal | 2:die Gefesselten | 3:rasten, | 4:nicht | 5:hören | 6:die Stimme | 7:des Treibers,
+3:19	1:Der Kleine | 2:und der Große | 4:sind | 3:dort | 4:eins, | 5:und der Sklav | 6:ist frei | 7:von seinem Herrn.
+3:20	1:Warum | 2:giebt sie | 3:dem Mühseligen | 4:das Licht, | 5:und Leben | 6:den betrübten | 7:Gemüthern?
+3:21	1:Die | 2:des Todes | 1:harren, | 3:und er kommt nicht, | 4:und nach ihm graben | 5:mehr denn nach Schätzen;
+3:22	1:Die | 2,3:zum Reigen | 1:tanzen, | 4:hüpfen, | 5:wenn | 6:sie | 7:ein Grab | 6:finden.
+3:23	1:Warum dem Manne, | 2:dessen | 3:Weg | 4:verhüllt war, | 5:den | 6:Gott | 7:vor ihm | 5:verzäunte
+3:24	1:Denn | 3:meiner Speise | 5:ging | 4:mein Gestöhn | 2:voran, | 6:und | 7:mit meinem Trank | 6:ergossen sich | 8:meine Klagen.
+3:25	1:Doch, | 2,3:wovor ich gezittert, | 4:das traf mich; | 5:was | 6:ich gefürchtet, | 7:das kam | 8:über mich.
+3:26	1:Nicht hatt' ich | 2:Ruhe, | 3:nicht | 4:Rast, | 5:und nicht | 6:Erholung, | 7:und dennoch kam | 8:das Schrecken.
+4:1	1:Da antwortete | 2,3:Elifas aus Teman | 4:und sprach:
+4:2	1:Wenn wir | 2:einen Spruch | 1:erheben | 3:zu dir, | 4:wirst du überdrüssig werden? | 5:Doch | 6:die Worte | 5:zurückhalten, | 7:wer | 8:vermag's?
+4:3	1:Sieh, | 2:du belehrtest | 3:Viele, | 4:und | 5:erschlaffte | 4:Hände | 6:stärktest du.
+4:4	1:Den Strauchelnden | 2:richteten | 3:deine Worte | 2:auf, | 4:und | 5:sinkende | 4:Knie | 6:kräftigtest du:
+4:5	1,2:Doch nun | 3:kommt es | 4:zu dir, | 5:und du wirst überdrüssig; | 6:es langt | 7:an dich, | 8:und du bist überrascht.
+4:6	1:Wie? War | 2:deine Gottesfurcht | 3:dein Vertrauen? | 4:(War) deine Hoffnung | 5:wie die Unschuld | 6:deines arglosen Wandels?
+4:7	1,2:Bedenke doch, | 3,4:wer ist's, | 5:der schuldlos | 6:umgekommen? | 7:Und wo | 9:sind | 8:die Redlichen | 9:je vertilgt worden?
+4:8	1,2:Wie ich sah', | 3:die | 4:Unheil | 3:gepflügt, | 5:und | 6:Verderbliches | 5:gesäet, | 7:die ernteten es;
+4:9	1:Vom Anhauche | 2:Gottes | 3:kamen sie um, | 4:und vom Odem | 5:seiner Nase | 6:vergingen sie.
+4:10	1,2:Gebrüll des Löwen | 3,4:und Schrei des Leoparden, | 5:und das Gebiß | 6:des Jungleuen | 7:ward zerschmettert;
+4:11	1:Der Leu | 2:irrte umher | 3,4:aus Mangel an Beute; | 5,6:und die Jungen der Löwin | 7:wurden versprengt. | -:—
+4:12	1:Aber zu mir | 3:schlich | 2:ein Spruch, | 4:und | 5:mein Ohr | 4:vernahm | 6:ein Geflüster | 7:davon;
+4:13	1:Im Gewirr | 2,3:der Nachtgesichte, | 4:wenn | 5:Betäubung | 6,7:die Menschen | 4:befällt,
+4:14	2:Wandelte mich | 1:Furcht | 3:und Beben | 2:an, | 6:und durchschauerte | 4:all | 5:mein Gebein.
+4:15	1:Und ein Geist | 4:schwebte | 2,3:an meinem Angesicht | 4:vorüber, | 5:es sträubte sich | 6:das Haar | 7:meines Leibes.
+4:16	1:Es stand | -:— | 2,3:ich erkannte nicht | 4:sein Aussehen | -:— | 5:ein Gebild | 6,7:vor meinen Augen; | 8:ein Säuseln | -:— | 9:und eine Stimme | 10:hörte ich:
+4:17	1:Ist wohl der Mensch | 3:gerechter | 2:denn Gott? | 4:oder | 6:reiner | 5:denn sein Schöpfer | 7:der Mann?
+4:18	1:Sieh, | 2:seinen Knechten | 4:trauet er | 3:nicht, | 5:und seine Engel | 6:zeihet er | 7:der Schlaffheit;
+4:19	1:Wie vielmehr | 2:die Bewohner | 3,4:der Lehmhäuser, | 7:gegründet | 5,6:im Staube, | 8:die | 9,10:gleich Mottenfraß | 8:verwittern;
+4:20	1:(Die) zwischen Morgen | 2:und Abend | 3:zertrümmert sind, | 4,5:unbemerkt | 6:auf immer | 7:dahin schwinden.
+4:21	1:Ist | 3:ihr Edelsies | 4:in ihnen | 2:abgebrochen, | 5:sterben sie | 6:nicht | 7:sonder Weisheit?
+5:1	1,2:Rufe nur, | 4:antwortet dir | 3:Jemand? | 5:Und zu | 6:wem | 7:von den Heiligen | 8:mögest du dich wenden?
+5:2	1:Traun! | 2:den Thoren | 3:brächte um | 4:die Entrüstung, | 5:und den Schwätzer | 6:tödtete | 7:der Eifer.
+5:3	1,2:Sah ich | 3:einen Thoren | 4:Wurzel schlagen, | 5:so nannte ich | 6:seine Luststätte | 7:eine vergängliche.
+5:4	1:Fern bleiben | 2:seine Söhne | 3:vom Heil, | 4:und werden unterdrückt | 5:im Thor, | 6:und Niemand | 7:rettet.
+5:5	1,2:Seine Ernte | 4:isset | 3:der Hungrige, | 5,6:und aus den Dornhecken hervor | 7:nimmt er sie; | 8,9:und der Räuber schnappt | 10:nach seinem Reichthum.
+5:6	1:Denn | 2:nicht | 3:geht | 4:aus dem Staube | 3:auf | 5:das Unheil, | 6:und dem Erdboden | 8:entsprosset | 7:nicht | 9:das Mühsal;
+5:7	1:Sondern | 2:ein Mensch | 4:wird | 3:zum Mühsal | 4:geboren, | 5:wie die Söhne | 6:der Flamme | 8:den Flug | 7:erheben.
+5:8	1,2:Doch ich | 3:wandte mich | 4,5:zu Gott, | 6,7:und Gott | 8:stellte ich anheim | 9:meine Sache.
+5:9	1:Der | 2:Großes | 1:thut, | 3,4:nicht zu fassen, | 5:Wunderbares, | 6,7,8:nicht zu zählen;
+5:10	1:Der | 2:Regen | 1:giebt | 3:auf | 4:die Fläche | 5:der Erde, | 6:und | 7:Wasser | 6:sendet | 8:auf | 9:die Fläche | 10:der Fluren:
+5:11	1:Daß er setzen werde | 2:die Niedern | 3:in die Höhe, | 4:und die Trauernden | 5:in ragendes | 6:Glück.
+5:12	1:Er vereitelt | 2:die Anschläge | 3:der Listigen, | 4:und | 6:ihre Hände | 5:vollführen | 4:nicht | 7:zur Wirklichkeit.
+5:13	1:Er fängt | 2:die Klugen | 3:in ihrer List, | 4:und der Rathschluß | 5:der Ränkemacher | 6:wird übereilt.
+5:14	1:Am Tage | 2:stoßen sie | 3:auf Finsterniß, | 4:und wie Nachts | 5:tappen sie | 6:am Mittage.
+5:15	1:Und er rettet | 2:vom Schwerte, | 3:von ihrem Munde, | 4:und aus | 5:der Gewaltigen | 4:Hand | 6:den Dürftigen.
+5:16	1:Und | 2:dem Elenden | 1:wird | 3:Hoffnung, | 4:und | 5:der Frevelmuth | 4:schließt | 6:den Mund.
+5:17	1:Siehe, | 2:Heil | 3:dem Sterblichen, | 4:den | 5:Gott | 4:straft! | 8:So | 9:verwirf denn | 8:nicht | 7:des Allmächtigen | 6:Zucht!
+5:18	1,2:Denn er | 3:verwundet | 4:und verbindet; | 5:er schlägt | 6,7:und seine Hände | 8:heilen.
+5:19	1:In sechs | 2:Nöthen | 3:rettet er dich, | 4:auch in sieben | 6:kommt | 8:das Uebel | 5:nicht | 7:an dich.
+5:20	1:In Hungersnoth | 2:löset er dich | 3:vom Tode, | 4:und im Kriege | 5:von den Händen | 6:des Schwertes.
+5:21	3:Geborgen bist du | 1:vor | 2:der Zunge | 1:Streichen, | 4:und | 5:hast | 4:nichts | 5:zu fürchten, | 7:wenn | 6:die Verwüstung | 8:kommt.
+5:22	1:Der Verwüstung | 2:und des Hungers | 3:kannst du lachen, | 4,5:und vor dem Gethier des Landes | 7:brauchst du dich | 6:nicht | 7:zu fürchten.
+5:23	1:Denn | 2:mit | 3:den Steinen | 4:des Feldes | 5:bist du im Bunde, | 6:und das Gethier | 7:des Feldes | 8:hat | 9:mit dir | 8:Frieden gemacht.
+5:24	1:So bist du gewiß, | 2:daß | 4:deine Hütte | 3:friedlich ist, | 5:und überschaust du | 6:deine Trift, | 7,8:es fehlt Keines;
+5:25	1:Und du bist gewiß, | 2:daß | 4:dein Same | 3:zahlreich ist, | 5:und deine Nachkommen | 6:wie das Kraut | 7:der Erde.
+5:26	1:Du gehst | 2:im Alter | 3,4:zu Grabe, | 5:wie | 6:der Garbenhaufen | 5:eingefahren wird | 7:zur Zeit.
+5:27	1:Siehe, | 2:das | 3:haben wir erforscht, | 4,5:so ist's! | 6:Vernimm's | 7:und | 8:merk' es | 9:auch | 7:du.
+6:1	1:Und | 2:Ijob | 1:antwortete | 3:und sprach:
+6:2	1:Könnte doch | 2,3:gewogen werden | 4:mein Gram! | 5,6:Und mein Unglück, | 8:könnte man es | 7:auf die Wagschalen | 8:heben | 9:ganz!
+6:3	1,2:Doch nun | 5:ist er schwerer, | 3:als der Sand | 4:der Meere; | 6,7:darum | 9:keuchen | 8:meine Worte.
+6:4	1:Denn | 3:des Allmächtigen | 2:Pfeile | 4:stecken in mir, | 5:deren | 6:Gift | 8:meine Seele | 7:trinkt; | 9:die Schrecken | 10:Gottes | 11:sind gerüstet gegen mich.
+6:5	1:Schreiet wohl | 2:der Waldesel | 3,4:beim Grase? | 5,6:Brüllt denn | 7:der Ochse | 8,9:bei seinem Futter?
+6:6	1:Kann (aber) gegessen werden | 2:Fades, | 3,4:Ungesalzenes? | 5,6:Ist denn | 7:Wohlgeschmack | 9:in des Dotters | 8:Schleim?
+6:7	1:Es weigert | 3:meine Seele, | 2:anzurühren | 4:jene | 5:Lügen-Kost | 6:für mich! | -:—
+6:8	1,2:O daß | 4:mein Wunsch | 3:einträfe, | 5:und meine Hoffnung | 7:Gott | 6:gewährte!
+6:9	1:Wollte | 2:Gott | 1:doch | 3:mich zermalmen, | 5:seine Hand | 4:lösen | 6:und mich abreißen.
+6:10	1:Und | 2:noch | 1:wird es | 3:mein Trost | 1:seyn, | -:— | 4:wind' ich mich auch | 5:in Krämpfen, | 7:und er schont | 6:nicht, | -:— | 8:daß | 9:ich nicht | 10:verleugnet | 11:die Aussprüche | 12:des Heiligen.
+6:11	1:Was ist | 2:meine Kraft, | 3:daß | 4:ich harrete? | 5:Was ist | 6:mein Ziel, | 7:daß | 9:ich | 8:ausdauerte?
+6:12	1:Wenn | 2:Kraft | 3:der Steine | 4:meine Kraft, | 5:wenn | 6:mein Fleisch | 7:von Erz wäre:
+6:13	1:Hätt' ich dann | 2:keine | 3:Hülfe | 4:in mir, | 5:und | 6:wäre | 5:der Verstand | 6:entrückt | 7:von mir
+6:14	1:Zu dem, | 2:der seinem Freunde | 3:Liebe | 1:verund | 4:die Furcht | 5:vor dem Allmächtigen | 6:fahren läßt? | -:—
+6:15	1:Meine Freunde | 2:sind falsch | 3,4:wie Flüsse, | 5,6:wie Bäche der Thäler | 7:verschwinden sie,
+6:16	1:Die trübe sind | 2,3:von Eis, | 4:in die | 6:der Schnee | 5:sich birgt.
+6:17	1:Zur Zeit, | 2:wo sie erhitzt werden, | 3:schwinden sie; | 4:bei der Glut | 5:versiegen sie | 6:weg von ihrer Stätte.
+6:18	1:Es winden sich | 2:die Pfade | 3:ihres Laufes, | 4:steigen auf | 5:in das Oede | 6:und verlieren sich.
+6:19	1:Hinschauen | 2:die Reisezüge | 3:Tema's, | 4:die Karawanen | 5:Scheba's | 6:hoffen | 7:auf sie:
+6:20	1:Stehen beschämt, | 2,3:weil sie vertrauet, | 4,5:sie kommen herbei | 6:und erröthen.
+6:21	1:Traun, | 2,3:ihr seid nun | 4,5:ein Solcher; | 6:ihr fürchtet | 7:das Schreckliche | 8:und habt es gefürchtet.
+6:22	1,2:Sagt' ich denn: | 3,4:schenket mir, | 5:und aus eurem Vermögen | 6:bestechet | 7:für mich?
+6:23	1:Und rettet mich | 2,3:von Feindes Hand, | 4:und aus der Hand | 5:der Uebermüthigen | 6:löset mich?
+6:24	1:Belehret mich | 2,3:und ich will schweigen; | 4,5:und worin ich gefehlt, | 6,7:bedeutet mir.
+6:25	1:Wie | 2:eindringlich sind | 4:schlichte | 3:Worte! | 5:Doch | 6,7:was will darthun | 8:Euresgleichen?
+6:26	3:Denkt ihr denn daran, | 2:Reden | 1:darzuthun? | 4:Und in den Wind zu schlagen | 6:vergebliche | 5:Worte?
+6:27	1:Vielmehr | 4:ihr verschüttet | 2,3:die Verwaisten, | 5:und untergrabet | 6,7:wider euren Nächsten.
+6:28	1:Und nun | 2:gefalle es euch, | 3:wendet euch | 4:gegen mich! | 5,6:und euch ins Angesicht, | 7:ob | 8:ich lüge.
+6:29	1,2:Kehret um jetzt, | 3:kein | 5:Falsch | 4:sei, | 6,7:kehret um | 8:noch einmal! | 9:mein Recht | 10:bleibt auf ihr;
+6:30	1:Oder ist | 3:Falsch | 2:auf meiner Zunge? | 4:Kann | 5:mein Gaumen | 6:nicht | 8:Frevelhaftes | 7:spüren?
+7:1	1:Hat nicht | 3:der Mensch | 2:eine Dienstzeit | 4,5,6:auf Erden? | 7:Und sind nicht wie | 8:des Löhners | 7:Tage | 9:seine Tage?
+7:2	1:Wie dem Knechte, | 2:der | 3:nach dem Schatten | 2:lechzt, | 4:und wie dem Löhner, | 5:der | 6:seinen Werklohn | 5:erwartet;
+7:3	1:So | 2:wurden | 3:mir | 2:zugetheilt | 4:Monde | 5:des Ungemachs | 6:und Nächte | 7:des Mühsals | 9:mir | 8:zugezählt.
+7:4	1,2:Leg' ich mich, | 3:so sprech' ich: | 4:Wann | 5:steh' ich doch auf, | 6,7:und der Abend | 6:hat seinen Lauf zurückgelegt! | 8,9:Und ich wälze mich satt | 10,11:bis zur Dämmerung.
+7:5	2:Mein Leib | 1:ist gekleidet | 3:in Gewürm | 4,5,6:und Erdkruste, | 7:meine Haut | 8:birst | 9:und löset sich auf.
+7:6	1:Meine Tage | 2:eilen schneller | 3:denn | 4:ein Gewebe, | 5:und gehen zu Ende | -:— | 6,7:es gebricht der Faden.
+7:7	1:Bedenke, | 2:daß | 3:ein Hauch | 4:mein Leben; | 5,6:nie wieder | 7:wird mein Auge | 9:das Glück | 8:schauen.
+7:8	1:Nicht | 2:erblicken wird mich | 4:des Schauenden | 3:Auge; | 5:(noch sind) deine Augen | 6:auf mich, | 7:und ich bin nicht mehr.
+7:9	1:Die | 2:Wolke | 1:vergeht | 3:und schwindet; | 4:so | 5:wer | 6:in die Gruft | 5:sinkt, | 8:kommt | 7:nicht | 8:herauf.
+7:10	1:Nicht | 2:kehrt er | 3:mehr | 4:in sein Haus | 2:zurück, | 5:und nicht | 6:kennt ihn | 7:wieder | 8:seine Stätte.
+7:11	1,2:So will ich denn auch | 3:nicht | 4:wehren | 5:meinem Munde, | 6:will reden | 7,8:im Drange meiner Seele, | 9:will klagen | 10,11:mit betrübtem Gemüthe:
+7:12	2:Bin ich | 1:ein Meer, | 3:oder | 4:ein Seeungethüm, | 5:daß | 6:du | 7:um mich | 8:eine Hut | 6:stellst?
+7:13	1:Denn, | 2:denk' ich: | 4:mein Bett | 3:wird mir Linderung geben, | 6:meinen Harm | 5:mir tragen helfen | 7:meine Lagerstätte;
+7:14	1:So schreckst du mich | 2:mit Träumen, | 3:und mit Nachtgesichten | 4:ängstest du mich,
+7:15	1:Daß ich | 3:mich | 2:erwürgen möchte, | 4:den Tod | 5:von meinen eigenen Gebeinen.
+7:16	1:Ich verwarf's; | 4:werd' ich doch | 2:nicht | 3:ewig | 4:leben; | 5:laß auch du | 6:von mir! | 7:denn | 8:ein Dunst | 9:sind meine Tage.
+7:17	1:Was ist | 2:ein Mensch, | 3:daß | 4:du ihn so groß hältst, | 5:und | 7:auf ihn | 6:stellest | 8:deinen Sinn?
+7:18	1:Daß du ihn heimsuchest | 2:jeglichen Morgen, | 3:und jeglichen Augenblick | 4:ihn prüfest?
+7:19	2:Nicht | 1:so lang | 3:wendest du | 4:von mir | 3:dich ab; | 5:du | 6:lässest mich | 5:nicht, | 7:bis | 8:ich | 9:meinen Speichel | 8:verschlucke.
+7:20	1:Hab' ich gesündigt, | 2,3:was thu' ich | 4:dir, | 5,6:Beobachter des Menschen? | 7:Warum | 8:hast du mich-hin gestellt | 10:dir | 9:zum Anstoß, | 11:und daß | 12:ich mir selbst | 13:zur Last | 11:werde?
+7:21	1:Und warum | 3:hebst du | 2:nicht | 3:weg | 4:meine Missethat | 5:und schaffest fort | 6,7:meine Schuld? | 8:Denn | 9:nun | 11:läg' ich | 10:im Staube, | 12:und suchtest du mich, | 13:ich wäre nicht da.
+8:1	1:Da antwortete | 2,3:Bildad aus Schuach | 4:und sprach:
+8:2	1,2:Wie lang | 3:wirst du | 4:solches | 3:reden? | 5:Und | 6:viel | 5:Wind | 7:die Worte | 8:deines Mundes?
+8:3	1:Sollte Gott | 2:krümmen | 3:das Recht? | 4:Und | 5:der Allmächtige | 6:krümmen | 7:die Gerechtigkeit?
+8:4	1:Wenn | 2:deine Kinder | 4:gegen ihn | 3:gesündigt, | 5:so ließ Er sie hinfahren | 6:an der Hand | 7:ihrer Missethat.
+8:5	1:Wenn | 2:du | 4,5:Gott | 3:suchst, | 6:und zum | 7:Allmächtigen | 8:flehest;
+8:6	1:Wenn | 4:du | 2:lauter | 3:und redlich | 4:wirst: | 5:gewiß, | 6:dann | 7:wird Er wachen | 8:über dich | 9:und wiederherstellen | 11:deine schuldlose | 10:Hütte.
+8:7	1:Und | 2:dein Früheres | 1:wird | 3:gering seyn; | 4:denn dein Späteres | 5:wird | 6:sehr | 5:hoch aufschiessen.
+8:8	1:Denn | 2,3:frage nur an | 4:bei | 5:frühern | 4:Geschlechtern, | 6:und schicke dich an | 7:zu forschen | 8:bei ihren Vätern:
+8:9	-:— | 1:Denn | 2:von gestern | 3:sind wir | 4,5:und wissen Nichts; | 6:denn | 7:ein Schatten | 8:sind unsere Tage | 9,10:auf Erden | -:—
+8:10	1:Wahrlich, | 2:die | 3:werden belehrend | 5:zu dir | 4:sprechen, | 6:und aus ihrem Herzen | 8:Reden | 7:hervorbringen:
+8:11	1:Wächst | 2:Schilf | 1:auf | 3,4:im Sumpflosen? | 5:Schießt hoch | 6:das Ried, | 7,8:wo kein Wasser?
+8:12	1:Noch | 2:ist's im Grünen, | 3:(noch) nicht | 4:abgepflückt, | 5,6:und gleich allem | 7:Grase | 8:verdorrt es.
+8:13	1:Also | 2:ergeht es | 3:allen | 4,5:Gottvergessenen; | 6:so | 8:schwindet | 7:des Ruchlosen | 6:Hoffnung.
+8:14	1,2:Ein Nichts | 3:ist dessen Vertrauen, | 4,5:und ein Spinngewebe | 6:seine Zuversicht.
+8:15	1:Er lehnt sich | 2,3:an sein Haus, | 4,5:er steht nicht; | 6,7:er hält sich daran, | 8,9:er bleibt nicht aufrecht.
+8:16	1,2:Saftvoll steht er da, | 3,4:vor der Sonne, | 5,6:und über seinen Garten | 8:reicht | 7:sein Gesproß;
+8:17	1,2:Auf dem Haufen | 4:schlingen sich | 3:seine Wurzeln, | 5,6:ein Steingemäuer | 7:ersieht er sich:
+8:18	1,2:Entreißt er ihn aber | 3:seiner Stätte, | 4,5:so verläugnet sie ihn: | 6,7:Ich habe dich nie gesehen!
+8:19	1:Siehe, | 2:so ist | 3:sein wonnereicher | 4:Lauf! | 5:Aber diesem Staube | 7:entsprossen | 6:Andere.
+8:20	1:Siehe, | 2:Gott | 4:verwirft | 5:den Unschuldigen | 3:nicht, | 6:und | 7:faßt | 6:nicht | 8:bei der Hand | 9:die Bösen.
+8:21	1:Indeß | 2:er | 3:des Lachens | 2:füllt | 4:deinen Mund, | 5:und deine Lippen | 6:des Jubels:
+8:22	2:Kleiden sich | 1:deine Hasser | 3:in Schmach, | 4:und das Zelt | 5:der Frevler | 6:ist nicht mehr da!
+9:1	1:Da antwortete | 2:Ijob | 3:und sprach:
+9:2	1:Fürwahr, | 2:ich weiß, | 3:daß | 4:dem so; | 5:denn wie | 6:will | 7:der Mensch | 6:Recht haben | 8:mit | 9:Gott?
+9:3	1,2:Begehrte er | 4:mit ihm | 3:zu rechten, | 5:nicht | 6:würde er ihn zum Antworten bringen | 7:auf Eines | 8:von | 9:Tausend.
+9:4	1:Weisen | 2:Sinnes | 3:und gewaltiger | 4:Stärke, | 5:wer | 6:trotzte | 7:ihm | 8:und bliebe unversehrt?
+9:5	1:Er versetzt | 2:Berge | 3:und | 4:sie vermuthen es | 3:nicht, | 5:die | 6:er umkehrt | 7:in seinem Zorn.
+9:6	1:Er rüttelt | 2:die Erde | 3:von ihrer Stelle, | 4:daß ihre Säulen | 5:erbeben.
+9:7	1:Er befiehlt | 2:der Sonne, | 3:daß sie nicht | 4:aufgehe, | 5:und | 6:die Sterne | 7:versiegelt er.
+9:8	1:Er spannte | 2:die Himmel | 3:allein, | 4:und trat | 5:nieder | 7:des Meeres | 6:Höhen.
+9:9	1:Er schuf | 2:den Bären, | 3:Orion | 4:und Plejaden | 5:und | 6:des Südens | 5:Kammern.
+9:10	1:Er thut | 2:Großes, | 3:das | 4:nicht | 5:zu fassen, | 6:und Wunderbares, | 7:das | 8:nicht | 9:zu zählen.
+9:11	1:Sieh, | 2:zöge er | 3:an mir | 2:vorbei, | 5:ich sähe | 4:nichts; | 6:und schwebte er dahin, | 8:ich merkte | 7:nichts | 9:von ihm.
+9:12	1:Siehe, | 2:raffte er hin, | 3:wer | 4:will ihn zurückholen? | 5:Wer | 6:will | 7:zu ihm | 6:sprechen: | 8:Was | 9:thust du?
+9:13	1:Gott | 3:wendet | 2:nicht | 4:seinen Zorn, | 5,6:unter diesem | 7:sinken hin | 9:die trotzenden | 8:Stützen.
+9:14	3:Ich | 1,2:nun gar | 4:sollte ihm widerreden, | 6:meine Worte | 5:wählen | 7:gegen ihn?
+9:15	1:Der ich, | 2:wenn | 3:gerecht, | 4:nicht | 5:demüthig seyn, | 6:zu meinem Verurtheiler | 4:nicht | 7:flehen würde.
+9:16	1:Wenn | 2:ich gerufen, | 3:und er geantwortet hätte; | 5:ich glaubte | 4:nicht, | 6:daß | 7:er | 8:auf meine Stimme | 7:merkt.
+9:17	1:Er, der | 2:im Sturme | 3:mich entrückt, | 4:und | 5:meine Wunden | 4:gemehrt | 6:— unverschuldet;
+9:18	2:Er läßt mich | 1:nicht | 3:zu | 4:Athem | 3:kommen; | 5:sondern | 6:sättigt mich | 7:mit Bitterkeiten.
+9:19	1:Gilt | 2:Stärke, | 4:da ist | 3:der Gewaltige! | 5:und gilt | 6:Recht, | 7:wer | 8:ladet vor für mich?
+9:20	1:Wenn | 2:ich (aber) gerecht bin, | 4:soll mich | 3:mein Mund | 4:verdammen? | 5:Bin | 6:ich | 5:unschuldig, | 7:soll er mich der Tücke zeihen?
+9:21	1:Bin | 2:ich | 1:unschuldig, | 3,4:sollt' ich | 5:meine Seele | 3,4:verkennen? | 6:Soll ich | 7:mein Leben | 6:verwerfen?
+9:22	2:Es ist | 1:eins, | 5:sprech' ich | 3,4:darum, | 6:den Unschuldigen | 7:und den Schuldigen | 9:vernichtet | 8:er.
+9:23	1:Wenn | 2:eine Geißel | 3:tödtet, | 4:unversehens, | 7:so spottet er | 5:der Herzensangst | 6:der Unschuldigen.
+9:24	1:Die Erde | 2:ist hingegeben | 3:in | 4:Frevlers | 3:Hand; | 6:ihrer Richter | 5:Blicke | 7:verhüllt er. | 8:Wenn | 9:nicht | 10:also, | 11:wer | 12:ist's? —
+9:25	1:Und meine Tage, | 2:die flüchtiger waren | 3:denn | 4:Läufer, | 5:flohen, | 7:sahen | 6:kein | 8:Glück.
+9:26	1:Sie fuhren dahin | 2:mit | 3:den Schiffen | 4:Ebeh's, | 5:wie der Adler | 6:stößt | 7:auf | 8:den Fraß.
+9:27	1:Wenn | 2:ich denke: | 3:ich will vergessen | 4:mein Grübeln; | 5:will ablegen | 6:meinen Unmuth | 7:und mich erheitern:
+9:28	1:So bangt mir | 2:vor all | 3:meinen Leiden, | 4:ich weiß, | 7:du würdest mich | 6:nicht | 7:ungequält lassen.
+9:29	1:Ich | 2:soll verdammt seyn; | 3:wozu | 4:nun | 6:mich | 5:eitel | 6:mühen?
+9:30	1:Wenn | 2:ich mich gebadet hätte | 3:in | 4,5:Schneewasser, | 6:und mich geläutert | 7:mit der Reine | 8:meiner Hände:
+9:31	1:Dann | 3:würdest du mich tauchen | 2:in Schlamm, | 4:daß es | 5:meine Gewänder | 4:besudelte.
+9:32	1:Denn | 2:nicht | 3:ein Mann, | 4:wie ich, | 5:kann ihm entgegnen: | 6:Laß uns | 6,7:zusammengehn | 8:vor Gericht!
+9:33	1:Daß nicht | 2:ist | 3:zwischen uns | 4:ein Schiedmann, | 5:der | 6:seine Hand | 5:legte | 7:auf | 8:uns beide!
+9:34	1:Er hebe weg | 2:von mir | 3:seinen Stab, | 4:und sein Schrecken | 6:ängste mich | 5:nicht:
+9:35	1:Reden wollt' ich | 2:und | 3:ihn | 2:nicht | 3:fürchten; | 4:denn | 6:solches liegt | 5:nicht | 7,8:in mir.
+10:1	2:Meine Seele | 1:hadert | 3:mit meinem Leben. | 5:Frei | 4:auslassen will ich | 6:meine Gedanken, | 7:will reden | 8:mit meinem betrübten | 9:Gemüth;
+10:2	1:Sprechen will ich | 2:zu | 3:Gott: | 5:Verdamme mich | 4:nicht! | 6:Laß mich wissen, | 7,8:weßwegen | 9:du mich befehdest.
+10:3	1:Steht | 2:dir's | 1:an, | 3:daß | 4:du bedrückest? | 5:daß | 6:du mißhandelst | 8:deiner Hände | 7:Werk, | 9:und | 10:den Rath | 11:der Frevler | 12:bestrahlest?
+10:4	3:Hast du | 1:Augen | 2:des Fleisches? | 4:Oder | 7:siehst du, | 5:wie | 6:ein Mensch | 5:sieht?
+10:5	1:Sind wie | 2:des Menschen | 1:Tage | 3:deine Tage? | 4:oder | 5:deine Jahre | 6:gleich dem Lebensalter | 7:des Mannes?
+10:6	1:Wenn | 2:du nachspürtest | 3:meinem Vergehen, | 4:und meiner Sünde | 5:nachforschtest:
+10:7	1,2:Weißt du auch, | 3:daß | 5:ich | 4:nicht | 5:schuldig wäre: | 6:so ist doch keine | 8:Rettung | 7:von deiner Hand.
+10:8	1:Deine Hände | 2:hatten mich geformt | 3:und gefertigt, | 4:übereinstimmend | 5:von allen Seiten | 6:— und du zerstörtest mich!
+10:9	1:Bedenke | 2:nun, | 3:daß | 5:du mich | 4:wie den Lehm | 5:behandelt, | 6:und bis in | 7:den Staub | 8:herabgebracht.
+10:10	3:Ließest du | 1:nicht | 2:wie Milch | 3:mich zerrinnen, | 4:und wie Rahm | 5:gerinnen?
+10:11	1:Mit Haut | 2:und Fleisch | 3:bekleidetest du mich, | 4:und mit Gebein | 5:und Sehnen | 6:durchwobst du mich.
+10:12	1:Leben | 2:und Liebe | 3:gewährtest du | 4:mir, | 5:und deine Obhut | 6:wahrte | 7:meines Odems.
+10:13	1:Und solches | 2:bargst du | 3:in deinem Herzen; | 4:ich weiß (nun), | 5:daß du | 6:dies | 7:im Sinne führtest:
+10:14	1:Wenn | 2:ich sündigte, | 3:belauertest du mich, | 4:und von meiner Missethat | 5:nicht | 6:sprachest du mich frei.
+10:15	1,2:Wär' ich schuldig, | 3:wehe | 4:mir! | 5:und gerecht, | 7:ich dürfte | 8:mein Haupt | 6:nicht | 7:heben, | 9:satt | 10:von Schmach | 11:und Zeuge | 12:meines Elends.
+10:16	1:Und hüb' es sich stolz | 2:— wie einen Löwen | 3:wolltest du mich jagen, | 4:und immer wieder | 5:deine Wunder | 6:an mir | 5:zeigen.
+10:17	1:Du erneuest | 2:deine Zeugen | 3:mir gegenüber, | 4:und steigerst | 5:deinen Zorn | 6:wider mich, | 7:Ablösungen | 8:und Schaaren | 9:um mich.
+10:18	1:Und warum | 3:ließest du mich hervorgehn | 2:aus dem Schoß? | 4:— Verschied' ich doch, | 5:daß | 6:kein | 5:Auge | 7:mich geschauet!
+10:19	1:Wie, da | 3:ich | 2:nicht | 3:gewesen, | 4:wär' ich, | 5:vom Leibe | 6:zu Grabe | 7:geführt.
+10:20	1:Sind nicht | 2:wenig | 3:meiner Tage, | 4,5:und aufhörend? | 6,7:So steh' ab | 8:von mir, | 9:daß ich mich | 10:ein wenig | 9:erheitre,
+10:21	1:Bevor | 2:ich gehe, | 3:um nicht | 4:wieder zu kommen, | 5:in | 6:ein Land | 7:der Finsterniß | 8:und des Todesschattens.
+10:22	1:Ein Land, | 2:verschleiert | 3:wie | 4:das Dunkel; | 5:Todesschatten | 6:sonder | 7:Ordnung, | 8:wo es | 9:wie | 10:das Dunkel | 8:leuchtet.
+11:1	1:Da antwortete | 2:Zofar | 3:aus Naamah, | 4:und sprach:
+11:2	4:Soll | 1,2:Wortschwall | 3:nicht | 4:beantwortet werden? | 5:oder | 6:der Mann | 7:von Lippen | 8:Recht behalten?
+11:3	1:Deine Erdichtungen | 3:schweigten | 2:Männer, | 4:nun spottest du | 5,6:ungescheut,
+11:4	1:Und sprichst: | 2:Lauter war | 3:meine Belehrung, | 4:und rein | 5:wurde ich | 6:vor deinen Augen.
+11:5	1:Doch, | 2,3:o möchte | 4:Gott | 5:reden, | 6:und aufthun | 7:seine Lippen | 8:gegen dich,
+11:6	1:Und | 2:dir | 1:verkünden | 3:die Geheimnisse | 4:der Weisheit | 5:— denn | 6:gedoppelt ist sie | 7:gegen das Wirkliche —: | 8:du würdest erfahren, | 9:daß | 12:Gott | 11:dir | 10:übersieht | 13:manche deiner Missethaten.
+11:7	1:Den Grund | 2:Gottes | 3:willst du ausfinden? | 4:Oder | 5:bis zum | 6:Endziel | 7:des Allmächtigen | 8:hinfinden?
+11:8	1:Höhen | 2:des Himmels, | 3:was | 4:willst du wirken? | 5:Tiefer | 6:denn die Unterwelt, | 7:was | 8:willst du wissen?
+11:9	1:Länger | 2:denn die Erde | 3:ist ihr Maaß, | 4:und breiter | 5:denn | 6:das Meer.
+11:10	1:Wenn | 2:er vorüberfährt, | 3:und (Einen) überliefert, | 4:und eine Versammlung beruft, | 5:wer | 6:wollt' ihn widerlegen?
+11:11	1:Nur | 2:er | 3:kennt | 4:die Männer | 5:der Falschheit, | 6:und er schauet | 7:Unthat | 8,9:und Unverstand,
+11:12	1,2:Und den Sinnlosen, | 3:der besonnen, | 4,5:und das Waldfüllen, | 7:das | 6:ein Mensch | 7:geworden.
+11:13	1:Wenn | 2:auch du | 3:richtest | 4:dein Herz | 5:und | 6:zu ihm | 5:ausbreitest | 7:deine Hände;
+11:14	1:Wenn | 2:Unthat | 3:in deiner Hand ist, | 4:entferne es; | 5:und laß nicht | 6:wohnen | 7:in deinen Zelten | 8:Unrecht.
+11:15	1,2:Dann | 3:magst du wohl erheben | 4:dein Angesicht | 5:ohne Makel; | 6:und du bleibst | 7:fest | 8:und hast Nichts | 9:zu fürchten.
+11:16	1:Denn | 2:du | 4:vergissest | 3:des Mühsals; | 7:erinnerst dich sein, | 5:wie | 6:vorbeirauschender | 5:Wasser.
+11:17	1:Und den hellen Mittag | 2:überstrahlt | 3:(dein) Leben, | 4:das dichte Dunkel | 6:wird | 5:dem Morgen | 6:gleich.
+11:18	1:Und du vertrauest, | 2:denn | 3:es ist | 4:Hoffnung | 3:da; | 5:und wo du es aufgesucht, | 7:hast du | 6:sicher | 7:dein Lager.
+11:19	1:Und du streckst dich hin, | 2:und Niemand | 3:schreckt dich auf, | 4:ja es begrüßen | 5:dich | 6:viele.
+11:20	1:Aber die Augen | 2:der Frevler | 3:verschmachten, | 4:und alle Zuflucht | 5:schwindet | 6:ihnen, | 7:und ihre Hoffnung | 8:— Aushauch | 9:der Seele.
+12:1	1:Da antwortete | 2:Ijob, | 3:und sprach:
+12:2	1:Fürwahr, | 3:ihr | 2:nur | 4:seid rechte Leute, | 5:und mit euch | 6:stirbt | 7:die Weisheit!
+12:3	1:Auch | 2:ich hab' | 3:einen Sinn | 4:wie ihr, | 7:ich | 6:stehe | 5:nicht | 6:zurück | 8:gegen euch; | 9:und | 10:wer | 9:besäße | 12,13:dergleichen | 11:nicht?
+12:4	1:Ein Spott | 3:bin ich | 2:seinem Freunde, | 4:der | 5:zu Gott | 4:ruft | 6:und er antwortet ihm; | 7:ein Spott | 8:des Gerechten, | 9:Untadligen!
+12:5	1:Dem Unfall, | 2:Verachtung! | 3:— nach dem Bedünken | 4:des Glücklichen | 5:— ein Stoß | 6,7:den Fußwankenden!
+12:6	1:In Frieden sind | 2:die Hütten | 3:der Verwüster, | 4:und Sicherheit haben, | 5:die | 6:Gott | 5:kränken, | 7:denen | 8:es | 9:Gott | 10:in die Hände | 8:gebracht.
+12:7	1:Doch, | 2:frage | 3:nur | 4:das Vieh, | 5:das wird dich lehren, | 6:und den Vogel | 7:des Himmels, | 8:der wird | 9:dir's | 8:verkünden;
+12:8	1:Oder | 2:unterrede dich | 3:mit der Erde, | 4:die wird dich lehren, | 5:und erzählen werden | 6:dir | 7:die Fische | 8:des Meeres:
+12:9	1:— Wer | 3:wüßte | 2:nicht | 4:um | 5:dergleichen? | 6:— daß | 7:die Hand | 8:des Ewigen | 10:solches | 9:gemacht,
+12:10	1:Der | 2:mit seiner Hand (gemacht) | 3:die Seelen | 4:aller | 5:Lebendigen, | 6:und den Geist | 7:in allem | 8:Fleische | 9:der Menschen.
+12:11	1:Soll nicht | 2:das Ohr | 3:die Reden | 4:prüfen, | 5:wie der Gaumen | 6:Speise | 8:für sich | 7:kostet?
+12:12	1:In den Alten | 2:die Weisheit, | 3:in dem langen | 4:Lebensalter | 5:die Einsicht?
+12:13	1:Bei ihm ist | 2:Weisheit | 3:und Macht; | 4:sein ist | 5:Rath | 6:und Einsicht.
+12:14	1:Siehe, | 2:er reißt ein, | 3:und nicht | 4:wird aufgebauet; | 5:er verschließt | 6:vor | 7:dem Menschen, | 8:und nicht | 9:wird geöffnet.
+12:15	1:Sieh, | 2:er hemmt | 3:die Wasser, | 4:und sie vertrocknen, | 5:er läßt sie frei, | 6:daß sie | 7:die Erde | 6:umkehren.
+12:16	1:Bei ihm ist | 2:Gewalt | 3:und Verstand; | 4:sein ist | 5:der Irrende | 6:und der Irreführende.
+12:17	1:Er führt | 2:Räthe | 1:herum | 3:im Wahnsinn, | 4:und Richter | 5:macht er aberwitzig.
+12:18	1:Die Bande | 2:der Könige | 3:löst er, | 4:und bindet | 5:einen Bund | 6:um die Lenden dieser.
+12:19	1:Er führt umher | 2:Fürsten | 3:im Wahnsinn, | 4:und Machthaber | 5:auf krummen Weg.
+12:20	1:Er benimmt | 2:die Sprache | 3:den Redefesten, | 4:und | 5:den Greisen | 6:raubt er | 4:den Verstand.
+12:21	1:Er schüttet | 2:Schmach | 3:auf | 4:Edle | 1:aus, | 5:und | 6:der Gewaltigen | 5:Gürtel | 7:macht er schlaff.
+12:22	1:Er enthüllt | 2:das Tiefe | 3:aus | 4:der Finsterniß, | 5:und zieht | 7:Todesdunkel | 6:ans Licht.
+12:23	1:Hochwachsen läßt er | 2:Völker, | 3:und vernichtet sie; | 4:ausbreitet er | 5:Völker, | 6:und entrückt sie.
+12:24	1:Er benimmt | 2:den Sinn | 3:den Häuptern | 4:des Volks | 5:des Landes, | 6:und führt sie irre | 7:in | 8,9:unwegsamer | 7:Oede.
+12:25	1:Sie tappen | 3,4:in lichtloser | 2:Finsterniß, | 5:und er läßt sie irren | 6:wie trunken.
+13:1	1:Sieh, | 2:alles | 3:sah | 4:mein Auge, | 5:hörte | 6:mein Ohr, | 7:und merkte | 8:sich's.
+13:2	1:Was ihr wisset, | 2:weiß | 3:auch | 4:ich; | 7:ich | 6:stehe | 5:nicht | 6:zurück | 8:gegen euch.
+13:3	1:„Doch“ | 2:ich, | 3:zum | 4:Allmächtigen | 5:möcht ich reden, | 6:und darzuthun | 7:vor | 8:Gott | 9:begehr' ich;
+13:4	1:„Und doch“ — | 2:ihr, | 4:leere | 3:Salber, | 6:nichtige | 5:Aerzte | 7:seid ihr alle.
+13:5	1,2:O, daß | 4:ihr | 3:still | 4:schwieget, | 5:es gereichte | 6:euch | 7:zur Weisheit!
+13:6	1:Hört | 2:doch | 3:meine Widerlegung, | 4:und den Streitreden | 5:meiner Lippen | 6:horchet.
+13:7	2:Wollt ihr | 1:für Gott | 3:Ungebühr | 2:reden? | 4:Und für ihn | 5:wollt ihr | 6:Falschheit | 5:reden?
+13:8	2:Wollt ihr | 1:sein Ansehn | 2:achten? | 3,4:Für Gott | 5:wollt ihr streiten?
+13:9	1:Wird es gut thun, | 2:daß | 3:er | 4:euch | 3:durchsorscht? | 5,8:Werdet ihr, | 6:wie man | 7:Menschen | 6:täuscht, | 9:ihn | 8:täuschen?
+13:10	1:Rügen, | 2:rügen wird er | 3:es euch, | 4:wenn | 5:im Verborgenen | 7:ihr | 6:das Ansehn der Person | 7:achtet.
+13:11	1:Wird nicht | 2:sein Erheben | 4:euch | 3:ängsten, | 5:und sein Schrecken | 7:auf euch | 6:fallen?
+13:12	1:Eure Bedenken sind | 2:Sprüche | 3:der Asche, | 4:Wölbungen | 5:von Thon | 6:eure Wölbungen.
+13:13	1:Schweigt | 2:von mir, | 3:daß | 4:ich | 3:rede, | 5:ergehe | 6:über mich, | 7:was auch immer!
+13:14	1:Um | 2:was auch immer, | 3:trüg' ich | 4:mein Fleisch | 5:mit meinen Zähnen, | 6:und | 7:thäte | 6:mein Leben | 8:in meine Hand.
+13:15	1:Sieh, | 2:er würgte mich, | 3,4:deß | 5:harr' ich; | 6:nur | 7:meine Wege | 8,9:ihm ins Antlitz | 10:möcht' ich darthun.
+13:16	1,2:Er selbst wäre | 3:mir | 4:zum Beistande; | 5:denn | 7:vor sein Antlitz | 9:dürfte | 6:kein | 8:Heuchler | 9:kommen.
+13:17	1,2:Hört | 3:meine Rede | 4:und meinen Beweis | 5:mit euren Ohren.
+13:18	1:Sieh | 2:doch, | 3:hab' ich | 4:die Rechtssache | 3:dargelegt, | 5:ich weiß, | 6:daß | 7:ich | 8:gerechtfertigt würde.
+13:19	1:Wer | 2:ist, der (dann) | 4:mit mir | 3:stritte? | 5:Gewiß, | 6,7:wollte ich schweigen, | 8:verging ich auch.
+13:20	1:Nur | 2:zweierlei | 4:thue | 3:nicht | 5:an mir, | 6:dann | 9:würd' ich | 7:vor deinem Antlitze | 9:mich | 8:nicht | 9:verbergen:
+13:21	1:Deine Hand | 3:entferne | 2:von mir, | 4:und dein Schrecken | 6:ängste mich | 5:nicht;
+13:22	1:Und hebe du an | 2:und ich | 3:stehe Rede; | 4:oder | 5:ich will reden, | 6:und du antworte mir!
+13:23	1:Wie viel | 2:hab' ich | 3:der Missethaten | 4:und Sünden? | 5:Mein Vergehen | 6:und meine Sünde | 7:thue mir kund!
+13:24	1:Warum | 3:verbirgst du | 2:dein Antlitz, | 4:und achtest mich | 5:für | 6:deinen | 5:Feind?
+13:25	3:Willst du | 1:ein | 2:verwehetes | 1:Blatt | 3:scheuchen? | 4:Und | 6:dürre | 5:Stoppeln | 7:jagen?
+13:26	1:Daß | 2:du verzeichnest | 3:über mich | 4:Gifte, | 5:und mir eignest | 6:die Missethaten | 7:meiner Kindheit,
+13:27	1:Und thuest | 2:in den Stock | 3:meine Füße, | 4:und belauerst | 5:all | 6:meine Pfade, | 7:um | 9:meiner Füße | 8:Wurzeln | 10:machst du dir Zeichen.
+13:28	1:Da er doch | 2:wie Morsches | 3:zerfällt, | 4:wie ein Kleid, | 5:das | 6:die Motte | 5:zerfressen.
+14:1	1:Der Mensch, | 2:geboren | 3:vom Weibe, | 4:kurz | 5:an Tagen | 6:und satt | 7:an Verdruß,
+14:2	1:Wie eine Blume | 2:erblüht er | 3:und wird abgeschnitten, | 4:und flieht, | 5:wie der Schatten, | 6:und | 7:bleibt | 6:nicht.
+14:3	1:Auch | 2:über | 3:den | 4:hast du | 5:deine Augen | 4:offen? | 6:Und mich | 7:bringst du | 9:mit dir | 8:ins Gericht?
+14:4	1,2:Wer macht | 3:Reines | 4:aus Unreinem? | 5:Nicht | 6:Eines!
+14:5	2:Sind eingezeichnet | 3:seine Tage; | -:ist | 4:die Zahl | 5:seiner Monate | 6:bei dir; | 9:hast du | 7,8:seine Sätze | 9:gemacht, | -:die er | 10:nicht | 11:überschreitet:
+14:6	1:Wende dich ab | 2:von ihm, | 3:daß er feiere, | 4:während | 5:er abträgt, | 6:wie ein Löhner, | 7:sein Tagewerk.
+14:7	1:Denn | 3:der Baum | 2:hat | 4:Hoffnung; | 5:wenn | 6:er abgehauen wird, | -:so kann er | 7:wieder | 8:ausschlagen, | 9:und sein Schößling | 11:geht | 10:nicht | 11:aus.
+14:8	1:Wenn | 3:in der Erde | 4:seine Wurzel | 2:altert, | 5:und im Boden | 7:sein Stamm | 6:stirbt:
+14:9	1:Vom Dufte | 2:des Wassers | 3:ergrünt er, | 4:und treibt | 5:Zweige | 6:wie | 7:frisch gepflanzt.
+14:10	1:Aber ein Mann, | 2:stirbt er, | 3:so ist er aufgelös't; | 4:verscheidet | 5:der Mensch, | -:— | 6:wo ist er?
+14:11	1:Geht | 2:das Wasser | 3:dem | 4:Meere | 1:aus, | 5:und der Strom, | 6:versiegt er | 7:und vertrocknet, | -:(so. . . .);
+14:12	1:Aber | 2:hat | 1:der Mensch | 2:sich niedergelegt, | -:so | 4:steht er | 3:nicht | 4:auf; | 5:bis | 6:zum Verfall | 7:der Himmel | 9:erwachen sie | 8:nicht, | 10:und | 11:werden | 10:nicht | 11:munter | 12:aus ihrem Schlafe.
+14:13	1,2:O, daß | 4:du | 3:in der Unterwelt | 4:mich verwahrtest, | 5:mich bärgest, | 6:bis | 8:dein Zorn | 7:sich gelegt, | 11:ein Ziel | 9:stelltest, | 12:und dich mein erinnertest!
+14:14	1:Wenn | 3:ein Mann | 2:stirbt, | 4:lebt er wieder auf? | 5:Alle | 6:Tage | 7:meiner Dienstzeit | 8:wollt' ich harren, | 9:bis | 10:käme | 11:meine Ablösung.
+14:15	1:Du riefest | 2:und ich | 3:antwortete dir, | -:(wenn) | 6:du | 4:nach | 5:deiner Hände | 4:Werk | 6:begehrst.
+14:16	-:— | 1:Denn | 2:nun | 4:zählst du | 3:meine Schritte, | 5:nicht | 6:erwarten magst du | 7,8:meinen Fehltritt;
+14:17	1:Versiegelt | 2:im Beutel | -:ist | 3:meine Missethat, | 4:und du verwahrest | 5,6:meine Schuld. —
+14:18	1:Doch | 2:der | 3:gefallene | 2:Berg | 4:verfällt; | 5:auch der Fels | -:— | 6:entrückt | 7:seiner Stätte;
+14:19	1:Den Steindamm | 2:durchreibt | 3:das Wasser, | 4:es schwemmt fort | 5:den Nachwuchs | -:(und) | 6:den Staub | 7:der Erde | -:— so | 10:machst du schwinden | 9:der Menschen | 8:Hoffnung!
+14:20	1:Du fassest ihn | 2:mit Macht, | 3:und er fährt hin; | 4:verändernd | 5:sein Gesicht | 6:stößest du ihn fort.
+14:21	1:Geachtet sind | 2:seine Söhne, | 4:er erfährt es | 3:nicht, | 5:und gering gehalten, | 7:er merkt | 6:Nichts | 8:von ihnen.
+14:22	1:Nur | 2:sein Fleisch | 3:an ihm | 4:fühlt Weh, | 5:und seine Seele | 6:in ihm | 7:härmt sich.
+15:1	1:Da antwortete | 2:Elifas | 3:aus Teman, | 4:und sprach:
+15:2	1:Darf ein Kluger | 2:antworten | 3,4:Windweisheit, | 5:und füllen | 6:mit Ost | 7:sein Inneres?
+15:3	1:Darthun | 2:mit Gerede, | -:das | 3:Nichts | 4:schafft, | 5:und mit Worten, | 8:woran | 6:kein | 7:Frommen ist?
+15:4	2:Du | 1:gar | 3:brichst | 4:die Scheu, | 5:und läßt es fehlen | 6:an Andacht | 7:vor | 8:Gott.
+15:5	1:Denn | 2:es unterweiset | 3:deine Schuld | 4:deinen Mund, | 5:daß du | 6:die Sprache | 7:der Schlauen | 5:wählst.
+15:6	2:Dein Mund | 1:spricht dich schuldig, | 3:nicht | 4:ich, | 5:und deine Lippen | 6:zeugen | 7:wider dich.
+15:7	3:Bist du geboren | 1:als erster | 2:Mensch, | 4:und vor | 5:den Hügeln | 6:gezeugt worden?
+15:8	3:Hast du | 1:das Geheimniß | 2:Gottes | 3:erlauscht, | 4:und | 5:dir | 6:Weisheit | 4:entwendet?
+15:9	1:Was | 2:weißt du, | 3:und | 4:wir wüßten es | 3:nicht? | 5:verstehest du, | 6:und | 7:wir besäßen | 8:es | 6:nicht?
+15:10	1:Auch | 2:Greise, | 3:auch | 4:Alte | 5:sind bei uns, | 6:reicher | 7:als dein Vater | 8:an Tagen.
+15:11	1:Waren | 2:dir | 1:zu wenig | 3:die Tröstungen | 4:Gottes? | 5:Und der Spruch, | -:war er | 7:dir | 6:zu leise?
+15:12	1:Wohin | 2:entführt dich | 3:dein Sinn, | 4:und wohin | 5:blickten | 6:deine Augen,
+15:13	1:Daß | 2:du wieder wandtest | 3:gegen | 4:Gott | 5:deinen Odem, | 6:und ließest | 7:deinem Munde | 8:Worte | 6:entfahren?
+15:14	1:Was ist | 2:der Mensch, | 3:daß | 4:er obsiege, | 5:und daß | 6:Recht behalte | 7:der | 8:vom Weibe | 7:Geborne?
+15:15	1:Sieh, | 2,3:seinen Heiligen | 5:trauet er | 4:nicht, | 6:und die Himmel | 8:sind | 7:nicht | 8:lauter | 9:in seinen Augen:
+15:16	1,2:Gar nun | 3:ein Unwürdiger | 4:und Verderbter, | 5:ein Mensch, | 8:Unrecht | 6:trinkend | 7:wie Wasser!
+15:17	1:Ich will dich bedeuten, | 2:höre | 3:mich! | 4:Und was | 5:ich geschauet, | 4:das | 6:will ich erzählen:
+15:18	1:Was | 2:Weise | 3:verkünden, | 1:was | 6:von ihren Vätern her | 5:sie | 4:nicht | 5:verhehlen, —
+15:19	1:Denen | 2:allein | 4:die Erde | 3:gegeben ward, | 5:und nie | 6:kam | 7:ein Fremder | 8:in ihre Mitte —
+15:20	1:All | 2:die Lebenstage | 3:des Frevlers | 5:ist | 4:er | 5:in Angst, | 6:und die zähligen | 7:Jahre, | 8:die verborgen sind | 9:dem Gewaltigen.
+15:21	1:Stimme | 2:der Schrecken | 3:in seinen Ohren: | 4:im Frieden | 6:werde | 5:der Verwüster | 6:über ihn kommen.
+15:22	2:Er getröstet sich | 1:keiner | 3:Rückkehr | 4:aus | 5:der Finsterniß, | 6,7:und angestiert | 8:wird er | 9:vom | 10:Schwerte.
+15:23	1:Flüchtig ist | 2:er | 1:aus | 3:nach Brod, | 4:wo welches sei; | 5:er weiß, | 6:daß | 8:ihm | 7:hochsteht | 8:zur Seite | 9:der Tag | 10:der Finsterniß.
+15:24	1:Es ängsten ihn | 2:Enge | 3:und Bedrängniß, | 4:es packt ihn, | 5:wie ein König, | 6:gerüstet | 7:zum Kriegswagen.
+15:25	1:Weil | 2:er | 3:gegen | 4:Gott | 2:streckte | 5:seine Hand, | 6:und gegen | 7:den Allmächtigen | 8:trotzig that;
+15:26	1:Anrannte | 2:gegen ihn | 3:mit gerecktem Hals, | 4:mit den dicken | 5:Wölbungen | 6:seiner Schilde —
+15:27	1:Denn | 2:belegt hatte er | 3:sein Gesicht | 4:mit seinem Fette, | 5:und | 6:Schmeer | 5:angesetzt | 7:an | 8:den Lenden —
+15:28	1:So weilt er | 3:in verlorenen | 2:Städten, | 4:in Häusern | 5,7:von Niemand | 6:bewohnt, | 8:die | 9:geweihet waren | 10:zu Schutthaufen.
+15:29	1:Nicht | 2:wuchert | 3:und nicht | 4:besteht | 5:sein Gut, | 6:und nicht | 7:neigt es | 8:zur Erde | 9:den Wipfel.
+15:30	1:Nicht | 2:entweicht er | 3,4:der Finsterniß; | 5:seinen Sprößling | 6:dorrt | 7:die Flamme, | 8:und er entweicht | 9:mit dem Hauche | 10:seines Mundes.
+15:31	1:Nicht | 2:traue | 3,4:auf das Schnöde | 5:der Verführte; | 6:denn | 7:Schnödes | 8:wird | 9:ihm als Eintausch.
+15:32	1:Vor | 2:der Zeit | 3:ist es um, | 5:ehe | 4:sein Zweig | 6:belaubt ist.
+15:33	1:Es rauft, | 2:wie des Weinstocks, | 3:seine unreifen Trauben, | 4:und wirft zu Boden, | 5:wie des Oelbaums, | 6:seine Blüthe.
+15:34	1:Denn | 3:ruchlose | 2:Genossenschaft | 4:bleibt verödet, | 5:und Feuer | 6:frißt | 8:die feilen | 7:Zelte.
+15:35	2:Mit Verderblichem | 1:schwanger | 3:gebären sie | 4:Unthat, | 5:und ihr Leib | 6:bereitet | 7:Verrath.
+16:1	1:Da antwortete | 2:Ijob | 3:und sprach:
+16:2	1:Gehört hab' ich | 2:dergleichen | 3:zu viel, | 5:leidige | 4:Tröster | -:seid ihr | 6:Alle!
+16:3	1:Hat es ein Ende | 2,3:mit den Windreden? | 4:Oder | 5:was | 6:stachelt dich | -:(mehr) | 7:zu | 8:erwiedern?
+16:4	1:Auch | 2:ich | 4:würde | 3:wie ihr | 4:reden. | 5:O daß | 7:ihr | 5:doch | 6:wäret | 8:an | 9:meiner Statt! | 10:Verbündet | 12:mit Worten | 10:würde ich ziehen | 11:gegen euch, | 13:und schütteln | 14:über euch | 15,16:mein Haupt.
+16:5	1:Ich würde euch kräftigen | 2,3:mit meinem Munde, | 4:und das Beileid | 5:meiner Lippen | 6:würde lindern.
+16:6	-:— | 1:Wenn | 2:ich rede, | 4:wird | 5:mein Weh | 3:nicht | 4:gelindert, | 6:und unterließe ich es, | 7:was | 9:wird | 8:von mir | 9:weggehen? —
+16:7	1:Doch | 2:nun | 3:hat er | -:[Elifas] | 3:mich abgemattet! | -:— | 4:Du hast zerstört | 6:meine | 5:ganze | 6:Genossenschaft.
+16:8	1:Und hast mich gebunden, | -:— | 2:zum Zeugen | 3:wird das; | 4:und tritt auf | 5:wider mich | 6:als mein Abfall, | 7:mir ins Angesicht | 8:zeugt er.
+16:9	1:Im Zorn | 2:zerreißt | 3:und befeindet er mich; | 4:er knirschte | 5:wider mich | 6:mit seinen Zähnen, | 7:mein Dränger | 8:wetzt er | 9:seine Augen | 10:gegen mich.
+16:10	1:Sie reißen | 2:über mich | 1:auf | 3:ihren Mund, | 4:mit Hohn | 5:schlagen sie | 6:meine Backen, | 7:zumal | 9:rotten sie sich | 8:um mich.
+16:11	1:Geschlossen übergab mich | 2:Gott | 3,4:dem Buben, | 8:und gebunden | 5:in | 6:die Hände, | 7:der Frevler.
+16:12	1:Heil | 2:war ich, | 3:da hat er mich zertrümmert | 4:und mich gefaßt | 5:beim Nacken | 6:und mich zersplittert, | 7:und mich aufgestellt | 8:sich | 9:zum Ziel.
+16:13	1:Nun umringen | 2:mich | 3:seine Schützen; | 4:Jeglicher durchsticht | 5:meine Nieren | 6:und | 7:schont | 6:nicht, | 8:schüttet | 9:zur Erde | 10:meine Galle;
+16:14	1:Zerreißt mich | 2:Riß | 3,4:auf | 5:Riß, | 6:rennt | 7:auf mich | 6:ein, | 8:wie ein Held.
+16:15	1:Einen Sack | 2:hab ich genähet | 3:über | 4:meine Haut, | 5:und entstellt | 6:mit Staub | 7:mein strahlendes Haupt.
+16:16	1:Mein Gesicht | 2,3:glüht | 4:vom | 5:Weinen, | 6:und auf | 7:meinen Wimpern | -:ist | 8:Todesschatten.
+16:17	1:Weil | 2:keine | 3:Gewaltthat | 4:in meinen Händen, | 5:und mein Gebet | 6:lauter war.
+16:18	1:Erde, | 3:bedecke | 2:nicht | 4:mein Blut, | 5:und kein | 7:Raum | 6:sei | 8:meiner Wehklage!
+16:19	1:Auch | 2:nun, | 3:sieh, | 4:im Himmel | -:ist | 5:mein Zeuge, | 6:und mein Gewährsmann | 7:in den Höhen.
+16:20	1:Meine Dollmetschen, | 2:meine Genossen! | 3:zu | 4:Gott | 5:thränt | 6:mein Auge,
+16:21	1:Daß er darthue | 2:dem Manne, | 3:der es mit | 4:Gott | 3:hat, | 5,6:wie ein Menschensohn | 7:dem andern.
+16:22	1:Denn | 2:die | 3:zähligen | 2:Jahre | 4:gehen hin, | 5:und einen Pfad, | -:auf dem ich | 6:nicht | 7:zurück kehre, | 8:muß ich gehen.
+17:1	1:Mein Geist | 2:ist gebrochen, | 3:meine Tage | 4:sind erloschen, | 5:das Grab | -:ist | 6:für mich da.
+17:2	1:Treiben sie | 2:nicht | 3:Spott | 4:mit mir? | 5:Und auf ihren Kränkungen | 6:muß | 7:mein Auge | 6:verweilen.
+17:3	1:Merk' | 2:doch | -:(auf mich), | 3:vertritt mich | 4:bei dir! | 5:Wer sonst | 6:ist es, der | 7:in die Hand für mich | 8:einschlagen ließe?
+17:4	1:Denn | 2:ihren Sinn | 3:hast du verhüllt | 4:vor der Einsicht; | 5,6:darum | 8:wirst du | 7:nicht | 8:verherrlicht.
+17:5	1:Zur Zeche | 2:ladet er | 3:Freunde, | 4:und die Augen | 5:seiner Kinder | 6:müssen schmachten.
+17:6	1:So stellt er mich hin | 2:zum Sprichwort | 3:der Leute, | 4:und zum Gespei | 5:in's Angesicht | 6:bin ich.
+17:7	1:Daß | 3:mein Auge | 1:stumpf wird | 2:vor Gram, | 4:und meine Glieder | 6:alle | 5:Schatten gleichen.
+17:8	1:Es entsetzen sich | 2:die Redlichen | 3,4:darob, | 5:und der Schuldlose | 8:werde wach | 6:wider | 7:den Heuchler.
+17:9	1:Und fest halte | 2:der Gerechte | 3:an seinem Weg, | 4:und wer reiner | 5:Hände ist, | 7:erstarke | 6:immer mehr.
+17:10	1:Aber | 2:mit allen „und doch“ | 4:kommt | 5:nur | 3:wieder, | 6:und nicht | 7:werd' ich | 9:einen Weisen | 8:unter euch | 7:finden.
+17:11	1:Meine Tage | 2:gehen hin, | 3:meine Gedanken | 4:reißen, | 5:die | 6:mein Herz | 5:besessen.
+17:12	1:Nacht | 3:machen sie | 2:zu Tag, | 4:das Licht | 5:nah | -:— | 6:wegen | 7:der Finsterniß!
+17:13	1:Wenn | 2:ich hoffe | 3:auf die Unterwelt, | 4:mein Haus; | 5:in der Finsterniß | 7:mein Lager | 6:bette;
+17:14	1:Der Verwesung | 2:zurufe: | 3:Mein Vater | 4:bist du! | 5:meine Mutter | 6:und meine Schwester! | 7:dem Gewürm:
+17:15	1:Wo ist | 2:denn nun | 3:meine Hoffnung? | 4:und meine Hoffnung, | 5:wer | 6:schaute sie?
+17:16	1:Zu den Riegeln | 2:der Unterwelt | 3:fahren sie hinunter, | 4:wenn | 5:zusammen | 6:in | 7:den Staub | 8:wir steigen.
+18:1	1:Da antwortete | 2:Bildad | 3:aus Schuach | 4:und sprach:
+18:2	1,2:Bis wann | 3:werdet ihr ausgeben | 4:Zänkereien | 5:für Reden? | 6:Verstehet, | 7:nachher | 8:wollen wir reden!
+18:3	1:Warum | 2:sind wir | 3:wie Vieh | 2:geachtet, | 4:sind dumm | 5:in euren Augen?
+18:4	1:Du, der | 2:sich selbst | 1:zerreißt | 3:in seinem Zorn, | 5:soll | 4:um deinetwillen | 5:weichen | 6:die Erde, | 7:und entrückt werden | 8:der Fels | 9:seiner Stätte?
+18:5	1:Doch | 4:erlischt | 3:der Frevler | 2:Licht, | 5:und nicht | 6:leuchtet | 7:der Funke | 8:seines Feuers.
+18:6	1:Das Licht | 2:dunkelt | 3:in seinem Zelte, | 4:und seine Leuchte | 5:über ihm | 6:erlischt.
+18:7	1:Eng werden | 2:seine | 3:kräftigen | 2:Schritte, | 4:und es wirft ihn nieder | 5:sein Rath.
+18:8	1:Denn | 3:ins Garn | 2:geleitet wird er | 4:durch seine Füße, | 5:und über | 6:Netzen | 7:wandelt er.
+18:9	1:Es faßt | 2:an die Ferse | -:(ihm) | 3:die Schlinge, | 4:es überwältigt | 5:ihn | 6:das Netz.
+18:10	1:Versteckt | 2:in der Erde | -:ist | 3:sein Strick, | 4:und seine Falle | 5:auf | 6:dem Steige.
+18:11	1:Ringsum | 2:ängsten ihn | 3:Schreckgestalten, | 4:und es zerschmettern ihn, | 5:die an seinen Fersen.
+18:12	2:Hungern | 1:wird | 3:sein Erstgeborener, | 4:und Sturz | 5:bereit seyn | 6:seiner Ribbe.
+18:13	1:Es frißt | 2:die Sprossen | 3:seines Leibes, | 4:es frißt | 5:seine Sprossen | 6:der Erstgeborne | 7:des Todes.
+18:14	1:Gerissen wird | 2:aus seinem Zelte | 3:die Stütze, | 4:und niedergetreten wird es | 5:für den König | 6:der Schreckgestalten.
+18:15	1:Es wohnt | 2:in seinem Zelte, | 3,4:ob seiner Vernichtung; | 5:gestreuet wird | 6:über | 7:seinen Wohnplatz | 8:Schwefel.
+18:16	1:Von unten | 3:dorren | 2:seine Wurzeln, | 4:und von oben | 5:wird | 6:sein Zweig | 5:abgeschnitten.
+18:17	1:Sein Gedächtniß | 2:schwindet | 3:aus | 4:dem Lande, | 5:und kein | 6:Name | -:bleibt | 7:ihm | 8,9,10:in der Gegend.
+18:18	1:Sie stoßen ihn | 2:aus Licht | 3:in | 4:Finsterniß, | 5:und aus der Welt | 6:scheuchen sie ihn.
+18:19	1:Nicht | 2:Kind | -:bleibt | 3:ihm | 4:und nicht | 5:Enkel | 6:unter seinem Volke, | 7:und kein | 8:Uebergebliebener | 9:in seinen Weilern.
+18:20	1:Ob | 2:seinem Tage | 3:entsetzen sich | 4:die Spätern, | 5:und die Frühern | 6:faßt | 7:Schauder.
+18:21	1:Ja, | 2:das | -:sind | 3:die Wohnungen | 4:des Ungerechten, | 5:und das | 6:die Stätte deß, | 8:der | 9:Gott | 7:nicht | 8:erkannt!
+19:1	1:Da antwortete | 2:Ijob | 3:und sprach:
+19:2	1,2:Bis wann | 3:werdet ihr | 4:meine Seele | 3:betrüben, | 5:und mich zermalmen | 6:mit Worten?
+19:3	1:Nun | 2:zehn | 3:Mal | 4:habt ihr mich geschmäht, | 5,6:unverschämt | 7:thut ihr befreundet | 8:gegen mich.
+19:4	1:Und, | 2:in Wahrheit, | 3:ich hätte | 1:auch | 3:geirrt; | 4:in mir | 5:verblieb | 6:mein Irrthum.
+19:5	1:Wenn, | 2:in Wahrheit, | 4:ihr großthun wollt | 3:gegen mich, | 5:und darlegen | 6:an mir | 7:meine Schande:
+19:6	1:Wisset | 2:denn, | 3:daß | 4:Gott | 5:mir Unrecht gethan, | 6:und mit seinem Netz | 7:mich | 8:umstellt hat.
+19:7	1:Siehe, | 2:ich schreie | 3:über Gewalt, | 4:und | 5:mir wird | 4:nicht | 5:geantwortet; | 6:ich rufe, | 7:da ist kein | 8:Recht.
+19:8	1:Meinen Pfad | 2:hat er verzäunt, | 3:daß ich nicht | 4:weiter kann; | 5:und auf | 6:meine Steige | 8:hat er | 7:Finsterniß | 8:gelegt.
+19:9	1:Meine Ehre | 3:hat er | 2:mir | 3:ausgezogen, | 4:und | 5:die Krone | 6:von meinem Haupte | 4:gerissen.
+19:10	1:Er hat mich abgebrochen | 2:ringsum, | 3:und ich vergehe, | 4:und hat ausgerissen | 5:wie einen Baum | 6:meine Hoffnung.
+19:11	1:Und er schürte | 2:wider mich | 3:seinen Zorn, | 4:und achtete mich | 5,6:gleich seinen Feinden.
+19:12	1:Zumal | 2:kamen | 3:seine Schaaren, | 4:und bahnten sich | 6:den Weg | 5:zu mir, | 7:und lagerten | 8:rings | 9:um mein Zelt.
+19:13	1:Meine Brüder | 3:hat er | 2:von mir | 3:entfernt, | 4:und meine Bekannten— | 5:rein | 6:entfremdet sind sie | 7:mir.
+19:14	1:Es meiden | -:(mich) | 2:meine Verwandten, | 3:und meine Bekannten | 4:vergessen mein.
+19:15	1,2:Meine Hausgenossen | 3:und meine Mägde | 5:achten mich | 4:für einen Fremden, | 6:ein Ausländer | 7:bin ich | 8:in ihren Augen.
+19:16	1:Meinen Knecht | 2:rufe ich, | 3:und | 4:er antwortet | 3:nicht, | 7:flehte ich | -:auch | 5,6:mit meinem Munde | 8:zu ihm.
+19:17	1:Meine Neigung | 2:ist zuwider | 3:meinem Weibe, | 4:und mein Liebkosen | 5:den Kindern | 6:meines Leibes.
+19:18	1:Sogar | 2:Buben | 3:verachten | 4:mich, | 5:ich bleibe stehn, | 6:und sie reden | 7:von mir.
+19:19	1:Mich verabscheuen | 2:alle | 3,4:meine Vertrauten, | 5:und die | 6:ich liebe, | 7:kehren sich | 8:wider mich.
+19:20	1:An meiner Haut | 2:und meinem Fleische | 3:klebt | 4:mein Gebein, | 5:und ich habe mich geflüchtet | 6:mit der Haut | 7:meiner Zähne.
+19:21	1:Erbarmt euch mein, | 2:erbarmt euch mein, | 3:ihr | 4:meine Gefährten! | 5:Denn | 7:Gottes | 6:Hand | 8:hat | 9:mich | 8:geschlagen.
+19:22	1:Warum | 2:verfolgt ihr mich, | 3:wie | 4:Gott, | 7:und werdet | 5:meines Fleisches | 6:nicht | 7:satt?
+19:23	1,2:O, daß | 3:nun | 4:aufgeschrieben würden | 5:meine Worte! | 6,7:o, daß | 8:in ein Buch | 9:sie gezeichnet würden!
+19:24	2:Mit eisernem | 1:Griffel | 3:und Blei, | 4:für die Dauer | 5:in den Felsen | 6:gegraben!
+19:25	1:So | 2:weiß ich: | 3:Mein Annehmer | 4:lebt; | 5:und wär's der Späteste, | 8:der | 6:auf | 7:dem Staube | 8:aufsteht.
+19:26	1:Und los | 2:meiner Haut | -:— die | 3:haben sie | 4:also | 3:zerschlagen — | 5:und los meines Fleisches, | 6:werde ich | 7:Gott | 6:schauen;
+19:27	1:Den | 2:ich, ich | 4:mir | 3:schauen werde, | 1:den | 5:meine Augen | 6:sehen, | 7:und kein | 8:Fremder! | -:(Danach) | 9:schmachtet | 10:mein Inneres | 11:in meinem Busen.
+19:28	1:Gewiß, | 2:ihr werdet sprechen: | 3:Was | 4:verfolgten wir | -:(ihn) | 5:seinetwegen? | -:wenn | 6:der Grund | 7:der Sache | 9:in mir | 8:befunden wird.
+19:29	1:Scheuet | 2:euch | 3:vor | 4:dem Schwerte! | 5:Denn | 6:Grimm | -:(trifft) | 7:die Sünden | 8:des Schwertes; | 9:auf daß | 10:ihr wisset, | 11,12:daß es einen Richter giebt.
+20:1	1:Da antwortete | 2:Zofar | 3:aus Naamah, | 4:und sprach:
+20:2	1:Darum, daß | 2:meine Gedanken | 3:mir Gegenreden eingeben, | 4:und weil | 5:Gefühl | 6:in mir ist,
+20:3	3:Soll ich | 2:schimpflichen | 1:Verweis | 3:hören? | 4:und soll Wind | 6:mir | 5:meine Einsicht | 6:wegantworten?
+20:4	1,2:Weißt du's? | 3,4:von Ewigkeit her, | 5:seitdem | 7:Menschen | 6:gesetzt sind | 8:auf | 9:Erden, | -:(war es)
+20:5	1:Daß | 2:der Jubel | 3:der Frevler | 4:ist von kurzer Dauer, | 5:und die Freude | 6:des Ruchlosen | 7:für | 8:einen Augenblick.
+20:6	1:Wenn | 3:zum Himmel | 2:steigt | 4:seine Höhe, | 5:und sein Haupt | 6:ans Gewölk | 7:stößt:
+20:7	1:Wie er dahinrollt, | 3:schwindet er | 2:gänzlich; | 4:die ihn gesehen, | 5:sprechen: | 6:wo ist er?
+20:8	1:Wie ein Traum | 2:entfliegt er, | 3:und | 4:man findet ihn | 3:nicht, | 5:und er wird weggescheucht, | 6,7:wie ein Nachtgesicht.
+20:9	1:Ein Auge, | 2:das ihn angeblickt, | 4:wiederholt es | 3:nicht, | 5:und nicht | 6:fürder | 7:schauet es ihn | 8:an seiner Wohnstätte.
+20:10	1:Seine Söhne | 2:beschwichtigen | 3:die Verarmten, | 4:und seine Hände | 5:geben heraus | 6:sein Raubgut.
+20:11	1:Seine Gebeine | 2:sind voll | 3,4:Jugendmark, | 5:und mit ihm | 8:legt es sich | 6:in | 7:den Staub.
+20:12	1:Wenn | 2:süß | 3:seinem Munde | 4:das Böse | 2:schmeckt, | 5:er birgt es | 6:unter | 7:seiner Zunge;
+20:13	1:Er hegt | 2:es | 3:und | 4:läßt es | 3:nicht, | 5:und hält es zurück | 6:in | 7:seinem Gaumen:
+20:14	-:So | 3:wird | 1:seine Speise | 2:in seinen Eingeweiden | 3:verwandelt, | 4:zu Gift | 5:der Ottern | 6:in seinem Leibe.
+20:15	1:Das Gut, | 2:so er verschlungen, | 3:speiet er aus, | 4:aus seinem Bauche | 5:treibt es | 6:Gott;
+20:16	1:Gift | 2:der Ottern | 3:saugt er, | 4:ihn würgt | 5:die Zunge | 6:der Natter.
+20:17	1:Nicht | 2:weid' er sich | 3:an Bächen, | 4:an strömenden | 5:Flüssen | 6:von Honig | 7:und Rahm.
+20:18	1:Heraus giebt er | 2:das Erworbene, | 3:und | 4:verschlingt es | 3:nicht; | 5:so gewaltig | 6:er auch eingetauscht | -:— | 8:er erfreuet sich dessen | 7:nicht.
+20:19	1:Weil | 2:er zerschlagen, | 3:hingestoßen hat | 4:die Armen: | 8:soll er | 5:das Haus, | 6:das er geraubt, | 7:nicht | 8:wieder aufbauen.
+20:20	1:Weil | 3:er gekannt | 2:keine | 4:Ruhe | 5:in seinem Innern: | 8:soll er | 6:durch sein Liebstes | 8:sich | 7:nicht | 8:retten.
+20:21	1:Nichts | 2:entrann | 3:seiner Gier; | 4,5:darum | 7:soll | 8:sein Glück | 6:nicht | 7:gedeihen.
+20:22	1:So vollauf | 2:er hat, | 3:trifft | 4:ihn | 3:die Noth; | 5:die ganze | 6:Gewalt | 7:des Mühsals | 8:kommt über ihn.
+20:23	1:Ist er daran | 3:seinen Bauch | 2:zu füllen: | 4:läßt er los | 5:gegen ihn | 6,7:seine Zornglut, | 8:und läßt regnen | 9:auf ihn | 10:mitten in seinem Mahle.
+20:24	1:Entfliehet er | 2:der | 3:eisernen | 2:Waffe, | 4:durchbohrt ihn | 6:der eherne | 5:Bogen.
+20:25	1:Er zückt | 2:und hervor geht's | 3:aus der Scheide; | 4:und das blitzende Geschoß | 6:fährt | 5:aus seinem Gifte | 7:über ihn | 8:(mit) Entsetzen.
+20:26	1:Volles | 2:Dunkel | 3:ist versteckt | 4:für seine Schätze; | 5:ihn frißt | 6:ein Feuer, | 7:das nicht | 8:angefacht wird, | 9:es weidet ab | 10:das Uebergebliebene | 11:in seinem Zelte.
+20:27	2:Der Himmel | 1:deckt | 3:seine Schuld | 1:auf, | 4:und die Erde | 5:erhebt sich | 6:gegen ihn.
+20:28	1:Es schwindet | 2:die Frucht | 3:seines Hauses, | 4:verrinnend | 5:am Tage | 6:seines Zorns.
+20:29	1:Das ist | 2:der Theil | 4:des freveln | 3:Menschen | 5:von Gott, | 6:und sein | 7:zugesprochenes | 6:Loos | 8:vom Mächtigen.
+21:1	1:Da antwortete | 2:Ijob | 3:und sprach:
+21:2	1:Höret, | 2:o höret | 3:meine Rede! | 4:und sei | 5:das | 6:eure Tröstung.
+21:3	1:Ertragt mich, | 2:daß ich | 3:rede, | 4:und wenn | 5:ich geredet, | 6:spottet!
+21:4	1:Hab' ich denn | 2:gegen einen Menschen | 3:Klage? | 4:und wenn . . . | 5:wie | 7:sollt' ich | 6:nicht | 7,8:ungeduldig werden.
+21:5	1:Wendet euch | 2:zu mir her, | 3:und erstarret, | 4:und leget | 5:die Hand | 6:auf | 7:den Mund! . . . .
+21:6	1:Und wenn | 2:ich daran denke, | 3:so werd' ich bestürzt, | 4:und es faßt | 6:Schauder | 5:meinen Leib.
+21:7	1:Warum | 3:leben | 2:Frevler, | 4:werden alt, | 6:und nehmen | 5:noch | 6:zu | 7:an Kraft?
+21:8	1:Ihr Same | 2:gedeihet | 3:vor ihrem Angesichte | 4:mit ihnen, | 5:und ihre Nachkömmlinge | 6:vor ihren Augen.
+21:9	1:Ihre Häuser | 2:sind friedlich | 3:sonder Bangen, | 4:und keine | 5:Ruthe | 6:Gottes | 7:drohet ihnen.
+21:10	1:Sein Stier | 2:bespringt | 3:und | 4:läßt | 3:nicht | 4:auswerfen, | 5:es gebärt | 6:seine Kuh | 7:und | 8:fehlt | 7:nicht.
+21:11	1:Sie lassen frei | 2:wie die Heerde | 3:ihre Buden, | 4:und ihre Kinder | 5:springen umher.
+21:12	1:Sie singen | 2:zu Pauke | 3:und Zither, | 4:und tanzen | 5:nach dem Klang | 6:der Flöte.
+21:13	1,2:Sie verbringen | 3:im Glück | 4:ihre Tage, | 5:und im Nu | 7:stürzen sie | 6:zur Gruft | 7:nieder.
+21:14	1:Doch sprachen sie | 2:zu Gott: | 3:Weiche | 4:von uns, | 5:und die Erkenntniß | 6:deiner Wege | 8:begehren wir | 7:nicht!
+21:15	1:Was ist | 2:der Allmächtige, | 3:daß | 4:wir ihm dienen, | 5:und was | 6:frommt es, | 7:daß | 8:wir | 9:ihn | 8:angehen?
+21:16	1:Nun, | 2:ist nicht | 3:in ihrer Hand | 4:ihr Glück? | -:— | 5:Der Rathschluß | 6:der Frevler | 7:ist | 8:mir | 7:zu fern!
+21:17	1:„Wie lang währt's | -:— | 4:erlischt | 3:der Frevler | 2:Leuchte, | 5:und es kommt | 6:über sie | 7:ihr Sturz; | 8:Loose | 9:theilt er ihnen zu | 10:in seinem Zorn.
+21:18	1:Sie sind | 2:wie Stroh | 3:vor | 4:dem Wind, | 5:und wie Spreu, | 6:die | 7:der Sturm | 6:entführt.
+21:19	1:Gott | 2:verwahrt | 3:seinen Kindern | 4:seine Unthat: | -:— | 5:bezahl' er doch | 6:ihm, | 7:daß er es fühle!
+21:20	1:Sehen | 2,3:seine Augen | 4:seinen Sturz, | 7:und trink' er | 5:vom Grimm | 6:des Allmächtigen!
+21:21	1:Denn, | 2:was ist | 3:sein Geschäft | 4:in seinem Hause | 5:nach ihm, | 7:wenn seiner Monde | 6:Zahl | 8:ihm zugetheilt worden?
+21:22	1:„Wie? Gott | 2:will man | 3:Weisheit | 2:lehren | 4:ihn, der | 5:erhaben | 6:richtet?“
+21:23	-:(Und doch) | 2:stirbt | 1:der | 3:in seiner kräftigen | 4:Fülle, | 5:ganz | 6:unbesorgt | 7:und in Frieden;
+21:24	1:Seine Gefäße | 2:sind voll | 3:Milch, | 4:und das Mark | 5:seiner Gebeine | 6:ist saftvoll;
+21:25	1:Und der | 2:stirbt | 3:mit | 4:betrübtem | 3:Gemüth, | 5:und | 6:hat | 5:nicht | 7:vom Glücke | 6:genossen.
+21:26	1:Zusammen | 4:liegen sie nun | 2:im | 3:Staube, | 5:und Gewürm | 6:bedeckt | 7:sie.
+21:27	1:Sieh! | 2:ich kenne | 3:eure Gedanken, | 4:und was ihr | 6:ungerecht | 5:wider mich | 4:ersinnet.
+21:28	1:Denn | 2:ihr sprechet: | 3:Wo ist | 4:das Haus | 5:des Edlen? | 6:und wo ist | 7:das Zelt, | 8:die Wohnung | 9:der Frevler?
+21:29	1:Habt ihr nicht | 2:befragt, | 3:die | 4:des Weges | 3:ziehen, | 5:und ihre Zeichen | 7:verkennt ihr | 6:nicht,
+21:30	1:Daß | 2,3:dem Unglückstag | 4:aufgespart werde | 5:der Böse, | 6:zum Tage | 7:des Zorns | 8:hingeführt. —
+21:31	1:Wer | -:(aber) | 2:zeugt | 3,4:ihm ins Gesicht | 5:seinen Wandel? | 6:und was er | 7:gethan, | 8:wer | 9:vergilt es | 10:ihm?
+21:32	1:Wenn er | 2:zu den Gräbern | 3:hingeführt wird, | 4:wie der am | 5:Garbenhaufen | 6:wacht;
+21:33	1:Schmecken | 2:ihm | 1:süß | 3:die Schollen | 4:des Thales. | 5:Und ihm nach | 8:ziehen | 6:alle | 7:Menschen, | 9:und vor ihm | -:— | 10:sonder | 11:Zahl.
+21:34	1:Und wie | 2:mögt ihr mich trösten | 3:mit Dunst? | 4:an euren Antworten | 5:bleibt übrig | 6:nur der Trug.
+22:1	1:Da antwortete | 2:Elifas | 3:aus Teman, | 4:und sprach:
+22:2	2:Wie schafft | 1:für Gott | 3:der Mann, | 4:so | 5:er | 6:über solches | 7:einsichtig | 5:schaltet?
+22:3	1:Ist es denn das Geschäft | 2:des Allmächtigen, | 3:wenn | 4:du gerecht bist? | 5:oder | 6:Gewinn, | 7:wenn | 9:dein Wandel | 8:schuldlos?
+22:4	1:Wohl wegen deiner Gottesfurcht | 2:straft er dich, | 3:und ging er | 4:mit dir | 5:ins Gericht?
+22:5	1:War nicht | 2:deine Bosheit | 3:groß, | 4:und ohne | 5:Ende | 6:deine Missethaten?
+22:6	1:Denn | 2:du pfändetest | 3:deine Brüder | 4:ohne Ursach, | 5:und die Kleider | 7:zogst du aus | 6:den Entblößten.
+22:7	1:Kein | 2:Wasser | 4:gabst du | 3:dem Matten | 4:zu trinken, | 5:und dem Hungrigen | 6:weigertest du | 7:Brod.
+22:8	1:Und dem Manne | 2:des Arms, | 3:dem ward | 4:das Land, | 5,6:und der Hochangesehene | 7:nahm Besitz | 8:davon.
+22:9	1:Die Wittwen | 2:stießest du | 3:leer | 2:fort, | 4:und die Arme | 5:der Waisen | 6:wurden zerschlagen.
+22:10	1,2:Darum | 3:lagen rings um dich | 4:Schlingen, | 5:und überraschte dich | 6:der Schrecken | 7:jählings.
+22:11	1:Oder | 2:ist es finster, | 4:siehst du es | 3:nicht? | 7:oder deckt dich | 5,6:eine Wasserfluth?
+22:12	1:Ist nicht | 2:Gott | 3:(in der) Höhe | 4:des Himmels, | 5:und schauet | 6:das Haupt | 7:der Sterne, | 8:die doch | 9:so erhaben sind?
+22:13	1:Aber du sprachst: | 2:Was | 3:erfährt | 4:Gott? | 7:Wird er | 5:hinter | 6:Wolkendüster | 7:richten?
+22:14	1:Die Wolken | 2:sind | 3:ihm | 2:Hülle | 4:und | 5:er siehet | 4:nicht, | 6,7:und über dem Himmelsbogen | 8:wandelt er.
+22:15	3:Willst du halten | 1:am Pfade | 2:der Urzeit, | 4:den | 6:die Männer | 7:der Unthat | 5:betreten?
+22:16	1:Die | 2:erdrückt wurden | 3:vor | 4:der Zeit; | 7:an deren Grundfeste | 5:ein Strom | 6:sich ergoß.
+22:17	1:Die | 2:zu Gott | 1:sprachen: | 3:Weiche | 4:von uns! | -:— | 5:Und was | 6:that | 7:der Allmächtige | 8:ihnen?
+22:18	1:Er | 2:füllte | 3:ihre Häuser | 4:mit Segen! | -:— | 8:Auch mir | 7:ist | 5:der Rathschluß | 6:der Frevler | 7:zu fern.
+22:19	1:Es sehen es | 2:die Gerechten | 3:und freuen sich, | 4:und der Schuldlose | 5:spottet | 6:ihrer:
+22:20	1:Ist | 2:nicht | 3:vertilgt | 4:unsre Widersacherschaft, | 5:und ihren Ueberfluß | 6:hat | 7:das Feuer | 6:gefressen? —
+22:21	1:Ordne | 2:doch | 1:dein Hauswesen | 3:mit ihm, | 4:und du hast Frieden! | 5:Unter Jenen | 6:kommt zu dir | 7:der Segen.
+22:22	1:Nimm | 2:doch | 3:aus seinem Munde | 4:Lehre, | 5:und fasse | 6:seine Aussprüche | 7:in dein Herz.
+22:23	1:Wenn | 2:du zurückkehrst | 3:zum | 4:Allmächtigen, | 5:wirst du neu aufgebaut; | 6:wenn du entfernst | 7:Unrecht | 8:aus deinem Zelte.
+22:24	2:Und in | 3:Staub | 1:Gelegtes wird | 4:Golderz, | 5:und Bruchsteine | 6:der Schachten | 7:Osirgold;
+22:25	1:Und | 2:der Allmächtige | 1:ist | 3:dein Golderz, | 4:und Silber | 5:der Gruben | 6:dir.
+22:26	1:Denn | 2:dann | 5:wirst du dich ergötzen | 3:an | 4:dem Allmächtigen, | 6:und | 7:zu | 8:Gott | 9:dein Angesicht | 6:erheben.
+22:27	1:Du flehest | 2:zu ihm, | 3:und er erhört dich, | 4:und deine Gelübde | 5:bezahlst du.
+22:28	1:Und du thust | 2:einen Ausspruch, | 3:und er bleibt | 4:dir | 3:geltend, | 5:und auf | 6:deinen Wegen | 7:strahlt | 8:Licht.
+22:29	1:Wen | 2:man niedergedrückt, | 3:dem verheißt dein Ausspruch | 4:Erhebung; | 5:und dem mit gesenktem | 6:Blicke | 7:hilft er auf.
+22:30	1:Er rettet | -:(selbst) | 2:den nicht | 3:schuldfreien, | 4:der gerettet wird | 5:durch die Reinheit | 6:deiner Hände.
+23:1	1:Da antwortete | 2:Ijob | 3:und sprach:
+23:2	1:Auch | 2:jetzt noch | 3:gilt für Empörung | 4:meine Klage, | 6:drückt schwer | 5:meine Strafe | 7:auf | 8:meinem Gestöhn.
+23:3	1,2:O, daß | 4:ich ihn zu finden | 3:wüßte! | 5:ich dräuge | 6:bis zu | 7:seinem Sitz;
+23:4	1:Ich legt' | 2:ihm | 1:vor | 3:mein Recht, | 5:und füllte | 4:meinen Mund | 6:mit Widerlegungen.
+23:5	1:Ich erführe | 2:die Worte, | 3:die er | 7:mir | 3:entgegnet, | 4:und merkte, | 5:was | 6:er | 7:mir | 6:sagt.
+23:6	3:Will er | 1:durch Fülle | 2:der Kraft | 4:mit mir | 3:rechten? | 5:Nicht | 7:er, | 6:fürwahr, | 8:wird solches | 9:auf mich | 8:legen.
+23:7	1:Dort, | 2:schlicht | 4:mit ihm | 3:rechtend, | 5:entkäm' ich | 6:siegend | 7:meinem Richter. —
+23:8	1:Siehe! | 2:nach vorn | 3:geh' ich, | 4:da ist er nicht; | 5:nach hinten, | 6:und ich | 7:merke | 6:nichts | 8:von ihm.
+23:9	2:Was er | 1:zur Linken | 2:schafft, | 4:schau' ich | 3:nicht; | 5:was er | 6:zur Rechten | 5:verhüllt, | 8:seh' ich | 7:nicht.
+23:10	1:Doch | 2:er kennt | 3:den Weg | 4:in mir; | 5:prüfte er mich, | 6:wie Gold | 7:ginge ich hervor.
+23:11	1:An seinem Schritt | 2:hielt fest | 3:mein Fuß, | 4:seinen Weg | 5:hatte ich im Auge, | 6:und | 7:bog | 6:nicht | 7:aus.
+23:12	1:Das Gebot | 2:seiner Lippen | -:— | 4:ich wich | 3:nicht | 4:davon; | 5:weil es mir Gesetz war, | 6:bewahrte ich | 7:die Aussprüche | 8:seines Mundes.
+23:13	1:Doch er | 2:bleibt bei Einem, | 3:und wer | 4:mag ihm Einspruch thun? | 6:Es, gelüstet | 5:ihn | 7:und er thut es.
+23:14	1:Denn | 2:er theilt mir zu | 3:den vollen Satz, | 4:und dergleichen | 5:viel | 6:hat er noch im Sinne.
+23:15	1,2:Darum | 4:stand ich | 3:vor ihm | 4:erschrocken; | 5:besinn' ich mich, | 6:so bangt mir | 7:vor ihm.
+23:16	1:Und Gott | 2:machte zag | 3:mein Herz, | 4:und der Allmächtige | 5:erschreckte mich so,
+23:17	1:Daß | 3:ich mich | 4,5:der Finsterniß | 2:nicht | 3:entjog, | 6:und daß er vor mir | 7:zugedeckt hätte | 8:das Dunkel.
+24:1	1:Warum | -:— | 2:vor dem Allmächtigen | 4:sind | 5:die Geschicke | 3:nicht | 4:verborgen | -:— | 9:sehen, | 6,7:die ihn kennen, | 8:nicht | 10:seine Straftage?
+24:2	2:Sie verrücken | 1:Grenzsteine, | 4:rauben | 3:Heerden | 5:und weiden sie;
+24:3	3:Treiben weg | 1:den Esel | 2:der Waisen, | 4:pfänden | 5:den Stier | 6:der Wittwe;
+24:4	1:Stoßen | 2:die Dürftigen | 3:aus dem Wege, | 4:allzumal | 5:verkriechen sich | 6:die Gebeugten | 7:des Landes.
+24:5	1:Siehe, | 2:(wie) Waldesel | 3:in der Wüste | 4:ziehen sie aus | 5:zu ihrem Tagewerk, | 6:früh auf | 7:nach Beute; | 8:die Steppe giebt | 9:ihm | 10:Brod | 11:(und) den Knaben.
+24:6	1:Auf diesem Felde | 3,4:schneiden sie | 2:sein Futter, | 7:und halten Nachlese | 5:in | 6:des Frevlers | 5:Weinberg.
+24:7	1:Nackt | 2:übernachten sie | 3:ohne | 4:Kleid, | 5:und keine | 6:Bedeckung | 5:ist da | 7:in der Kälte;
+24:8	1,2:Von Bergströmen | 3:werden sie durchnäßt, | 4:und ohne | 5:Obdach | 6:umfassen sie | 7:den Felsen.
+24:9	1:Sie reißen | 2:von der Brust | 3:die Waise, | 6:und rauben | 5:dem Armen, | 4:was er anhat.
+24:10	2:Diese laufen | 1:nackt | 2:umher | 3:ohne | 4:Kleid, | 5:und hungernd | 6:tragen sie | 7:Garben;
+24:11	1:Zwischen | 2:ihren Mauern | 3:pressen sie Oel, | 5:treten | 4:Keltern | 6:und dürsten. —
+24:12	1:Aus der | 2:männerreichen | 1:Stadt | 3:ächzen sie, | 4:und die Seele | 5:der Erschlagenen | 6:schreiet, | 7:und Gott | 9:macht ihnen | 8:keinen | 10:Vorwurf.
+24:13	1:Jene | 2:gehören | 3:zu den Feinden | 4:des Lichts, | 6:sie kennen | 5:nicht | 7:dessen Wege | 8:und | 9:weilen | 8:nicht | 10:auf dessen Steigen.
+24:14	1:Bei seinem Lichte | 2:macht sich | 3:der Mörder | 2:auf, | 4:erschlägt | 5:Arme | 6:und Dürftige, | 7:und in der Nacht | 8:treibt er es | 9:wie Diebe.
+24:15	1:Und | 2:des Ehebrechers | 1:Auge | 3:wartet | 4:die Dämmerung | 3:ab, | 5:und er spricht: | 7:Mich wird | 6:kein | 8:Auge | 7:schauen! | 9:Und zur Hülle | 10:des Angesichts | 11:macht er sie.
+24:16	1:Der bricht | 2:im Finstern | 3:in die Häuser; | -:— | 4:Tages | 5:verschließen | 6:sie sich, | 8:kennen | 7:nicht | 9:das Licht.
+24:17	1:Denn | 4:diesen | 2:allzumal | 3:ist Morgenhelle | 5:Grabesnacht; | 6:denn | 7:vertraut sind sie | 8:mit den Schreckgestalten | 9:der Grabesnacht. —
+24:18	1:Flüchtig | 2:ist der | 3:auf | 4,5:der Wasserfläche, | 6:wird | 7:das Ackerfeld Jener | 6:verflucht | 8:auf dem Lande, | 9:daß er nicht | 10:einschlagen kann | 11:den Weg | 12:zu den Weinbergen.
+24:19	1:In Dürre, | 2:wie | 3:in Glut | 4:rauben sie, | 5,6:im Schneegewässer; | 7:in der Unterwelt | 8:sündigen sie.
+24:20	1:Vergesse sein | 2:die Mutterliebe! | 3:ihm ist | 4:der Wurm | 3:süß, | 7:werd' er | 5:fürder | 6:nicht | 7:gedacht! | 8:Zusammengebrochen | 9:wie ein Baum | 10:ist der Ungerechte.
+24:21	1:Er quält | 2:die Unfruchtbare, | 3:die nicht | 4:gebiert, | 7:und thut | 5:der Wittwe | 6:nicht | 7:wohl.
+24:22	2:Auch Mächtige | 1:reißt er nieder | 3:durch seine Kraft; | 4:richtet er sich auf, | 6:getrauet | 5:Keiner | 6:sich | 7:des Lebens.
+24:23	2:Dem | 1:giebt Er es | 3:sicher, | 4:daß er sich stütze, | 5:und seine Augen | 6:bewahren | 7:Solcher Wege.
+24:24	1:Erhebt euch | 2:ein wenig, | 3:und er ist nicht mehr; | 4:beugt euch nieder, | 5:wie alles (übrige) | 6:werden sie gefaßt, | 7,8:und wie eine Halmspitze | 9:abgeschnitten.
+24:25	1:Wenn aber | 2:dem nicht | 3:so ist, | 4:wer | 5:zeiht mich der Lüge, | 6:und macht | 7:zunicht | 8:meine Rede?
+25:1	1:Da antwortete | 2:Bildad | 3:aus Schuach | 4:und sprach:
+25:2	1:Herrschgewalt | 2:und Schrecken | 3:ist um ihn, | 4:er macht | 5:Frieden | 6:in seinen Höhen.
+25:3	1:Sind | 3:seine Schaaren | 2:zu zählen? | 4:Und | 5:wen | 7:überwältigt | 6:nicht | 8:sein Augenlicht?
+25:4	1:Und wie | 2:will | 3:der Mensch | 2:Recht haben | 4:mit | 5:Gott, | 6:und wie | 7:lauter seyn | 8:der | 9:vom Weib | 8:Geborene?
+25:5	1:Siehe, | 2:sogar | 3:der Mond | 5:leuchtet | 4:nicht, | 6:und die Sterne | 8:sind | 7:nicht | 8:lauter | 9:in seinen Augen:
+25:6	1,2:Nun gar | 3:der Mensch, | 4:die Made, | 5,6:und der Menschensohn, | 7:der Wurm!
+26:1	1:Da antwortete | 2:Ijob | 3:und sprach:
+26:2	1:Was | 2:hast du geholfen | 3,4:der Ohnmacht? | -:Womit | 5:gestützet | 6:den | 7,8:kraftlosen | 6:Arm?
+26:3	1:Womit | 2:hast du berathen | 3,4:die Unweisheit? | -:und wem | 7:hast du | 5:Brauchbares | 6:in Fülle | 7:gekündet?
+26:4	1,2:Wessen | 4:Reden | 3:hast du hergesagt? | 6:und wessen | 5:Odem | 7:ist | 8:aus dir | 7:gekommen? | -:—
+26:5	1:Die Riesengebilde | 2:wurden geboren | 3:aus | 4:den Wassern | 3:hervor | 5:und deren Bewohner;
+26:6	1:Nackt | -:lag | 2:das Schattenreich | 3:vor ihm, | 4:und ohne | 5:Decke | 6:die Unterwelt.
+26:7	1:Da spannte er | 2:den Norden | 3:über | 4:das Leere, | 5:hängte auf | 6:die Erde | 7:über | 8,9:das Formlose.
+26:8	1:Er band | 2:das Wasser | 3:in seine Wolken, | 4:und | 6:das Gewölk | 5:barst | 4:nicht | 7:darunter.
+26:9	1:Er verschloß | 3:des Thrones | 2:Fläche, | 4:breitete | 6:sein Gewölk | 5:darüber.
+26:10	1:Einen Zirkel | 2:zog er | 3:auf | 5:des Wassers | 4:Fläche, | 6:bis zur | 7:Scheide | 8:des Lichts | 9:von | 10:der Finsterniß.
+26:11	1:Die Säulen | 2:des Himmels | 3:erzitterten | 4:und staunten | 5:ob seinem Dräuen;
+26:12	1:Mit seiner Stärke | 2:schlug er | 3:das Meer, | 4,5:und mit seinem Verstande | 6:brach er | -:(seinen) | 7:Trotz.
+26:13	1:Mit seinem Geiste | 3:schmückte | 2:den Himmel, | 4:schuf | 5:seine Hand | 7:die flüchtige | 6:Schlange.
+26:14	1:Sieh! | 2:das sind | 3:die Enden | 4,5:seiner Werke | -:— denn | 6:welch | 7:leise | 8:Kunde | 9:vernehmen wir | 10:von ihm? | 11:und beim Donner | 12,13:seiner Kräfte, | 14:wer | 15:besänne sich?
+27:1	1:Und | 2:Ijob | 3:erhub | 1:weiter | 4:seinen Spruch, | 5:und sprach:
+27:2	1:Beim lebendigen | 2:Gott, | 3:der | 4:mein Recht | 3:mir entzogen, | 5:und beim Allmächtigen, | 6:der | 7:meine Seele | 6:betrübt hat,
+27:3	1:So | 2,3:lange | 4:Odem | 5:in mir | -:ist, | 6:und der Hauch | 7:Gottes | 8:in meiner Nase,
+27:4	1:Sollen | 3:meine Lippen | 4:kein Unrecht | 2:reden, | 5:und meine Zunge | 6,8:kein Unrecht | 7:aussprechen!
+27:5	1:Fern sei es | 2:von mir, | 3:daß | 4:ich | 5:euch | 4:Recht gebe; | 6:bis | 7:ich verscheide, | 9:lass' ich | 10:meine Unschuld | 11:mir | 8:nicht | 9:nehmen.
+27:6	2:Fest halt' ich | 1:an meiner Gerechtigkeit, | 3:und | 4:lasse | 3:nicht | 4:von ihr, | 6:es schmähet | 7:mein Herz | 5:keinen | 8:meiner Tage.
+27:7	1:Geh' es | 2:wie dem Frevler | 3:meinem Feind, | 4:und meinem Widersacher | 5:wie dem Ungerechten.
+27:8	1:Denn | 2:was ist | 3:die Hoffnung | 4:des Ruchloen, | 6:erwerb' er | 5:auch, | 8:still' | 7:auch | 9:Gott | 10:seine Gier:
+27:9	2:Wird | 3:Gott | 1:sein Geschrei | 2:hören, | 4:wenn | 7:Noth | 6:über ihn | 5:kommt?
+27:10	1:Wird er | 2:an | 3:dem Allmächtigen | 4:sich ergötzen, | 5:und | 6:Gott | 5:anrufen | 7:zu aller | 8:Zeit?
+27:11	1:Ich werd' | 2:euch | 1:lehren, | -:was | 3:in | 4:Gottes | 3:Hand | -:steht, | 5:was | 6:beim | 7:Allmächtigen, | 8:nicht | 9:verhehlen.
+27:12	1:Siehe, | 2:ihr | 3:Alle | 4:habt es geschauet, | 5:und warum | 8:habt ihr | 6:denn | 7:Nichtiges | 8:gefaselt?
+27:13	1:„Das ist | 2:das Theil | 4:des freveln | 3:Menschen | 5:von | 6:Gott, | 7:und das Loos | 8:der Uebermüthigen, | 10:das sie | 9:vom Allmächtigen | 10:hinnehmen!“
+27:14	1,2:Mehren sich | 3:seine Kinder, | 4:so ist es für | 5:das Schwert, | 6:und seine Sprößlinge | -:— | 8:sie haben | 7:nicht | 8:satt | 9:Brod.
+27:15	1,2:Seine Uebriggebliebenen | 4:werden | 3:im Verscheiden | 4:begraben, | 5:und seine Wittwen | 7:weinen | 6:nicht.
+27:16	1:Wenn | 2:er | 4:Silber | 2:häuft | 3:wie Staub, | 5:und wie Lehm | 7:Kleider | 6:anschafft:
+27:17	1:Er schafft an, | 2:und der Gerechte | 3:bekleidet sich, | 4:und in das Silber | 6:theilen sich | 5:die Reinen.
+27:18	1:Er hat gebauet | 2:wie die Motte | 3:sein Haus, | 4:und wie die Laube, | -:die | 6:der Hüter | 5:gemacht.
+27:19	1:Reich | 2:legt er sich nieder, | 3:aber nicht | -:(so) | 4:wird er bestattet; | 6:schlüg' er | 5:die Augen | 6:auf | -:— | 7:weg wär' es.
+27:20	1:Es ereilen ihn | 2:wie die Fluthen | 3:die Schrecken, | 4:Nachts | 5:entführt ihn | 6:der Sturm.
+27:21	1:Es hebt ihn | 2:der Ost | 3:und er fährt dahin, | 4:und weg stürmt er ihn | 5:von seiner Stätte.
+27:22	1:Und er wirft | -:Alles | 2:von sich | 1:ab, | 3:und | 4:schont | 3:Nichts, | 5:seiner Gewalt | 7:möcht' er | 6:flüchtend | 7:entfliehen:
+27:23	1:Jeglicher klatscht | 3:in die Hände | 2:über ihn, | 4:und zischt | 5:ihm nach | 6:von seiner Stätte.
+28:1	1:Denn | 3:das Silber | 2:hat | 4:seine Quelle, | 5:und eine Stätte | -:(giebt es), wo | 7:sie | 6:Gold | 7:läutern.
+28:2	1:Eisen | 3:wird | 2:aus dem Staube | 3:geholt, | 4:und aus Stein | 5:gießt man | 6:Kupfer.
+28:3	1:Ein Ziel | 2:hat er | 3:der Finsterniß | 2:gesetzt, | 4:und ganz | 5:bis an die Grenze | 7:sucht | 6:er | 7:auf | 8:die Steine | 9:des Dunkels | 10:und des Todesschattens.
+28:4	1:Bricht | 2:ein Strom | 3:weit weg | 4:über sein Bett: | -:(wird) | 5:der | 6:vom | 7:Fuße | 5:Vergessene | -:— (wo) | 8:die elendesten | 9:Menschen | 10:umherirren | -:—
+28:5	1:Ein Boden, | 2:aus dem | 4:Brod | 3:hervorkommt; | 6:war auch | 5:sein Grund | 6:verwüstet, | 7:wie mit | 8:Feuer. | -:—
+28:6	1:Wo | 2:Saphir-Nester | 3:in ihren Steinen | 4,5:und Goldstaub | 6:vorhanden ist,
+28:7	1:Auf Steigen, | -:die | 4:der Raubvogel | 2:nicht | 3:kennt, | 5:und nie | 6:erblickt hat | 7:das Auge | 8:des Aars,
+28:8	2:Den | 1:nie | 2:betreten | 3:die Söhne | 4:des stolzen Gangs, | 5:und nie | 6:beschritten hat | 8:der Leopard,
+28:9	1:An diesen Felsen | 2:legt er | 3:Hand | 2:an, | 4:kehrt ihn um | 5:von der Wurzel | 6:der Berge.
+28:10	1:Durch Klippen | 3:bricht er | 2:Gänge, | 4:und alles | 5:Seltene | 6:erblickt | 7:sein Auge.
+28:11	1:Daß sie nicht tröpfeln, | 3:bindet er | 2:die Ströme, | 4:und das Verborgene | 5:schafft er | 6:an's Licht.
+28:12	1:Aber die Weisheit, | 2:wo | 3:wird sie aufgefunden, | 4:und wo | 5:ist | 6:die Stätte | 7:der Erkenntniß?
+28:13	1:Kein | 3:Mensch | 2:kennt | 4:ihren Preis, | 5:und | 7:im Lande | 8:der Lebenden | 6:wird sie | 5:nicht | 6:gefunden.
+28:14	1:Der Abgrund | 2:spricht: | 3:nicht | 4:in mir | 5:ist sie! | 6:und das Meer | 7:spricht: | 8:nicht | 9:bei mir!
+28:15	1:Nicht | 2:wird | 3:Gediegenes | 4:für sie | 2:gegeben, | 5:und nicht | 6:wird | 7:Silber | 6:gewogen | 8:als ihr Kaufpreis.
+28:16	1:Nicht | 2:aufgewogen wird sie | 3,4:gegen Ofirgold, | 5:gegen | 6:kostbaren | 5:Onyx | 7:und Saphir.
+28:17	1:Nicht | 2:schätzt man sie | 3:nach Gold | 4:und Glas, | -:noch ist | 5:ihr Tauschpreis | 6,7:Goldgeräth.
+28:18	1:An Korallen | 2:und Krystall | 4:wird | 3:nicht | 4:gedacht, | 5:und Schmuck | 6:der Weisheit | -:ist | 7:vor dem der Perlen.
+28:19	1:Nicht | 2:schätzt man sie | 3:nach dem Topas | 4:von Kusch, | 5:gegen | 6:reines | 5:Gold | 8:wird sie | 7:nicht | 8:aufgewogen.
+28:20	1:Aber die Weisheit, | 2:wo | 3:kommt sie | 2:her, | 4:und wo | 5:ist | 6:die Stätte | 7:der Erkenntniß?
+28:21	1:Verhohlen ist sie | 2:vor den Augen | 3:aller | 4:Lebendigen, | 5:und vor dem Vogel | 6:des Himmels | 7:verborgen.
+28:22	1:Verwesung | 2:und Tod | 3:sprechen: | 4:Mit unsern Ohren | 5:hörten wir | 6:ihre Kunde:
+28:23	1:Gott | 2:kennt | 3:den Weg zu ihr, | 4:und er | 5:weiß | 6,7:ihre Stätte!
+28:24	1:Denn | 2:er, | 3:bis an die Enden | 4:der Erde | 5:schauet er, | -:was | 6:unter | 7:dem ganzen | 8:Himmel, | 9:sieht er,
+28:25	3:Ein Gewicht | 1:zu geben | 2:dem Winde, | 4:und das Wasser | 5:vertheilt er | 6:nach dem Maaße;
+28:26	1:Da er | 2:dem Regen | 1:gab | 3:ein Gesetz, | 4:und eine Bahn | 5:dem | 6:donnernden | 5:Blitz:
+28:27	1:Damals | 2:sah er sie, | 3:und ordnete sie; | 4:bereitete sie | 5:und | 6:ergründete sie;
+28:28	1:Und | 2:zum Menschen | 1:sprach er: | 3:Siehe, | 4:Furcht | 5:des Herrn, | 6:das ist | 7:Weisheit, | 8:und | 9:das Böse | 8:meiden, | 10:Erkenntniß!
+29:1	1:Und | 2:Ijob | 3:erhub | 1:weiter | 4:seinen Spruch, | 5:und sprach:
+29:2	1,2:O, wär' ich | 3:wie in den Monden | 4:der Vorzeit, | 5:wie in den Tagen, | -:da | 6:Gott | 7:mich behütete!
+29:3	1:Da | 2:seine Leuchte | 1:strahlte | 3:über | 4:meinem Haupte, | 5:bei seinem Lichte | 6:ich wandelte | 7:im Finstern;
+29:4	1:Wie | 2:ich war | 3:in den Tagen | 4:meiner Fülle, | 5:im Vertrauen | 6:Gottes, | 7:der über | 8:meinem Zelte.
+29:5	1:Da noch | 2:der Allmächtige | 3:mit mir | -:war, | 4:rings um mich | 5:meine Diener;
+29:6	1:Da sich | 2:meine Füße | 1:badeten | 3:in Rahm, | 4:und der Fels | 6:mir | 5:zuströmte | 7:Bäche | 8:von Oel.
+29:7	1:Wenn ich zog | 2:zum Thor | 4:die Stadt | 3:hinan, | 5:auf dem Platze | 7:meinen Sitz | 6:bereitete:
+29:8	1:Sahen mich | 2:Jünglinge | 3:und verbargen sich, | 4:und Greise | 5:erhoben sich, | 6:blieben stehen.
+29:9	1:Fürsten | 2:hielten | 3:in der Rede | 2:ein, | 5:und legten | 4:die Hand | 6:auf ihren Mund.
+29:10	1:Die Stimme | 2:der Edlen | 3:stockte, | 4:und ihre Zunge | 6:klebte | 5:an ihrem Gaumen.
+29:11	1:Denn, | 2:weß Ohr | 3:von mir hörte, | 4:pries mich glücklich, | 5:und weß Auge | 6:mich sah, | 7:der wies auf mich.
+29:12	1:Denn | 2:ich rettete | 3:den Armen, | 4:der Hülfe rief, | 5:und die Waise, | 8:die | 6:keinen | 7:Beistand | 8:hatte.
+29:13	2:Des Herumirrenden | 1:Segen | 4:kam | 3:auf mich, | 5:und das Herz | 6:der Wittwe | 7:machte ich jubeln.
+29:14	1:Gerechtigkeit | 2:legte ich an | 3:und sie kleidete mich; | 4:wie Oberkleid | 5:und Bund | 6:mein Richterspruch.
+29:15	1:Augen | 2:war ich | 3:dem Blinden, | 4:und Füße | 5:dem Lahmen | 6:ich.
+29:16	1:Vater | 2:war ich | 3:den Dürftigen, | 4:auch die Streitsache | 5,6:des Unbekannten | 7:untersuchte ich.
+29:17	1:Und ich zerschmetterte | 2:das Gebiß | 3:des Ungerechten, | 4:und seinen Zähnen | 5:entriß ich | 6:den Raub.
+29:18	1:Und ich sprach: | 2:Mit | 3:meinem Reste | 4:werde ich verscheiden, | 5:und wie der Phönix | 7:lange | 6:leben.
+29:19	1:Meine Wurzel | 2:wird offen bleiben | 3,4:dem Wasser, | 5:und der Thau | 6:weilen | 7:in meinen Aesten;
+29:20	1:Meine Seele | 2:jung bleiben | 3:in mir; | 4:und mein Bogen | 6:neu gestärkt | 5:in meiner Hand. | -:—
+29:21	1:Auf mich | 2:hörten | 3:und warteten sie, | 4:und harreten still | 5:auf | 6:meinen Rath.
+29:22	1:Nach | 2:meinem Worte | 4:sprach | 3:keiner, | 5:und auf sie | 6:träufelte | 7:meine Rede.
+29:23	1:Und sie warteten | 3:mein, | 2:wie des Regens, | 4:und ihr Mund | 5:lechzte | -:(wie) | 6:nach dem Spätregen.
+29:24	1:Lächelte ich | 2:ihnen, | 4:sie getrauten sich's | 3:nicht, | -:damit sie | 6:mein | 5:heiteres | 6:Gesicht | 7:nicht | 8:trübten.
+29:25	1:Ich wählte | 2:ihren Zug, | 3:und saß | 4:an der Spitze | 5:thronend | 6:wie ein König | 7:im Heere, | 8:wie | 10:der Tröster | 9:der Trauernden.
+30:1	1:Und nun | 2:spotten | 3:mein | 4:Jüngere | 5:denn ich | 6:an Jahren, | 7:deren | 9:Väter | 8:ich verschmähet, | -:sie | 11:gleich | 10:zu stellen | 12:den Hunden | 13:meiner Heerde.
+30:2	1:Gar | 2:die Kraft | 3:ihrer Hände, | 4:wozu sollte die | 5:mir? | -:— | 6:Ihnen | 7:schwand | 8:das Alter | 7:hin,
+30:3	3:Elend | 1:bei Mangel | 2:und Hunger, | 4:die binausliefen | 5:in die Steppe, | 6:in das Düster | 7:des Grausens | 8:und Entsetzens;
+30:4	1:Die ausrauften | 2:Salzkräuter | 3:am | 4:Gesträuch, | -:und | 7:deren Kost | 5,6:Ginster-Wurzel war.
+30:5	1:Aus | -:der Menschen | 2:Mitte | 3:wurde sie gejagt, | 4:man schrie | 5:hinter ihnen her, | 6:wie hinter Dieben,
+30:6	1:Im Geklüft | 2:der Thäler | 3:zu wohnen, | 4,5:in Erdlöchern | 6:und Felsschluchten;
+30:7	1:Zwischen | 2:Gesträuchern | 3:brüllten sie, | 4:unter | 5:Dorngebüsch | 6:zusammengedrängt.
+30:8	1,2:Die Niederträchtigen | 3:und | 4,5,6:Namenlosen, | 7:sie wurden | 8:aus | 9:dem Lande | 7:gepeitscht.
+30:9	1:Und nun | 3:bin ich | 2:ihr Lied | 3:geworden, | 4:und bin | 5:ihnen | 6:zum Sprichwort;
+30:10	1:Sie verabscheuen mich, | 2:entfernen sich | 3:von mir, | 4:und vor meinem Angesicht | 6:halten sie | 7:den Speichel | 5:nicht | 6:zurück.
+30:11	1:Da | 4:Er | 2,3:meine Sehne | 4:gelös't | 5:und mich geschwächt, | 8:lassen sie frei | 6:den Zügel | 7:vor meinem Angesicht.
+30:12	3:Die Brut | 4:überwältigt | 1,2:meine Rechte; | 5:meine Füße | 6:geben nach, | 7:und sie bahnen | 8:zu mir | 10:ihre heillosen | 9:Pfade.
+30:13	1:Sie wühlen | 2:meine Straße | 1:auf; | 4:sie helfen | 3:zu meinem Fall, | -:der ich | 7:ihnen | 5:kein | 6:Beistand | -:war.
+30:14	1:Wie ein | 2:breiter | 1:Durchbruch | 3:kommen sie herein, | 4:unter | 5:Brausen | 6:wälzen sie sich heran;
+30:15	1:Es rollen | 2:über mich | 3:die Schreckgestalten. | -:— | 4:Davon jagt | 5:wie der Wind | 6:mein Ansehen, | 7:und wie ein Gewölk | 8:flieht | 9:mein Heil | 8:vorüber.
+30:16	1:Und nun | 3:schüttet sich aus | 2:in mir | 4:meine Seele! | 5:mich ergriffen | 6:die Tage | 7:des Elends.
+30:17	1:Nachts | 3:hackt es | 2:mir die Gebeine | 4:vom Leibe; | -:denn | 5:meine Verfolger | 7:schlafen | 6:nicht.
+30:18	1:Durch Fülle | 2:der Kraft | 3:macht es sich unkenntlich, | 5:wie | 4:mein Gewand, | 6:mein Rock | 7:mich umschließt.
+30:19	1:Es warf mich | 2:in den Lehm, | 3:und ich achte mich gleich | 4:dem Staub | 5:und der Asche.
+30:20	1:Ich schreie | 2:zu dir, | 3:und | 4:du erhörst mich | 3:nicht; | 5:ich stehe, | 6:und du besinnst dich | 7:auf mich.
+30:21	1:Du hast dich | 2:in einen Grausamen | 1:verwandelt | 3:gegen mich, | 4:mit der Stärke | 5:deiner Hand | 6:befehdest du mich.
+30:22	1:Es hob mich empor | 2:zum | 3:Sturme, | 4:schleuderte mich dahin | 5:und zerschmelzte mich | -:— | 6,7:die Weisheit des Wirklichen.
+30:23	1:Wohl | 2:weiß ich, | 4:du wirst mich | 3:in den Tod | 4:zurückführen, | 5,6:in das Versammlungs-Haus | 7:für alles | 8:Lebende;
+30:24	1:Doch | 2:kein | 3:Gebet | 4:reicht dem | 5:die Hand, | 6:der | 7:im Unglück | 8:darum | 9:fleht.
+30:25	3:Weinte ich | 1:denn | 2:nicht | 4,5:um den Geschick-Bedrängten? | 6:war nicht | 7:mein Herz | 6:betrübt | 8:um den Elenden?
+30:26	1:Daß | 3:ich | 2:auf Glück | 3:gehofft, | 4:und | 5:Unglück | 4:kam, | 6:und | 7:auf Licht | 6:geharrt, | 8:und | 9:das Dunkel | 8:kam?
+30:27	1:Mein Eingeweide | 2:siedet | 3:und | 4:rastet | 3:nicht; | 5:mir treten entgegen | 6:die Tage | 7:des Elends.
+30:28	1:Düster | 2:wandl' ich umher | 3:ohne | 4:Sonnenlicht; | 5:erheb' ich mich | 6:zur Versammlung, | 7:wehklage ich.
+30:29	1:Ein Bruder | 2:bin ich geworden | 3:den Schakalen, | 4:und ein Gespiele | 5,6:den Straußen.
+30:30	1:Meine Haut | 2:hängt geschwärzt | 3:an mir herab, | 4:und mein Gebein | 5:verbrennt | 6:von | 7:der Glut.
+30:31	1:Und | 2:zur Trauerklage | 1:ist | 3:meine Cither | 1:geworden, | 4:und meine Flöte | 5,6:für Jammertöne.
+31:1	1:Einen Bund | 2:hatt' ich geschlossen | 3:mit meinen Augen, | 4:und wie | 5:mocht' ich nun hinschauen | 6:auf | 7:eine Jungfrau?
+31:2	1:Und was | -:wäre | 2:das Theil | 3:Gottes | 4:von droben, | 5:und | 6:des Allmächtigen | 5:Loos | 7:aus den Höhen?
+31:3	1:Nicht | 2:Sturz | 3:dem Ungerechten | 4:und Unheil | 5,6:den Uebelthätern?
+31:4	3:Sieht | 2:er | 1:nicht | 4:meine Wege | 7:und zählt | 5:all | 6:meine Schritte,
+31:5	1:Ob | 2:ich | 3:mit | 4:Lüge | 2:umgegangen | 5:und | 6,7:zum Truge | 5:geeilt | 8:mein Fuß?
+31:6	1:Er wäge mich | 2:auf | 3:richtiger | 2:Wage, | 4:und erkennen wird | 5:Gott | 6:meine Unschuld.
+31:7	1:Wenn | 3:mein Schritt | 2:gewichen | 4:vom | -:(rechten) | 5:Wege, | -:und | 9:mein Herz | 7:meinen Augen | 6,8:gefolgt wäre, | 10:und an meinen Händen | 12:ein Makel | 11:geklebt hätte:
+31:8	1:So würde ich säen, | 2:und ein Anderer | 3:essen, | 4:und meine Sprößlinge | 5:würden entwurzelt.
+31:9	1,2:Wäre | 3:mein Herz | 2:verlockt worden | 4:zu | 5:einem Weibe, | 6:daß | 9:ich | 6:an | 7:der Thür | 8:meines Nächsten | 9:gelauert:
+31:10	1:So hätte sich | 2:einem Fremden | 1:Preis gegeben | 3:mein Weib, | 5:und gemißbraucht hätten | 4:sie | 6:Fremde;
+31:11	1:Denn | 2,3:sie | -:(begeht) | 4:Unzucht, | -:wenn | 5,6:er | 8:Strafbares | 7:verbrochen.
+31:12	1:Ja! | 2:ein Feuer | 3:wär's, | 6:es fräße | 4:bis in | 5:die Verwesung, | 7:und all | 8:meinen Ertrag | 9:entwurzelte es,
+31:13	1:Wenn | 2:ich verachtet hätte | 3:das Recht | 4:meines Knechtes | 5:und meiner Magd, | 6:in ihrem Streite | 7:mit mir:
+31:14	1:Was | 2:thät' ich, | 3:wenn | 5:Gott | 4:aufstände, | 6:und wenn | 7:er es rügte, | 8:was | 9:erwiderte ich ihm?
+31:15	4:Hat | 1:nicht | 2:in dem Mutterleib, | 3:der mich geschaffen, | 4:er ihn geschaffen? | 5:und ihn gebildet | 6:in | 7:gleichem | 6:Schoße?
+31:16	1,2:Versagte ich | 3:dem Begehren | 4:der Armen, | 7:und ließ ich | 5:die Augen | 6:der Wittwe | 7:schmachten,
+31:17	1:Und aß | 2:meinen Bissen | 3:allein, | 4:und | 5:aß | 4:nicht | 6:die Waise | 7:davon?
+31:18	1:Nicht doch! | 2:von meiner Kindheit | 3:wuchs es mit mir auf | 4:wie Eines Vaters, | 5,6:und von Mutterleibe an, | 7:führte ich es also.
+31:19	1:Konnte ich | 2:sehen | 3:einen Herumirrenden | 4:ohne | 5:Kleid, | 6:und ohne | 7:Bedeckung | 8:den Dürftigen?
+31:20	1:Vielmehr | 3:segneten mich | 2:nicht | 4,5:seine Hüften, | -:und | 8:erwärmte er sich | -:nicht | 6:mit der Schur | 7:meiner Schafe?
+31:21	1,2:Hätt' ich geschwungen | 3:gegen | 4:eine Waise | 5:meine Hand, | -:— | 6:obwohl | 7:ich | 8:im Thor | 7:sah | 9:meinen Beistand | -:—:
+31:22	3:So fiele | 1:meine Schulter | 2:aus dem Blatte, | 4:und mein Arm | 6:bräche | 5:von der Röhre | 6:ab.
+31:23	1:Denn | 2,3:ich scheuete | 4:das Unheil | 5:Gottes, | 6:und wenn er sich erhübe, | 8:ich hielt' es | 7:nicht | 8:aus.
+31:24	1,2:Hätt' ich | 3:Gold | 2:gemacht | 4:zu meiner Zuversicht, | 5:und das feine Erz | 6:genannt | 7:meinen Verlaß;
+31:25	1:Wenn | 2:ich mich gefreuet, | 3:daß | 4:groß geworden | 5:mein Gut, | 6:und daß | 7:Fülle | 8:erworben | 9:meine Hand;
+31:26	1:Wenn | 2:ich | 3:die Sonne | 2:gesehen, | 4:da sie | 5:leuchtete, | 6:und den Mond, | 8:da er | 7:prächtig | 8:wandelte,
+31:27	1:Und es wäre bethört worden | 2:heimlich | 3:mein Herz, | 4:und | 5:meine Hand | 4:geküßt hätte | 6:mein Mund;
+31:28	1:Auch | 2:das | -:wäre | 4:strafbares | 3:Verbrechen; | 5:denn | 6:ich hätte geheuchelt | 7:Gotte | 8:droben.
+31:29	1,2:Hätt' ich mich gefreuet | 3:ob dem Fall | 4:meines Hassers, | 5:und gejauchzt, | 6:daß | 7:ihn | 8:Unglück | 7:getroffen;
+31:30	-:— | 1:Nicht | 2:gestattete ich | 4:meinem Gaumen | 3:sich zu vergehen, | 5:zu verwünschen | 6:mit einem Fluche | 7:sein Leben; | -:—
+31:31	1:Würden dann | 2:nicht | 3:gesagt haben | 4:die Leute | 5:meines Zeltes: | 6:Wer | 7:uns doch | 8:von seinem Fleische | 7:gäbe! | 10:Wir hätten es | 9:nicht | 10:satt.
+31:32	1:Draußen | 3:durfte | 2:kein | 4:Fremdling | 3:übernachten, | 5:meine Thüren | 7:öffnete ich | 6:gegen die Straße.
+31:33	1,2:Hätte ich verhüllt | 3:wie Adam | 4:meine Vergehen, | 5:verborgen | 6:in meinen Busen | 7:meine Missethat:
+31:34	1:Daß | 2:ich scheuen müßte | 4:den großen | 3:Haufen, | 5:und der Verächtlichste | 6:der Geschlechter | 7:mich schreckte, | 8:und ich mich still verhalten müßte, | 9:nicht | 10:treten dürfte | 11:vor die Thür.
+31:35	1:Wer | 3:mir nur | 2:gegeben hätte | 4:Einen, der | 5:mir | 4:zuhörte! | 6:Hier | 7:meine Urkunde | -:— | 8:der Allmächtige | 9:rufe mir's zu! | -:— | 10:und hier die Schrift, | -:die | 12,13:mein Gegner | 11:aufgezeichnet hat.
+31:36	1,2:Gewißlich, | 3:auf | 4:meine Schulter | 5:hätt' ich ihn gehoben, | 6:ihm umwunden | 7:Kronen | 8:für mich;
+31:37	1:Die Zahl | 2:meiner Schritte | 3:hätt' ich ihm angesagt, | 6:wäre | 4:wie | 5:einem Fürsten | 6:ihm genaht.
+31:38	1:Wenn | 2:über mich | 3:mein Acker | 4:geschrieen, | 6:und seine Furchen | 7:geweint hätten | 5:allesammt;
+31:39	1:Wenn | 2:seine Kraft | 3:ich verzehrt | 4:ohne | 5:Entgelt, | -:daß | 7:sein Besitzer | 6:die Seele | 8:ausgehaucht hätte:
+31:40	-:Dann | 3:würde | 1:anstatt | 2:Waizens | 4:Dorn | 3:aufgehen, | 5:und anstatt | 6:Gerste, | 7:Lolch. | -:— | 8:Zu Ende sind | 9:die Worte | 10:Ijob's.
+32:1	1:Und | 4:diese | 2:drei | 3:Männer | 1:hörten auf, | 6,7:Ijob | 5:zu antworten; | 8:denn | 9:er | 10:war gerecht | 11:in seinen Augen.
+32:2	1:Da erglühete | 2:der Zorn | 3:des Elihu, | 4:Sohnes | 5:Barachel, | 6:des Busi, | 7:aus dem Geschlechte | 8:Ram; | 9:über Ijob | 10:erglühete | 11:sein Zorn | 12:darum, daß | 13:er | 14:sich | 13:gerechter machte, | 15:denn Gott;
+32:3	1:Und über | 2:dessen | 1:drei | 2:Freunde | 3:erglühete | 4:sein Zorn | 5:darum, | 6:daß | 8:sie | 7:keine | 9:Antwort | 8:gefunden, | 10:und daß sie | 11,12:Ijob | 10:verdammt hatten.
+32:4	1:Elihu aber | 2:hatte gewartet | 3,4:gegen Ijob | 5:mit (seinen) Worten; | 6:denn | 8:sie waren | 7:älter | 9:als er | 10:an Tagen.
+32:5	1:Da nun | 2:Elihu | 1:sah, | 3:daß | 4:keine | 5:Antwort | 4:war | 6:im Munde | 7:der drei | 8:Männer, | 9:da erglühte | 10:sein Zorn.
+32:6	1:Und anhub | 2:Elihu, | 3:Sohn | 4:Barachel, | 5:des Busi, | 6:und sprach: | 7:Jung | 8:bin ich | 9:an Tagen, | 10:und ihr seid | 11:Greise; | 12,13:darum | 14:habe ich mich gewunden | 15:und gefürchtet | 18:euch | 16:zu eröffnen | 17:meine Meinung.
+32:7	1:Ich habe gedacht: | 2:Die Tage | 3:werden reden, | 4:und die Menge | 5:der Jahre | 7:Weisheit | 6:kundthun.
+32:8	1:Doch, | 2:der Geist | 3:ist es | 4:in den Menschen, | 5:und der Odem | 6:des Allmächtigen, | 7:der sie verständig macht;
+32:9	1:Nicht | 2:eben Bejahrte | 3:sind weise, | 4:und | 5:verstehen | 4:die Alten, | 6:was Recht ist.
+32:10	1:Darum | 2:spreche ich: | 3:Hör' | 4:auf mich! | 5:eröffnen will ich | 6:meine Meinung, | 7:auch | 8:ich.
+32:11	1:Siehe! | 2:ich habe geharrt | 3:eurer Worte, | 4:habe gelauscht | 6:euren Sinnsprüchen, | 7:bis | 8:ihr | 9:Reden | 8:aufgefunden.
+32:12	1:Und nun | 2:seh' ich | 1:auf euch | 2:hin; | 3:aber sehe, da | 4:ist Keiner | 9:von euch, | 6:der | 5:Ijob | 6:zurechtweise, | 7:der | 8:seine Reden | 7:widerlege.
+32:13	1:Daß | 2:ihr | 1:nicht | 2:sprechet: | 3:Wir haben | 4:Kluges | 3:gefunden, | 5:Gott | 6:wird ihn besiegen, | 7:kein | 8:Mensch.
+32:14	2:Daß er | 1:nicht | 3:an mich | 2:hat | 4:Reden | 2:gerichtet! | 5:mit euren Worten | 7:hätt' ich ihn | 6:nicht | 7:widerlegt. | -:—
+32:15	1:Sie sind erlegen, | 3:antworten | 2:nicht | 4:mehr, | 5:entrückt sind | 6:ihnen | 7:die Reden.
+32:16	1:Und ich wartete, | 2:ob | 4:sie | 3:nicht etwa | 4:reden; | 5:da | 6:sie nun aufgehört, | 7:nicht | 9:mehr | 8:antworten:
+32:17	1:So will | 2:auch | 3:ich | 1:antworten | 4:meinen Theil, | 5:eröffnen | 6:meine Meinung | 7:auch | 8:ich.
+32:18	1:Denn | 2:voll bin ich | 3:von Reden, | 4:mich drängt | 5:der Geist | 6:meines Innern.
+32:19	1:Siehe! | 2:mein Inneres | 3:gleicht dem Weingefäß, | 5:das | 4:nicht | 5:geöffnet worden; | 6:gleich Schläuchen | 7:jungen Mostes | 8:möcht' es bersten.
+32:20	1:Ich will denn reden | 2:und | 3:mir | 2:Luft machen, | 4:aufthun | 5:meine Lippen | 6:und antworten.
+32:21	1,2:Mitnichten | 3:werd' ich | 4:das Ansehn | 5:der Person | 3:achten, | 6:und | 8:keinem | 7:Menschen | 9:schmeicheln.
+32:22	1:Denn | 3:ich verstehe | 2:nicht, | 4:zu schmeicheln. | 5:Ueber kurz | 6:entführt mich | 7:mein Schöpfer.
+33:1	1:Indeß | 2,3:höre, | 4:Ijob, | 5:meine Reden, | 6:und | 8:merke auf | 6:all | 7:meine Worte.
+33:2	1:Siehe | 2:nun, | 3:ich habe aufgethan | 4:meinen Mund, | 5:es redet | 6:meine Zunge | 7:in meinem Gaumen:
+33:3	2:Mein | 1:redliches | 2:Herz | 3:seien meine Sprüche, | 4:und Einsicht | -:— | 5:meine Lippen; | 6:Lauteres | 7:sollen sie reden:
+33:4	1:Der Geist | 2:Gottes, | 3:der mich schuf; | 4:und der Odem | 5:des Allmächtigen, | 6:der mich belebt.
+33:5	1:Wenn | 2:du vermagst, | 3:mich zu widerlegen, | 4:richte dich | 5:gegen mich, | 6:tritt auf!
+33:6	1:Siehe, | 2:ich bin | 3:in deinem Abstand | 4:gegen Gott; | 5:aus Lehm | 6:abgekneipt bin | 7:auch | 8:ich.
+33:7	1:Siehe, | 2:mein Schrecken | 4:wird dich | 3:nicht | 4:ängsten, | 5:und meine Hand | 7:nicht | 8:schwer liegen | 6:auf dir.
+33:8	1:Doch | 2:du sprachst | 3:vor meinen Ohren, | 4:und einen Schall | 5:von Reden | 6:hörte ich:
+33:9	1:Lauter | 2:bin ich | 3:ohne | 4:Missethat; | 5:rein | 6:bin ich | 7:und | 9:in mir | 7:ist keine | 8:Schuld.
+33:10	1:Siehe, | 2:Gehässigkeiten | 4:findet er | 3:an mir | 4:auf, | 5:und achtet mich | 6:für | 7:seinen | 6:Feind.
+33:11	1:Er thut | 2:in den Stock | 3:meine Füße, | 4:und belauert | 5:all | 6:meine Pfade.
+33:12	1:Siehe, | 2:das: | 4:du hast | 3:nicht | 4:Recht! | 5:antworte ich dir; | 6:denn | 7:zu groß ist | 8:Gott | 9:gegen den Sterblichen.
+33:13	1:Warum | 3:hadertest du | 2:mit ihm, | 4:daß er | 5,7:keine | 6:seiner Thaten | 8:verkündet?
+33:14	1:Doch, | 2:auf eine Weise | 3:redet | 4:Gott, | 5:und auf die andre | -:(zu dem, der) | 7:es | 6:nicht | 7:wahrgenommen.
+33:15	1:Im Traum | 2,3:des Nachtgesichtes, | 4:wenn | 5:Betäubung | 6,7:die Menschen | 4:befällt, | 8:im Schlummer | 9:auf | 10:dem Lager;
+33:16	1:Da | 2:öffnet er | 3:das Ohr | 4:der Menschen, | 5:und | 6:besiegelt | 5:mit ihrer Strafe,
+33:17	1:Abzubringen | 2:den Menschen | 3:der Gewaltthat, | 4:und | 6:zu dämpfen | 4:den Stolz | 5:des Mannes,
+33:18	1:Daß er | 2:seine Seele | 1:abhalte | 3:von | 4:der Grube, | 5:und sein Leben | 6:vom Sturz | 7:ins Todesgeschoß.
+33:19	1:Und gestraft wird er | 2:mit Schmerzen | 3:auf | 4:seinem Lager, | 8:mit heftigen | 5,6:all | 7:sein Gebein.
+33:20	1:Und | 2:seinen Trieb | 1:ekelt | 3:Speise | 1:an, | 4:und seine Seele | 5,6:die Lieblingskost.
+33:21	1:Es schwindet | 2:sein Fleisch | 3:zusehends, | 4,5:und morsch wird | 6:sein | 7,8:markloses | 6:Gebein.
+33:22	1:So naht | 2:der Grube | 3:seine Seele, | 4:und sein Leben | 5:den Würgern.
+33:23	1:Wenn | 3:um ihn | 2:ist | 4:ein Engel, | 5:ein Dolmetsch | 6:für Einen | 7:von | 8:Tausenden, | 9:zu verkünden | 10:dem Menschen, | 11:was ihm Recht wäre:
+33:24	1:So begnadigt er ihn, | 2:und spricht: | 3:Laß ihn los, | 4:daß er nicht | 5:in die Grube | 4:sinke! | 6:Ich habe | 7:Sühne | 6:gefunden.
+33:25	1:Feist wird | 2:sein Fleisch | 3:von Jugendfrische; | 4:er kehrt | 5:in die Tage | 6:der Kindheit | 4:zurück.
+33:26	1:Er fleht | 2:zu | 3:Gott | 4:und er nimmt ihn gnädig auf, | 5:und blickt | 6:ihn an | 7:mit Huld, | 8:und erstattet | 9:dem Menschen | 10:sein Heil.
+33:27	1:Hat er Härte geübt | 2:gegen | 3:Menschen, | 4:und spricht: | 5:Ich habe gesündigt, | 6:und das Recht | 7:gekrümmt, | 8:und Nichts | 9:hat | 10:mir | 9:genügt;
+33:28	1:Löst er | 2,3:dessen Seele, | 4:daß sie nicht fahre | 5:in die Grube, | 6,7:und sein Leben | 9:weidet sich | 8:am Licht.
+33:29	1:Siehe, | 2:all | 3:dies | 4:wirkt | 5:Gott | 6:zweimal. | 7:dreimal | 8:gegen | 9:den Mann,
+33:30	1:Zurückzuführen | 2:seine Seele | 3:von | 4:der Grube, | 5:daß sie leuchte | 6:im Lichte | 7:des Lebens. | -:—
+33:31	1:Merke auf, | 2:Ijob, | 3:höre | 4:auf mich, | 5:schweige, | 6:daß ich | 7:rede.
+33:32	1:Wenn | 3:Reden | 2:da sind, | 4:widerlege mich, | 5:rede; | 6:denn | 7:ich wünsche, | 8:dich zu rechtfertigen.
+33:33	1,2:Wo nicht, | 4:höre | 3:du | 5:auf mich, | 6:schweige | 7:und ich will dich | 8:Weisheit | 7:lehren.
+34:1	1:Und | 2:Elihu | 1:hub an | 3:und sprach:
+34:2	1:Höret, | 2:ihr Weisen, | 3:meine Reden, | 4:und, Kundige, | 5:horchet | 6:mir | 5:zu!
+34:3	1:Denn | 2:das Ohr | 4:soll | 3:die Reden | 4:prüfen, | 5:wie der Gaumen | 6:kostet, | 7:um zu essen.
+34:4	1:Das Rechte | 2:laßt uns wählen | 3:für uns; | 4:laßt uns erkennen | 5:unter uns, | 6:was | 7:gut ist.
+34:5	1:Denn | 3:Ijob | 2:hat gesprochen: | 4:Ich bin gerecht, | 5:aber Gott | 6:hat | 7:mein Recht | 6:mir entzogen.
+34:6	1:Wegen | 2:des Gerichtes über mich | 3:sollt' ich lügen? | 4:unheilbar ist | 5:der Pfeil in mir, | 6,7:dem Schuldlosen.
+34:7	1:Wo ist | 2:ein Mann | 3:wie Ijob, | 4:der | 5:Lästerung | 6:wie Wasser | 4:trinkt!
+34:8	1:Und er ist auf dem Wege | 3:zu | 4,5:Uebelthätern | 2:sich zu gesellen, | 6:und zu wandeln | 7:mit | 8:den Männern | 9:des Frevels.
+34:9	1:Denn | 2:er hat gesprochen: | 3:Nichts | 4:schafft | 5:der Mann, | 6:wenn er es gut meint | 7:mit | 8:Gott.
+34:10	1:Darum, | 2:ihr Männer | 3:von Verstand, | 4:hört | 5:auf mich! | 6:Fern ist | 7:von Gott | 8:Frevel, | 9:und vom Allmächtigen | 10:Unrecht.
+34:11	1:Denn | 2:den Lohn | 3:des Menschen | 4:bezahlt er | 5:ihm, | 6:und nach dem Wandel | 7:des Mannes | 8:läßt er ihm ergehen.
+34:12	1,4:Viel weniger | 2:fürwahr | 5:wird | 3:Gott | 5:ungerecht verdammen, | 6:und der Allmächtige | 9:das Recht | 7,8:krümmen! | -:—
+34:13	1:Wer | 2:beaufsichtigt | 3:ihn | 4:für die Erde, | 5:oder wer | 6:hat (einen) bestellt | 7:für das | 8:ganze | 7:Erdenrund?
+34:14	1:Wenn | 2:er | 3:sich | 2:nur zu | 4:Herzen | 2:nähme, | 5:seinen Hauch | 6:und seinen Odem | 7:in sich | 8:einzöge:
+34:15	1:Es verginge | 2:alles | 3:Fleisch | 4:zumal, | 5:und der Mensch | 8:kehrte | 6:in | 7:den Staub | 8:zurück.
+34:16	1:Wenn du doch | 2:einsähest, | 4:dies | 3:hörtest, | 5:und zuhorchtest | 6:dem Ton | 7:meiner Reden!
+34:17	1:Sollte auch | 2:der Feind | 3:des Rechts | 4:herrschen, | 5:und wenn du auch | 6:den Gerechten | 7:als Machthaber | 8:verdammst:
+34:18	1:Ist wohl | 2:ein König | 1:zu nennen | 3:ruchlos, | 5:und | 4:Frevler | 6:ein Gebieter,
+34:19	1:Der | 2:nicht | 3:achtet | 4:das Ansehn | 5:von Fürsten, | 6:und nicht | 7:auszeichnet | 8:den Edlen | 9:vor | 10:dem Geringen, | 11:da | 14:sie alle sind | 12:das Werk | 13:seiner Hände?
+34:20	1:Im Nu | 2:sterben sie | 3:und in tiefer | 4:Nacht; | 5:aufbrausen | 6:Völker, | 7:und treten aus | 8:und reissenweg | 9:Gewaltige | -:— | 10:nicht | 11:durch Menschenhand.
+34:21	1:Denn | 2:seine Augen | -:sind (gerichtet) | 3:auf | 4:die Wege | 5:des Menschen, | 6:und all | 7:seine Schritte | 8:sieht er.
+34:22	1:Da ist keine | 2:Finsterniß, | 3:kein | 4:Todesschatten, | 5:daß sich | 7,8:Uebelthäter | 6:dort | 5:verbergen.
+34:23	1:Denn | 2:keinem | 4:Menschen | 5:legt er | 6:zu viel | 3:auf, | 7:daß er gehn dürfte | 8:mit | 9:Gott | 10:ins Gericht.
+34:24	1:Er zerschmettert | 2:Mächtige, | 3,4:unerforschlich, | 5:und setzt | 6:Andere | 7:an ihre Stelle.
+34:25	1:Darum, weil | 2:er | 3:ihre Thaten | 2:kennt, | 4:so zerstört er (sie) | 5:in der Nacht, | 6:und sie sind zermalmt.
+34:26	1:Die Stellvertreter | 2:der Frevler, | 3:die schlägt er | 4:vor | 5:Zuschauern;
+34:27	2,3:Darum, | 1:weil | 4:sie abgewichen | 5:von ihm | 6:und all | 7:seine Wege | 8:nicht | 9:beachtet haben
+34:28	1:Weil sie | 2:vor ihn | 1:gebracht | 3:das Geschrei | 4:der Armen, | 5:und das Geschrei | 6:der Gebeugten | 7:hat er gehört.
+34:29	1:Wenn Er aber | 2:Ruhe gebeut, | 3:wer | 4:will toben? | 5:Wenn Er | 6:das Antlitz | 5:verhüllt, | 7:wer | 8:will ihn schauen? | 9:Und zwar über | 10:ein Volk | 11:und über | 12:den Einzelnen | 13:zumal,
+34:30	1:Daß weder regiere | 3:ein ruchloser | 2:Mensch, | 4:noch | 5:ein Volk | 4:ein Fallstrick sei.
+34:31	1:Denn | 4:der du | 2:zu | 3:Gott | 4:gesprochen: | 5:Ich habe gebüßt, | 7:was ich | 6:nicht | 7:verschuldet;
+34:32	1:Was | 2:ich | 1:nicht | 2:sehe, | 4:zeige | 3:du | 4:mir; | 5:wenn | 7:ich | 6:Unrecht | 7:gethan, | 9:soll es | 8:nicht | 9:mehr geschehen!
+34:33	2:Sollte er dann | 1:nach deinem Sinn | 2:vergelten, | 3:weil | 4:du (ihn) verwirfst? | 5,7:„Wähle | 6:du, | 8:nicht | 9:ich!“ | -:— | 10:Und was denn | 11:wüßtest du | 12:zu reden?
+34:34	1:Männer | 2:von Verstand | 3:werden | 4:mir | 3:beistimmen, | 5:und jeglicher | 6:Weise, | 7:der | 8:mir | 7:zuhört:
+34:35	1:Ijob | 4:hat | 2:nicht | 3:mit Sinn | 4:geredet, | 5:und seine Worte | 6:nicht | 7:mit Ueberlegung.
+34:36	1:Mein Vater, | 2:geprüft werde | 3:Ijob, | 4:bis | 5:er besiegt ist, | 6:zur | 7:Widerlegung | 9:frevler | 8:Männer.
+34:37	1:Denn | 2:er fügt | 3:zu | 4:seinem Fehltritt | 5:Abfall | 2:hinzu; | 6:in unserer Mitte | 8:häuft er | 7:triumphirend | 9:Reden | 10:gegen Gott.
+35:1	1:Und | 2:Elihu | 1:hub an | 3:und sprach:
+35:2	2:Hältst du | 1:das | 3:für Recht, | 4:sprichst du: | 5:meine Gerechtigkeit | 6:ist über Gottes,
+35:3	1:Weil, | 2:sagst du, | 4:es | 5:dir | 3:Nichts | 4:schafft? | 6:Was | 7:frommt es mir | 8:mehr, als wenn ich gesündigt?
+35:4	1:Ich | 2:widerlege | 3:mit Reden | 2:dich, | 4,5:und deine Genossen | 6:mit dir:
+35:5	1:Betrachte | 2:den Himmel, | 3:und siehe, | 4:und schaue | 5:die Wolken | 6:hoch | 7:über dir!
+35:6	1:Wenn | 2:du sündigst, | 3:was | 4:wirkst du | 5:auf ihn? | 6:und häufen sich | 7:deine Missethaten, | 8:was | 9:thust du | 10:ihm?
+35:7	1:Wenn | 2:du gerecht bist, | 3:was | 4:giebst du | 5:ihm? | 6:oder | 7:was | 9:nimmt er | 8:von deiner Hand?
+35:8	1:Den Menschen | 2:deinesgleichen | -:(trifft) | 3:dein Frevel; | 4,5:und den Menschensohn | 6:deine Gerechtigkeit;
+35:9	-:(Wenn) | 3:sie wehklagen | 1:ob der Menge | 2:der Bedrückungen, | 4:schreien | 5:ob der Gewalt | 6:der Großen.
+35:10	1:Aber | 2:es spricht | 1:Nichts: | 3:Wo ist | 4:Gott, | 5:mein Schöpfer, | 6:zu verleihen | 7:Jubelgesänge | 8:in der Nacht?
+35:11	1:Der uns belehren will | 2:durch das Vieh | 3:der Erde, | 4:und durch den Vogel | 5:des Himmels | 6:uns weise machen.
+35:12	1:Dort | 2:schreien sie, | 3:aber | 4:Er antwortet | 3:nicht, | 5:ob | 6:dem Uebermuth | 7:der Bösen!
+35:13	1:Doch | 2:vergebens, | 5:Gott | 4:hört | 3:nicht, | 6:und der Allmächtige | 8:schauet's | 7:nicht!
+35:14	1,2:Obwohl | 3:du sprichst, | 5:du schauest es | 4:nicht: | 6:das Urtheil ist | 7:vor seinem Angesicht; | 8:doch du mußt | 9:es | 8:erwarten.
+35:15	1:Und | 2:wenn es | 1:jetzt | 3:nicht da ist: | 4:hat er | 5:seinen Zorn | 4:aufbewahrt, | 6:und | 7:er kennt | 6:nicht | 8:in der Zwischenruhe | 9:(seine) Macht.
+35:16	1:Und Ijob | 3:thut | 2:zu Eitlem | 3:auf | 4:seinen Mund, | 8:häuft | 7:Reden | 5:ohne | 6:Sinn.
+36:1	1:Und | 2:Elihu | 1:fuhr fort | 3:und sprach:
+36:2	1:Verziehe | 2:mir | 3:ein wenig, | 4:und ich will dir eröffnen; | 5:denn | 6:noch | -:(hab' ich) | 7:für Gott | 8:Reden.
+36:3	1:Erheben will ich | 2:meinen Sinn | 3:zu dem in der Ferne, | 4:und meinem Schöpfer | 6:Recht | 5:verschaffen.
+36:4	1:Denn | 2:fürwahr, | 3:nicht | 4:falsch sind | 5:meine Reden, | 6:ein Uebereinstimmender | 7:in seinen Meinungen | 8:hat es mit dir.
+36:5	1:Wohl ist | 2:Gott | 3:groß, | 4:aber | 5:er mißhandelt | 4:nicht; | 6:groß | 7:an Kraft, | 8:an Geist.
+36:6	1:Nicht | 2:leben läßt er | 3:den Frevler, | 4:und | 5:den Armen | 6:schafft er | 4:Recht.
+36:7	1:Nicht | 2:entziehet er | 3:dem Gerechten | 4:seine Augen; | 5:neben | 6:Königen | 7:auf den Thron | 8:setzt er sie | 9:zum Siege, | 10:und sie bleiben hoch.
+36:8	1:Und wenn | 2:sie gefesselt | 3:mit Ketten, | 4:verstrickt sind | 5:in den Banden | 6:des Elends;
+36:9	1:So verkündet er | 2:ihnen | 3:ihr Thun | 4:und ihre Vergehen, | 5:wenn | 6:sie um sich greifen;
+36:10	1:Und öffnet | 2:ihr Ohr | 3:der Zucht, | 4:und spricht, | 5:daß | 6:sie umkehren | 7:von der Unthat.
+36:11	1:Wenn | 2:sie hören | 3:und sich unterwerfen: | 4:verbringen sie | 5:ihre Tage | 6:in Glück | 7:und ihre Jahre | 8:in Lust;
+36:12	1:Wenn sie aber | 2:nicht | 3:hören; | 5:stürzen sie | 4:in Todesgeschoß, | 6:und vergehen | 7,8:aus Unverstand.
+36:13	1:Aber die ruchlosen | 2:Herzens sind, | 3:verharren | 4:im Groll, | 6:flehen | 5:nicht, | 7:so | 8:er sie züchtigt:
+36:14	3:Deren Seele | 1:hinstirbt | 2:unter Brut, | 4:und ihr Leben | 5:unter feilen Buben.
+36:15	1:Er rettet | 2:den Elenden | 3:durch sein Elend, | 4:und öffnet | 5:durch Drangsal | 6:sein Ohr.
+36:16	1:Und wenn | 2:dich | 1:auch | 2:verleitet hätte, | 3:durch | 4:des Feindes | 3:Wort, | 5:ein Wohlstand | 6:sonder | 7:Enge | 8:dabei, | 9:und ein besetzter | 10:Tisch | 11:mit reicher | 12:Fülle:
+36:17	3:Würde dich | 1:das Urtheil | 2:über den Frevler | 3:erfüllen, | 4:Urtheil | 5:und Strafgericht | 6:in einander greifen;
+36:18	1:Denn | 2:Grimm | -:(träfe dich), | 3:wenn | 4:er dich verleitete | 5:durch Ueberfluß; | 6:und die Fülle | 7:des Preises | 9:verführe dich | 8:nicht!
+36:19	1:Würde das aufwiegen | 2:dein Gebet? | -:— | 3:Kein | 4:Gold | 5:und kein | 6:durch Anstrengung | 7:Errungenes.
+36:20	2:So sehne dich | 1:nicht | 3:nach jener Nacht, | 4:wo | 5:die Völker | 4:heraufziehen | 6:an dieser Stelle!
+36:21	1:Hüte dich, | 3:daß du dich | 2:nicht | 3:zuwendest | 4,5:der Unthat; | 6:wenn | 9:du | 7,8:dabei | 9:auch etwas anders wählst | 10:als Elend. | -:—
+36:22	1:Siehe! | 2:Gott | 3:ist hoch erhaben | 4:in seiner Kraft, | 5:wer | 6:ist ihm gleich, | 7:daß er (ihn) meistere?
+36:23	1:Wer | 2:schreibt | 3:ihm | 2:vor | 4:seinen Wandel, | 5:und wer | 6:spricht: | 7:du hast | 8:Unrecht | 7:gehandelt?
+36:24	1:Daran denke, | 2:daß | 3:du hochpreisest | 4:sein Werk, | 5:so weit es | 7:Menschen | 6:schauen.
+36:25	1:All | 2:die Menschen | 3:staunen | 4:es | 3:an; | 5:der Sterbliche | 6:betrachtet es | 7:aus der Ferne.
+36:26	1:Siehe, | 2:Gott | 3:ist groß, | 4,5:unbegreiflich, | 7:seiner Jahre | 6:Zahl | 8,9:unergründlich,
+36:27	1:Wie | 2:er rinnen läßt | 3,4:die Wassertropfen, | 5:daß sie läutern | 6:den Regen | 7:in seinen Nebel;
+36:28	1:Die | 3:aus den Wolken | 2:rieseln, | 4:träufeln | 5:auf | 6,7:die Menschenmenge.
+36:29	1,2:Und kann er | 3:einsehen | 4:das Reißen | 5:des Gewölks, | 6:das Krachen | 7:seiner Decke?
+36:30	1:Wohl | 2:hat er | 3:darüber | 4:sein Licht | 2:gebreitet; | 5:doch die Wurzeln | 6:dieses Meeres | 7:hat er verhüllt.
+36:31	1:Wie | 3:er | 2:durch sie | 4:Völker | 3:straft, | -:— | 6:Speise | 5:giebt | 7:in Ueberfluß;
+36:32	1:Mit | 2:beiden Händen | 4:in Licht | 3:hüllt | -:— | 5:und entbietet | 6:gegen sie | 7:zum Strafverhängniß;
+36:33	1:Ertönen muß | 2:über sie | 3:sein Jubelgesang, | 5:auch | -:(der) | 4:der Schöpfung | 6:über | 7:die heraufziehende (Wolke).
+37:1	1:Ja, | 2:darob | 3:erbebt | 4:mein Herz, | 5:und hüpft auf | 6:von seiner Stelle.
+37:2	1:Höret, | 2:o höret | 3:auf das Erschütternde | 4:seiner Stimme, | 5:und das Sturmgetön, | -:das | 6:aus seinem Munde | 7:fährt!
+37:3	1:Unter | 2:dem ganzen | 3:Himmel | 4:schlängelt er ihn, | 5:und seinen Blitz | 6:bis an | 7:die Säume | 8:der Erde.
+37:4	1:Hinterher | 2:dröhnt | 3:eine Stimme; | 4:es donnert | 5:mit | 6:erhabener | 5:Stimme, | 7:und Nichts | 8:hemmt sie: | 9:sondern | 10:gehört wird | 11:seine Stimme.
+37:5	2:Gott | 1:donnert | 3:mit seiner Stimme | 4:wunderbar, | 5:er thut | 6:Großes, | 7,8:Unbegreifliches.
+37:6	1:Wenn | 3:er | 2:zum Schnee | 3:spricht: | 4:sei | 5:auf Erden! | 6,7:Und Regenguß | 8,9:und Regengüsse | 10:seiner Macht,
+37:7	4:Hat er | 1,2:allen | 3:Menschensöhnen | 4:versiegelt, | 5:zu erkennen, | 6:allen | 7:Sterblichen, | 8:die er geschaffen.
+37:8	1:Aber | 2:das Thier | 1:geht | 3:ins | 4:Lager | 6:und weilt | 5:in seinen Wohnungen,
+37:9	-:(Wenn) | 1:aus | 2:der Kammer | 3:kommt | 4:der Sturm, | 5:und aus dem Norden | 6:der Frost;
+37:10	1:Durch den Hauch | 2:Gottes | 4:Eis | 3:wird, | 5:und das weite | 6:Gewässer | 7:gediegen.
+37:11	1:Auch | -:(wenn) | 2:der heitere Aether | 3:niederdrückt | 4:das Gewölk, | 5:und zerstreuet | 6:die Wolke | 7:seines Lichtes:
+37:12	1:So | 3:windet es sich | 2:in Kreisen, | 4,5:nach seiner Leitung, | 6:zum Geschäft | 7:Aller, | 8:die | 9:er entbietet, | 10:auf | 11:die Fläche | 12:des Erdballs | 13:nieder.
+37:13	1:Bald | 2:zur Geißel | 3,4:für seine Erde, | 5:bald | 6:zur Gnade | 7:überreicht er es. | -:—
+37:14	1:Merke | 2:hierauf, | 3:Ijob, | 4:stehe | 5:und betrachte | 6:die Wunder | 7:Gottes!
+37:15	1:Weißt du darum, | 2:wie | 3:Gott | 2:es | 4:ihnen | 2:aufgetragen, | 5:und (sie) bestrahlt | 6:mit dem Licht | 7:seiner Wolke?
+37:16	1:Weißt du es: | 2:ihnen, | 3:den Schwingungen | 4:des Gewölks, | 5:den Wundergebilden | 6:des vollkommenen | 7:Weisen,
+37:17	1:Daß | 2:dich deine Kleider | 3:wärmen, | 4:wenn er Ruhe bringt | 5:der Erde | 6:vor Südstürmen?
+37:18	1:Hast du | 2:mit ihm | 3:den Aether | 1:gewölbt, | 4:der fest ist, | 5:wie ein | 6:gegossener | 5:Spiegel?
+37:19	1:Mache uns kund, | 2:was | 3:wir | 4:von ihm | 3:rühmen! | 6:Wir können | 5:Nichts | 6:darstellen, | 7:vor | 8:Finsterniß.
+37:20	1:Wird gepriesen | 2:von ihm, | 3:so lang | 4:ich auch rede? | 5:oder | 6:rühmet es | 7:ein Mensch, | 8:auch bis | 9:er zu Grunde ginge?
+37:21	1:Und nun, | -:— | -:man | 3:sah | -:eben | 2:kein | 4:Licht | -:— | 6:ist's | 5:hell | 7:im Aether; | -:denn | 8:ein Wind | 9:fuhr daher, | 10:und machte ihn klar.
+37:22	2:Golden | 3:kommt es | 1:von Norden, | 4:ein | 6:furchtbares | 7:Prachtgewand | 5:Gottes.
+37:23	1:Der Allmächtige, | 2,3:unerreichbar, | 4:groß | 5:an Kraft | 6:und Gerechtigkeit | 7:und Fülle | 8:der Milde, | 10:er quälet | 9:nicht.
+37:24	1:Darum | 2:fürchtet ihn, | 3:Sterbliche! | 5:er sieht | 4:nicht | 5:an | 6:die | 7:von klugem | 8:Sinn.
+38:1	1:Da rief | 2:der Ewige | 3,4:Ijob | 1:zu | 5,7:aus | 6,8:dem Wetter, | 9:und sprach:
+38:2	1:Wer | 2:ist es, | -:der | 4:seinen | 3:dunkeln | 4:Sinn | 3:bewährt | 5:durch Worte | 6:ohne | 7:Verstand?
+38:3	1:Gürte | 2:doch, | 3:wie ein Mann, | 4:deine Lenden, | 5:und ich will dich fragen, | 6:und du belehre mich:
+38:4	1:Wo | 2:warst du, | 3:da ich | 4:die Erde | 3:gründete? | 5:Sag' an, | 6:wenn | 7,8:du deß kundig bist.
+38:5	1:Wer | 2:hat | 3:das Maß an sie | 2:gesetzt, | 4:so | 5:du es weißt? | 6:Oder | 7:wer | 8:hat | 9:über sie | 10:die Schnur | 8:gezogen?
+38:6	1,2:Worauf | 4:sind | 3:ihre Füße | 4:gesenkt? | 5:Oder | 6:wer | 7:hat | 8,9:ihren Eckstein | 7:gelegt,
+38:7	1:Unter dem | 2:einstimmigen | 1:Jubel | 3,4:der Morgensterne | 5:und dem Jauchzen | 6:aller | 7:Söhne | 8:Gottes?
+38:8	1:Und hat gesperrt | 2:mit Thüren | 3:das Meer, | 4:da es hervorbrechend | 5:aus dem Schoße | 6:kam?
+38:9	1:Da ich | 2:Gewölk | 1:machte | 3:zu seinem Kleid, | 4:und Nebel | 5:zu seiner Windel,
+38:10	1:Und | 2:ihm | 1:auflegte | 3:mein Gesetz, | 4:und es hinstellte | 5:als Riegel | 6:und Thüren,
+38:11	1:Indem ich sprach: | 2:Bis | 3:hieher | 4:kommst du, | 5:und nicht | 6:weiter, | 7:und hier | 8:stehe es | 9:dem Trotz | 10:deiner Wogen!
+38:12	2:Hast du | 1:jeden | 3:Morgen | 2:entboten, | 5,7:dem Frühroth | 4,6:angewiesen | 8:seinen Platz,
+38:13	1:Anzufassen | 2:die Zipfel | 3:der Erde, | 4:daß abgeschüttelt werden | 5:die Frevler | 6:von ihr?
+38:14	1:Sie verwandelt sich | 2,3:wie Siegelthon, | 4:und alles stehet da, | 5:wie | 6:in Kleidern.
+38:15	1:Und entzogen wird | 2:den Frevlern | 3:ihr Licht, | 4:und der | 5:gehobene | 4:Arm | 6:bricht ab.
+38:16	1:Bist du gekommen | 2:an | 3:die Quellen | 4:des Meeres? | 7:Hast du | 5:die Gründe | 6:der Tiefe | 7:durchwandelt?
+38:17	1:Sind | 2:dir | 1:enthüllt | 3:die Pforten | 4:des Todes? | 7:und hast du gesehen | 5:die Pforten | 6:des Schattenreiches?
+38:18	1:Du hast betrachtet | 2,3:die Weiten | 4:der Erde; | 5:sag' an, | 6:wenn | 7:du sie | 8:ganz | 7:kennst:
+38:19	1:Wo | 2:ist | 3:der Weg | 4:zu | 5:des Lichtes | 4:Wohnung, | 6:und die Finsterniß, | 7:wo | 8:hat sie | 9:ihre Stätte?
+38:20	1:Daß | 2:du Jegliches führest | 3:an | 4:seine Grenze, | 5:und | 6:dir merkst | 7:die Straßen | 8:zu seinem Hause!
+38:21	1:Du weißt es, | 4:warst | 2:ja | 3:damals | 4:geboren, | 5:und die Zahl | 6:deiner Tage | 7:ist groß!
+38:22	1:Bist du gekommen | 2:in | 3:die Speicher | 4:des Schnee's? | 7:und hast du gesehn | 5:die Speicher | 6:des Hagels?
+38:23	1:Die | 2:ich aufgespart | 3:für die Zeit | 4:des Feindes, | 5:für den Tag | 6:der Schlacht | 7:und des Kampfes?
+38:24	1:Wo | 2:ist | 3:der Weg | -:dorthin, wo | 5:der Blitz | 4:sich theilt, | -:den | 7:der Ostwind | 6:zersprengt | 8:über | 9:die Erde?
+38:25	1:Wer | 2:hat abgetheilt | 3:der Regenfluth | 4:Kanäle, | 5:und eine Bahn | 7:dem donnernden | 6:Blitz,
+38:26	1:Zu regnen | 2:auf | 4,5:menschenleere | 3:Länder, | -:auf | 6:Wüsten, | 9:worin | 7,8:Niemand | -:ist,
+38:27	1:Zu sättigen | 2:Oede | 3:und Graus, | 4:und hervorzutreiben | 5:den Aufwuchs | 6:des Grases?
+38:28	1:Hat | 2:der Regen | 3:einen Vater? | 4:Oder | 5:wer | 6:zeugte | 7:die Tropfen | 8:des Thaues?
+38:29	1:Aus | 2:wessen | 1:Schoß | 3:ist | 4:das Eis | 3:hervorgegangen, | 5:und den Reif | 6:des Himmels, | 7:wer | 8:hat ihn gezeugt?
+38:30	1:Wie Stein | 3:verdichtet sich | 2:das Wasser, | 4:und die Fläche | 5:der Fluthen | 6:ist gebunden. | -:—
+38:31	1:Hast du | 2:die Bande | 3:der Plejaden | 1:geknüpft, | 4:oder | 5:die Fesseln | 6:des Orion | 7:gelöst?
+38:32	1:Führst du heraus | 2:das Glanzgestirn | 3:zu seiner Zeit, | 4:und den Bären | 5:sammt | 6:seinen Jungen, | 7:leitest du sie?
+38:33	1:Kennst du | 2:die Gesetze | 3:des Himmels? | 4:oder | 5:hast du | 6:einen Vogt über ihn | 5:bestellt | 7:auf der Erde?
+38:34	1:Wirst du erheben | 2:zum Gewölk | 3:deine Stimme, | 4,5:daß Wassergüsse | 6:dich bedecken?
+38:35	1:Wirst du | 2:Blitze | 1:aussenden, | 3:und sie werden gehen, | 4:und sprechen | 5:zu dir: | 6:Wir sind da?
+38:36	1:Wer | 2:hat | 4:das Kunstvolle | 2:hingestellt | 3:so sicher? | 5:Oder | 6:wer | 7:hat | 8:so zuversichtlich | 7:gemacht | 9:das Erfindungsreiche?
+38:37	1:Wer | 2:hat | 3:die Wolken | 2:geordnet | 4:mit Weisheit? | 7:und wer | 8:hat geschichtet | 6:des Himmels | 5:Schläuche,
+38:38	1:Als | 2:der Staub | 1:gegossen ward | 3:zum Guß, | 4:und die Schollen | 5:sich an einander schlossen? | -:—
+38:39	1:Erjagst du | 2:der Löwin | 3:Beute, | 6:und stillst | 4:die Gier | 5:der Jungleuen,
+38:40	1:Wenn | 2:sie sich niederstrecken | 3:in den Lagern, | 5:im Dickicht | 4:sitzen | 6,7:auf der Lauer?
+38:41	1:Wer | 2:bereitet | 3:dem Raben | 4:seine Speise, | 5:wenn | 6,7:seine Jungen | 8,9:zu Gott | 10:schreien, | 11:umherflattern | 12:wegen Mangels | 13:an Fraß?
+39:1	1:Weißt du | 2,3:die Gebärzeit | 4,5:der Felsgems, | 8:vermerkst du | 6:das Kreisen | 7:der Hindinnen?
+39:2	1:Du zählest | 2:die Monde, | 3:bis sie um sind, | 4:und du weißt | 5:die Zeit, | 6:wann sie gebären!
+39:3	1:Sie knieen nieder; | 2:ihre Jungen | 3:brechen durch; | 5:los sind sie | 4:der Wehen.
+39:4	1:Es erstarken | 2:ihre Jungen, | 3:wachsen groß | 4:im Freien, | 5:gehen fort, | 6:und | 7:kehren | 6:nicht | 7:wieder | 8:zu ihnen.
+39:5	1:Wer | 2:hat | 4:frei | 2:gelassen | 3:den Waldesel, | 5:und die Bande | 6:des wilden Esels, | 7:wer | 8:hat sie gelöst?
+39:6	1:Dem | 2:ich | 3:die Steppe | 2:gemacht | 4:zum Hause, | 5:und zu seinen Wohnungen | 6:die Wüste.
+39:7	1:Er lacht | 2,3:des Stadtgetümmels, | 4:das Holla | 5:des Treibers | 7:hört er | 6:nicht.
+39:8	1:Er erspäht | 2:auf Bergen | 3:seine Weide, | 4:und nach | 5:jeglichem | 6:Grün | 7:spürt er. | -:—
+39:9	1:Wird | 2:der Reém | 3:dir dienen | 1:wollen? | 4:Wird | 5:er weilen | 6:an | 7:deiner Krippe?
+39:10	1:Wirst du | 2:den Reém | 1:binden | 3:an den Rain | 4:seines Leitseils? | 5:Wird | 6:er | 7:die Furchen | 6:ziehen | 8:hinter dir?
+39:11	1:Wirst du | 2:auf ihn | 1:vertrauen, | 3:weil | 5:seine Kraft | 4:groß ist? | 6:und | 7:ihm | 8:deine Arbeit | 6:überlassen?
+39:12	1:Wirst du dich verlassen | 2:auf ihn, | 3:daß | 4,5:er | 6:deine Saat | 4,5:einbringe, | 7:und in deine Tenne | 8:sammle? | -:—
+39:13	1,2:Das Straußweibchen | 3:hat seine Lust gebüßt: | 4:ist wohl | 5:ihr Fittig | -:der | 6:des Storches | 7:und des Pelikans?
+39:14	1:Sie | 2:überläßt | 1:vielmehr | 3:dem Boden | 4:ihre Eier, | 5:und im | 6:Sande | 7:läßt sie sie brüten.
+39:15	1:Und sie vergißt, | 2:daß | 3:ein Fuß | 4:sie zerquetscht, | 5:und das Thier | 6:des Feldes | 7:sie zerstampft.
+39:16	1:Verhärtet hat er | 2:ihre Jungen, | 3:daß sie nicht | 4:ihr | 3:gehören; | 5:eitel war | 6:ihre Mühe, | 8:es kümmert sie | 7:nicht.
+39:17	1:Denn | 3:Gott | 2:hat sie | 5:nicht | 2:bedacht | 4:mit Vorsicht, | 5:und | 7:ihr | 5:nichts | 6:zugetheilt | 8:von Einsicht.
+39:18	1:Zur Zeit, wo | 3:sie | 2:zum Hochlauf | 3:sich spornt, | 4:verlacht sie | 5:Roß | 6:und Reiter. | -:—
+39:19	1:Giebst du | 2:dem Rosse | 3:Stärke? | 4:bekleidest du | 5:seinen Hals | 6:mit der wallenden Mähne?
+39:20	1:Machst du es springen | 2:gleich der Heuschrecke, | -:daß | 4:sein | 3:helles | 4:Schnauben | 5:schreckhaft ist?
+39:21	1:Sie spähen umher | 2:im Thale, | 3:aber es wiehert | 4:mit Kraft, | 5:zieht | 6:entgegen | 7:den Bewaffneten.
+39:22	1:Es lacht | 2:der Furcht, | 3:und | 4:zagt | 3:nicht, | 5:und | 6:tritt | 5:nicht | 6:zurück | 7:vor | 8:dem Schwerte,
+39:23	2:Erklirr' | 1:an ihm | 3:der Köcher, | 4:die Klingen | 5:der Lanzen | 6:und Wurfspieße.
+39:24	1:Mit stürmender | 2:Wuth | 3:schlürft es | 4:den Boden, | 5:und | 6:hält | 5:nicht | 6:Stand, | 7:wenn | 9:die Posaune | 8:erschallt;
+39:25	1:Wenn unter | 2:Posaunenstoß | 3:man ruft: | 4:Hui! | -:Denn | 5:aus der Ferne | 6:wittert es | 7:die Schlacht, | 8:den Donnerruf | 9:der Führer | 10:und das Feldgeschrei. | -:—
+39:26	1:Ist es nach deiner Einsicht, | -:daß | 3:der Habicht | 2:sich schwingt, | 5,6:seine Flügel | 4:ausspannt | 7:gen Süden?
+39:27	1:Wohl | 2:auf | 3:deinen Befehl | 4:erhebt sich | 5:der Adler, | 6:und | 7:bauet hoch | 8:sein Nest?
+39:28	1:Auf Felsen | 2:wohnt er | 3:und horstet, | 4:auf | 5,6:Felsenspitzen | 7:und Bergzinnen.
+39:29	1:Von dort aus | 2:erspähet er | 3:Fraß, | 4:auf das, was in der Ferne, | 6:lugen | 5:seine Augen.
+39:30	-:Schon | 1,2:seine Jungen | 3:schlürfen | 4:Blut, | 5:und wo | 6:Leichen | -:sind, | 7:dort | -:ist | 8:er.
+40:1	1:Da rief | 2:der Ewige | 3,4:dem Ijob | 1:zu, | 5:und sprach:
+40:2	1:Ist es zu viel | 2:für | 4:den Meisterer | 3:des Allmächtigen? | 5:der Tadler | 6:Gottes | 7:wird es wohl beantworten?
+40:3	1:Und | 2:Ijob | 1:antwortete | 3,4:dem Ewigen, | 5:und sprach:
+40:4	1:Wohl | 2:bin ich zu schwach, | 3:was | 4:soll ich dir erwiedern? | 5:Meine Hand | 6:leg' ich | 7:auf | 8:den Mund.
+40:5	1:Einmal | 2:hab' ich geredet, | 3:und | 4:wiederhole | 3:nicht, | 5:und zweimal | 6:und nicht | 7:wieder.
+40:6	1:Da rief | 2:der Ewige | 3,4:Ijob | 1:zu | 5,7:aus | 6,8:einem Wetter, | 9:und sprach:
+40:7	1:Gürte | 2:doch, | 3:wie ein Mann, | 4:deine Lenden, | 5:und ich will dich fragen, | 6:und du belehre mich:
+40:8	1:Immer noch | 2:brichst du | 3:meinen Rechtsspruch? | 4:Zeihest du mich des Unrechts, | 5:auf daß | 6:du gerecht seiest?
+40:9	1:Wenn du doch | 2:einen Arm | 4:hättest | 3:wie Gott, | 5:und mit einer Stimme, | 6:wie er, | 7:donnertest!
+40:10	1:Lege | 2:doch | 1:an | 3:Stolz | 4:und Hoheit, | 5:und in Glanz | 6:und Majestät | 7:kleide dich;
+40:11	1:Laß hervorbrechen | 2:die Fluthen | 3:deines Zorns, | 4:und anblickend | 5:jeglichen | 6:Hoffährtigen, | 7:schlag' ihn nieder!
+40:12	1:Anblickend | 2:jeglichen | 3:Hoffährtigen, | 4:demüthige ihn, | 5:und zermalme | 6:die Frevler | 7:an ihrer Stätte.
+40:13	1:Senke sie | 2:in den Staub | 3:zumal, | 4:ihre Gesichter | 5:verhülle | 6:durch diese Versenkung.
+40:14	1:Und | 2:ich | 1:selbst | 3:werde dich preisen, | 4:wenn | 6:dir | 7:deine Rechte | 5:hilft. | -:—
+40:15	1:Siehe | 2:da | 3:den Behemot, | 4:den | 5:ich geschaffen | 6:um dich; | 7:Gras | 9:frißt er, | 8:wie das Rind.
+40:16	1:Siehe | 2:doch | 3:seine Stärke | 4:in seinen Lenden, | 5:und seine Mannkraft | 6:in den Sehnen | 7:seines Leibes.
+40:17	1:Er streckt | 2:sein Glied | 3:wie | 4:eine Zeder, | 5:die Nerven | 6,7:seiner Schaam | 8:sind dick geflochten.
+40:18	1:Seine Gebeine | -:sind | 2:Barren | 3:Erz, | 4:seine Knochen | 5,6:wie Eisenstäbe.
+40:19	1:Er | -:ist | 2:der Erstling | 3:der Werke | 4:Gottes; | 5:wer ihn opfern will, | 6:mag | 7:sein Messer | 6:heranbringen!
+40:20	1:Obwohl | 3:die Berge | 2:Futter | 5:ihm | 4:tragen, | 6:und alle | 7:Thiere | 8:des Feldes | 10:dort | 9:spielen.
+40:21	1:Unter | 2:Lotosstauden | 3:liegt er, | 4:geschirmt | 5:vom Rohr | 6:im Sumpfe.
+40:22	1:Ihn überdecken | 2:Lotosstauden, | 3:ihn beschattend, | 4:es überdecken ihn | 5:die Weiden | 6:des Baches.
+40:23	1,2:Fluthet reißend | 3:ein Strom, | 5:er enteilt | 4:nicht; | 6:er ist ruhig, | 8:strömt | 11:ihm | 7:auch | 9:ein Jarden | 10:an | 11:das Maul.
+40:24	1:Mit seinen Augen | 2:würde er den wegraffen, | -:der ihm | 3:mit Schlingen | 4:wollte | 5:die Nase | 4:durchbohren. | -:—
+40:25	1:Du ziehest | 2:den Liwjatan | 3:am Hamen, | 5:und senkst | 4:in die Angelschnur | 6:seine Zunge:
+40:26	1:Wirst du | 2:den Maulkorb | 1:legen | 3:vor seine Nase, | 4:und mit Haken | 6:sein Kinn | 5:durchlöchern?
+40:27	1:Wird er viel | 2:vor dir | 3:flehen, | 4,5:wird er | 7:sanft | 6:zu dir | 5:sprechen?
+40:28	1:Wird er | 2:einen Bund | 3:mit dir | 1:schließen, | 4:daß du ihn nehmest | 5:zum | 6:ewigen | 5:Knecht?
+40:29	1:Wirst du | 2:mit ihm | 1:spielen, | 3:wie mit einem Vogel, | 4:und ihn anbinden | 5:für deine Mägdlein?
+40:30	1:Es feilschen | 2:um ihn | 3:Handelsgenossen, | 4:es theilen ihn | 5:unter sich | 6:Kaufleute.
+40:31	1:Wirst du dich rüsten | 2:mit Stacheln | 3:gegen seine Haut, | 4,5:und mit dem Fischerhaken | 6:gegen seinen Kopf?
+40:32	1:Lege | 2:auf ihn | 3:deine Faust! | -:— | 4:denke | 5:an Kampf, | 6:nichts | 7:weiter!
+41:1	1:Siehe, | 2:seine Hoffnung | 3:ist | -:doch | 3:getäuscht worden! | 4:Will er | 5:bei | 6:seinem bloßen Anblicke | 7:hingestreckt liegen?
+41:2	1:Er sei nicht | 2:so grausam, | 3:daß | 4:er ihn wekke! | 5:und wer | 6:ist's? | -:der | 8:stelle sich | 7:mir!
+41:3	2:Trete | -:doch | 1:irgend wer | 2:mir entgegen! | 3:lohnen wollte ich | -:ihm | 5:mit allem, | -:was | 4:unter | 6:dem Himmel | 7:mein | 8:ist!
+41:4	1,2:Ihm | 3:würd' ich lauschen, | 4:seinen Abenteuern, | 5:und dem Bericht | 6:der Großthaten, | 7:und der Schöne | 8:seines Kampfes.
+41:5	1:Wer | 2:deckt auf | 3:die Vorderseite | 4:seines Gewandes? | 7:wer | 8:dringt | 5:in die Falte | 6:seines Gebisses?
+41:6	3:Wer | 4:öffnet | 1:die Thüren | 2:seines Antlitzes? | 5:Rings um | 6:seine Zähne | -:ist | 7:Schrecken;
+41:7	1:Trotz | -:ist | 2:in den starken | 3:Schilden, | 4:geschlossen | 5:mit | 6:festem | 5:Siegel.
+41:8	1,2:Sie | 3:drängen sich | 1,2:aneinander, | 4:und | 5:kein | 4:Hauch | 6:kommt | 7:dazwischen.
+41:9	1:Eines | 3:fügt sich | 2:in das andere, | 4:sie greifen in einander, | 5:und | 6:lassen sich | 5:nicht | 6:los.
+41:10	1:Sein Niesen | 2:strahlet | 3:Licht, | 4:und seine Augen, | 5:wie die Wimpern | 6:des Frühroths.
+41:11	1:Aus seinem Maule | 3:fahren | 2:Fackeln, | 4,5:Feuerfunken | 6:entsprühen;
+41:12	1:Aus seinen Nüstern | 2:steigt | 3:Rauch, | 4:wie (aus) | 5:dampfendem | 4:Topf | 6:und Kessel.
+41:13	1:Sein Odem | 3:glühet | 2:Kohlen, | 4:und Flammen | 6:fahren | 5:aus seinem Maule.
+41:14	1:Um seinen Hals | 2:weilt | 3:Stärke, | 4:und vor ihm | 5:tanzt | 6:die Angst.
+41:15	1:Die Wammen | 2:seines Fleisches | 3:liegen hart an, | 4:gediegen | -:ist (Alles) | 5:an ihm, | 6:Nichts | 7:wankt.
+41:16	1:Sein Herz, | 2:gegossen | 3:wie | 4:Stein, | 5:und angeschlossen | 6:wie der | 7:untere | 6:Mühlstein.
+41:17	1:Erhebt er sich, | 2:grauet es | 3:den Starken, | 4:vor den Brandungen | 5:schwindelt es ihnen.
+41:18	1:Wer ihn trifft | 2:mit dem Schwert | -:— | -:es | 4:haftet | 3:nicht; | 3:(nicht) | 5:Lanze, | 6:Streitaxt | 7:und Panzer.
+41:19	1:Er achtet | 2:für Stroh, | 3:Eisen, | 4:für | 5:morsches | 4:Holz, | 6:Erz.
+41:20	1:Nicht | 2:verjagt ihn | 3:der Sohn | 4:des Bogens, | 5:in Stoppeln | 6:wandeln sich | 7:ihm | 8,9:die Schleudersteine.
+41:21	1:Wie Stroh | 2:sind | 3:Keulen | 2:geachtet, | 4:und er lacht | 5:zu dem Beben | 6:des Wurfspießes.
+41:22	1:Unter ihm | 2:die spitzen | 3:Scherben, | -:alles | 5:Scharfe | 4:drückt er platt | 6:in | 7:den Schlamm.
+41:23	1:Er macht sieden, | 2:wie einen Kessel, | 3:die Tiefe; | 4:das Meer | 5:rührt er, | 6:wie eine Salbe.
+41:24	1:Hinter ihm | 2:leuchtet | 3:der Pfad; | 4:man wähnt | 5:die Fluth | 6:ergraut. | -:—
+41:25	1:Nicht | 2:auf | 3:dem Staube | -:ist, | 4:wer ihn bewältigt, | 5:der geschaffen ist | 6,7:furchtlos;
+41:26	1,2:Alles | 3:Hohe | 4:blickt er an; | -:— | 5:das ist | 6:der König | 7:über | 8:alle | 9:Söhne | 10:des stolzen Gangs!
+42:1	1:Da antwortete | 2:Ijob | 3,4:dem Ewigen, | 5:und sprach:
+42:2	1,2:Ich erkenne, | 3:daß | 5:du | 4:alles | 5:vermagst; | -:denn | 7:unzugänglich ist | 8:dir | 6:kein | 9:Tichten!
+42:3	1:Wer ist | 2:es, | 3:der verbergen mag | 4:den Sinn | 5,6:unbemerkt? | 7:darum | 8:bekenne ich, | -:wie | 10:ich | 9:Nichts | 10:weiß, | 11:verholen ist es | 12:vor mir, | 14:und ich versteh' es | 13:nicht:
+42:4	1:Höre | 2:doch | 3:und ich | 4:will reden, | 5:ich will dich fragen, | 6:und du belehre mich.
+42:5	1:Nach | 2:des Ohres | 1:Kunde | 3:warst du mir kund; | 4:doch nun | 6:hat | 5:mein Auge | 6:dich gesehen.
+42:6	1,2:Darob | 3:verwerf' ich | 4:und bereue | -:— | 5:in | 6:Staub | 7:und Asche.
+42:7	1:Und es geschah, | 2:nachdem | 4:der Ewige | 7:diese | 5,6:Worte | 3:geredet hatte | 8:zu | 9:Ijob, | 10:da sprach | 11:der Ewige | 12:zu | 13:Elifas | 14:aus Teman: | 15:Erglüht ist | 16:mein Zorn | 17:wider dich | 18:und wider deine zwei | 19:Gefährten; | 20:denn | 22:ihr habt | 21:nicht | 23:zu mir | 22:geredet | 24:so aufrichtig, | 25:wie mein Knecht | 26:Ijob.
+42:8	1:Und nun | 2:nehmet | 3:euch | 4:sieben | 5:Farren | 6:und sieben | 7:Widder, | 8:und gehet | 9:zu | 10:meinem Knecht | 11:Ijob, | 12:und bringet | 13:Opfer | 14:um euch, | 15:und Ijob | 16:mein Knecht | 17:wird beten | 18:für euch; | 19,20:denn nur | 21:sein Ansehn | 22:achte ich, | 25:euch | 26:keinen Schimpf | 23,24:anzuthun; | 27:denn | 29:ihr habt | 28:nicht | 30:zu mir | 29:geredet | 31:so aufrichtig, | 32:wie mein Knecht | 33:Ijob.
+42:9	1:Da gingen | 2:Elifas | 3:aus Teman | 4:und Bildad | 5:aus Schuach, | 6:Zofar | 7:aus Naamah, | 8:und thaten, | 9:wie | 12:der Ewige | 11:zu ihnen | 10:geredet hatte; | 13:und | 14:der Ewige | 13:achtete | 15,16:das Ansehn | 17:Ijob's.
+42:10	1:Und der Ewige | 2:brachte zurück | 3,4,5:das Verlorene | 6:Ijob's, | 7:indem er betete | 8:um | 9:seine Freunde, | 10:und | 11:der Ewige | 10:vermehrte | 12,13:alles, | 14:was | 15:dem Ijob gehörte, | 16:zwiefach.
+42:11	1:Und es kamen | 2:zu ihm | 3:all | 4:seine Brüder | 5:und all | 6,7:seine Schwestern | 8:und all | 9:seine Bekannte | 10:von vormals, | 11:und aßen | 12:mit ihm | 13:Brod | 14:in seinem Hause | 15:und bemitleideten | 16:ihn, | 17:und trösteten | 18:ihn | 19:ob | 20:all | 21:dem Unglück, | 22:das | 24:der Ewige | 25:über ihn | 23:gebracht hatte, | 26:und gaben | 27:ihm | 28:Jeglicher | 30:eine | 29:Kesitah | 31:und Jeglicher | 34:einen | 33:goldenen | 32:Ring.
+42:12	1:Und der Ewige | 2:segnete | 3,4:das Ende | 5:Ijob's | 6:mehr als seinen Anfang; | 7:und | 8:er | 7:hatte | 9,10:vierzehn | 11:tausend | 12:Schafe, | 13:und sechs | 14:tausend | 15:Kamele, | 16:und tausend | 17:Joch | 18:Rinder, | 19:und tausend | 20:Eselinnen.
+42:13	1:Und | 2:er | 1:hatte | 3:sieben | 4:Söhne | 5:und drei | 6:Töchter.
+42:14	1:Und er nannte | 2:den Namen | 3:der einen: | 4:Jemimah, | 5:und den Namen | 6:der andern: | 7:Keziah, | 8:und den Namen | 9:der dritten: | 10:Keren | 11:Happuch.
+42:15	1:Und es | 2:wurden | 4:so schöne | 3:Weiber | 1:nicht | 2:gefunden, | 5:wie die Töchter | 6:Ijob's, | 7:im ganzen | 8:Lande; | 9:und | 11:ihr Vater | 9:gab | 10:ihnen | 12:ein Erbe | 13:unter | 14:ihren Brüdern.
+42:16	1:Und | 2:Ijob | 1:lebte | 3:nach | 4:diesem | 5:hundert | 6:und vierzig | 7:Jahr, | 8,9:und sah | 10,11:seine Söhne | 12,13:und die Söhne | 14:seiner Söhne, | 15:vier | 16:Geschlechter.
+42:17	1:Und | 2:Ijob | 1:starb | 3:alt | 4,5:und lebenssatt.

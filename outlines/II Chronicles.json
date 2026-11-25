@@ -1,0 +1,2319 @@
+{
+ "book": "II Chronicles",
+ "title": "תוכן ספר דברי הימים ב",
+ "note": "Abgeschrieben aus Fotos einer Übersichtstabelle. Kapitel- und Verszählung sowie Daten (jüdische Zählung) wie in der Vorlage gedruckt. · הורחב בחלוקת דעת מקרא (פסקאות עם מראי מקום).",
+ "sections": [
+  {
+   "head": "שלמה [בן דוד] המלך",
+   "items": [
+    {
+     "ref": "1:1-13",
+     "text": "מלכות שלמה, קרבנות לה' בגבעון",
+     "place": "גבעון, ירושלים",
+     "par": "חזרה על: מלכים א' ג א-טו",
+     "text_de": "Salomos Königtum, Opfer für den EWIGEN in Gibeon",
+     "text_en": "Solomon's reign, sacrifices to the Lord at Gibeon",
+     "place_de": "Gibeon, Jerusalem",
+     "place_en": "Gibeon, Jerusalem",
+     "par_de": "Wiederholung von: 1 Könige 3:1–15",
+     "par_en": "Repeats: I Kings 3:1–15",
+     "sub": [
+      {
+       "ref": "1:1",
+       "text": "ה' מגדל את שלמה למעלה",
+       "text_de": "Der EWIGE macht Salomo groß",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "1:2-13",
+       "text": "הליכת שלמה לגבעון ומראה הלילה הראשון",
+       "text_de": "Salomos Gang nach Gibeon und die Erscheinung in der ersten Nacht",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      }
+     ]
+    },
+    {
+     "ref": "1:14-17",
+     "text": "עושר שלמה",
+     "par": "חזרה על: מלכים א' י כו-כט\nראה להלן ט יג-לא",
+     "text_de": "Salomos Reichtum",
+     "text_en": "Solomon's wealth",
+     "par_de": "Wiederholung von: 1 Könige 10:26–29\nSiehe unten: 2 Chronik 9:13–31",
+     "par_en": "Repeats: I Kings 10:26–29\nSee below: II Chronicles 9:13–31",
+     "sub": [
+      {
+       "ref": "1:14",
+       "text": "שלמה שוקד על בטחון הממלכה",
+       "text_de": "Salomo sorgt eifrig für die Sicherheit des Reiches",
+       "blk": "הַהֲכָנוֹת לְבִנְיַן הַמִּקְדָּשׁ 1:14-2:17",
+       "blk_de": "Die Vorbereitungen für den Bau des Tempels 1:14-2:17"
+      },
+      {
+       "ref": "1:14-17",
+       "text": "תקפו ועשרו של שלמה",
+       "text_de": "Salomos Macht und Reichtum",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "1:15-17",
+       "text": "עצם עשרו של שלמה ומקורו",
+       "text_de": "Salomos Reichtum selbst und seine Herkunft",
+       "blk": "הַהֲכָנוֹת לְבִנְיַן הַמִּקְדָּשׁ 1:14-2:17",
+       "blk_de": "Die Vorbereitungen für den Bau des Tempels 1:14-2:17"
+      }
+     ]
+    },
+    {
+     "ref": "1:18-2:17",
+     "text": "הכנות לבנין המקדש בסיוע חירם",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה מ: מלכים א' ה ט-לב",
+     "text_de": "Vorbereitungen für den Tempelbau mit Hirams Hilfe",
+     "text_en": "Preparations for building the Temple with Hiram's help",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 1 Könige 5:9–32",
+     "par_en": "Repeats and expands on: I Kings 5:9–32",
+     "sub": [
+      {
+       "ref": "1:18-2:1",
+       "text": "ספר האמנים",
+       "text_de": "Die Zählung der Handwerker",
+       "blk": "הַהֲכָנוֹת לְבִנְיַן הַמִּקְדָּשׁ 1:14-2:17",
+       "blk_de": "Die Vorbereitungen für den Bau des Tempels 1:14-2:17"
+      },
+      {
+       "ref": "1:18-2:17",
+       "text": "ההכנות לבנין הבית",
+       "text_de": "Die Vorbereitungen für den Bau des Hauses",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "2:2-15",
+       "text": "שלמה מבקש מחירם איש ממחה ועצים נוספים לבנין ותשובת חירם על בקשה זו",
+       "text_de": "Salomo bittet Hiram um einen geschickten Mann und weitere Hölzer für den Bau, und Hirams Antwort auf diese Bitte",
+       "blk": "הַהֲכָנוֹת לְבִנְיַן הַמִּקְדָּשׁ 1:14-2:17",
+       "blk_de": "Die Vorbereitungen für den Bau des Tempels 1:14-2:17"
+      },
+      {
+       "ref": "2:16-17",
+       "text": "ספר 'הגירים'",
+       "text_de": "Die Zählung der „Fremdlinge“",
+       "blk": "הַהֲכָנוֹת לְבִנְיַן הַמִּקְדָּשׁ 1:14-2:17",
+       "blk_de": "Die Vorbereitungen für den Bau des Tempels 1:14-2:17"
+      }
+     ]
+    },
+    {
+     "ref": "3-4",
+     "text": "בניית המקדש וכליו",
+     "time": "אייר ב'תתקכ\"ח - חשוון ב'תתקל\"ה",
+     "par": "חזרה על: מלכים א' ו-ז\nבנין וכלי המקדש: שמות כה י-מ, כז א-ח, ל א-י, מלכים ב' כה יג-יז, ירמיה נב יז-כג",
+     "text_de": "Bau des Tempels und seiner Geräte",
+     "text_en": "Building the Temple and its vessels",
+     "par_de": "Wiederholung von: 1 Könige 6–7\nBau und Geräte des Heiligtums: 2. Mose 25:10–40, 2. Mose 27:1–8, 2. Mose 30:1–10, 2 Könige 25:13–17, Jeremia 52:17–23",
+     "par_en": "Repeats: I Kings 6–7\nStructure and vessels of the Sanctuary: Exodus 25:10–40, Exodus 27:1–8, Exodus 30:1–10, II Kings 25:13–17, Jeremiah 52:17–23",
+     "time_de": "Ijjar 2928 – Cheschwan 2935",
+     "time_en": "Iyar 2928 – Cheshvan 2935",
+     "sub": [
+      {
+       "ref": "3:1-2",
+       "text": "מקום הבית ותחלת זמן בנינו",
+       "text_de": "Der Ort des Hauses und der Beginn seines Baus",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "3:1-5:1",
+       "text": "בנין הבית",
+       "text_de": "Der Bau des Hauses",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "3:3-7",
+       "text": "האולם וההיכל",
+       "text_de": "Die Vorhalle und die Haupthalle",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "3:8-14",
+       "text": "בית-קדש הקדשים",
+       "text_de": "Das Haus des Allerheiligsten",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "3:15-17",
+       "text": "שני העמודים",
+       "text_de": "Die beiden Säulen",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "4:1",
+       "text": "המזבח",
+       "text_de": "Der Altar",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "4:2-6",
+       "text": "הים' והכיורים",
+       "text_de": "Das Meer und die Becken",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "4:7-8",
+       "text": "המנורות והשלחנות",
+       "text_de": "Die Leuchter und die Tische",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "4:9-10",
+       "text": "העזרות",
+       "text_de": "Die Vorhöfe",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "4:11-18",
+       "text": "כלי הנחשת ומקום עשיתם",
+       "text_de": "Die Geräte aus Bronze und der Ort ihrer Herstellung",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      },
+      {
+       "ref": "4:19-5:1",
+       "text": "כלי הזהב",
+       "text_de": "Die Geräte aus Gold",
+       "blk": "בִּנְיַן הַמִּקְדָּשׁ 3:1-5:1",
+       "blk_de": "Der Bau des Tempels 3:1-5:1"
+      }
+     ]
+    },
+    {
+     "ref": "5:1-7:11",
+     "text": "חנוכת המקדש",
+     "time": "תשרי ב'תתקל\"ו",
+     "par": "חזרה על: מלכים א' ח\nשירה ע\"ז: תהלים ל (י\"מ)\nחנוכת המשכן: ויקרא ח-ט, במדבר ז\nחנוכות ביהמ\"ק: יחזקאל מג יח-כו, מה יח-כה (י\"מ), עזרא ו טז-יח",
+     "text_de": "Einweihung des Tempels",
+     "text_en": "Dedication of the Temple",
+     "par_de": "Wiederholung von: 1 Könige 8\nLied darüber: Psalmen 30 (nach manchen)\nEinweihung der Stiftshütte: 3. Mose 8–9, 4. Mose 7\nEinweihungen des Tempels: Ezechiel 43:18–26, Ezechiel 45:18–25 (nach manchen), Esra 6:16–18",
+     "par_en": "Repeats: I Kings 8\nSong about this: Psalms 30 (according to some)\nDedication of the Tabernacle: Leviticus 8–9, Numbers 7\nDedications of the Temple: Ezekiel 43:18–26, Ezekiel 45:18–25 (according to some), Ezra 6:16–18",
+     "time_de": "Tischri 2936",
+     "time_en": "Tishrei 2936",
+     "sub": [
+      {
+       "ref": "5:2-10",
+       "text": "העלאת הארון מעיר דוד והכנסתו אל קדש הקדשים",
+       "text_de": "Die Überführung der Lade aus der Davidsstadt und ihre Bringung in das Allerheiligste",
+       "blk": "חֲנֻכַּת הַמִּקְדָּשׁ וַחֲנֻכַּת הַמִּזְבֵּחַ 5:2-7:10",
+       "blk_de": "Die Einweihung des Tempels und die Einweihung des Altars 5:2-7:10"
+      },
+      {
+       "ref": "5:2-14",
+       "text": "העלאת הארון אל הבית, כבוד ה' ממלא את הבית",
+       "text_de": "Die Überführung der Lade in das Haus, die Herrlichkeit des EWIGEN erfüllt das Haus",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "5:11-14",
+       "text": "הבית מלא כבוד-ה'",
+       "text_de": "Das Haus ist erfüllt von der Herrlichkeit des EWIGEN",
+       "blk": "חֲנֻכַּת הַמִּקְדָּשׁ וַחֲנֻכַּת הַמִּזְבֵּחַ 5:2-7:10",
+       "blk_de": "Die Einweihung des Tempels und die Einweihung des Altars 5:2-7:10"
+      },
+      {
+       "ref": "6:1-11",
+       "text": "חנכת הבית",
+       "text_de": "Die Einweihung des Hauses",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "6:1-11",
+       "text": "ברכת שלמה",
+       "text_de": "Salomos Segensspruch",
+       "blk": "חֲנֻכַּת הַמִּקְדָּשׁ וַחֲנֻכַּת הַמִּזְבֵּחַ 5:2-7:10",
+       "blk_de": "Die Einweihung des Tempels und die Einweihung des Altars 5:2-7:10"
+      },
+      {
+       "ref": "6:1-42",
+       "text": "[?]ת שלמה",
+       "text_de": "[?] Salomos",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "6:12-42",
+       "text": "תפלת שלמה",
+       "text_de": "Salomos Gebet",
+       "blk": "חֲנֻכַּת הַמִּקְדָּשׁ וַחֲנֻכַּת הַמִּזְבֵּחַ 5:2-7:10",
+       "blk_de": "Die Einweihung des Tempels und die Einweihung des Altars 5:2-7:10"
+      },
+      {
+       "ref": "7:1-6",
+       "text": "האש מגבה וחנכת הבית",
+       "text_de": "Das Feuer vom Himmel und die Einweihung des Hauses",
+       "blk": "חֲנֻכַּת הַמִּקְדָּשׁ וַחֲנֻכַּת הַמִּזְבֵּחַ 5:2-7:10",
+       "blk_de": "Die Einweihung des Tempels und die Einweihung des Altars 5:2-7:10"
+      },
+      {
+       "ref": "7:7-10",
+       "text": "חנכת המזבח",
+       "text_de": "Die Einweihung des Altars",
+       "blk": "חֲנֻכַּת הַמִּקְדָּשׁ וַחֲנֻכַּת הַמִּזְבֵּחַ 5:2-7:10",
+       "blk_de": "Die Einweihung des Tempels und die Einweihung des Altars 5:2-7:10"
+      }
+     ]
+    },
+    {
+     "ref": "7:12-22",
+     "text": "דברי ה' לשלמה",
+     "par": "חזרה על: מלכים א' ט א-ט",
+     "text_de": "Worte des EWIGEN an Salomo",
+     "text_en": "The Lord's words to Solomon",
+     "par_de": "Wiederholung von: 1 Könige 9:1–9",
+     "par_en": "Repeats: I Kings 9:1–9",
+     "sub": [
+      {
+       "ref": "7:12-22",
+       "text": "מראה הלילה השני של שלמה",
+       "text_de": "Salomos Erscheinung in der zweiten Nacht",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      }
+     ]
+    },
+    {
+     "ref": "8:1-11,17-18",
+     "text": "עסקיו עם חירם",
+     "time": "ב'תתקמ\"ח",
+     "place": "ערי הארץ",
+     "par": "חזרה על: מלכים א' ט יא-כח",
+     "text_de": "Seine Geschäfte mit Hiram",
+     "text_en": "His dealings with Hiram",
+     "place_de": "Städte des Landes",
+     "place_en": "Cities of the Land",
+     "par_de": "Wiederholung von: 1 Könige 9:11–28",
+     "par_en": "Repeats: I Kings 9:11–28",
+     "time_de": "2948",
+     "time_en": "2948",
+     "sub": [
+      {
+       "ref": "8:1-2",
+       "text": "ישובן של הערים הכנעניות בבני ישראל",
+       "text_de": "Die Ansiedlung der kanaanitischen Städte mit Israeliten",
+       "blk": "שְׁאָר מַעֲשֵׂי שְׁלֹמֹה 8",
+       "blk_de": "Die übrigen Taten Salomos 8"
+      },
+      {
+       "ref": "8",
+       "text": "שלמה בונה ערים ברחבי ממלכתו ושאר מעשי שלמה",
+       "text_de": "Salomo baut Städte in seinem ganzen Reich und weitere Taten Salomos",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "8:3-4",
+       "text": "מלחמת שלמה בחמת צובה וכבושה",
+       "text_de": "Salomos Krieg gegen Hamat-Zoba und dessen Eroberung",
+       "blk": "שְׁאָר מַעֲשֵׂי שְׁלֹמֹה 8",
+       "blk_de": "Die übrigen Taten Salomos 8"
+      },
+      {
+       "ref": "8:5-6",
+       "text": "בנין ערים ברחבי הממלכה",
+       "text_de": "Städtebau im ganzen Reich",
+       "blk": "שְׁאָר מַעֲשֵׂי שְׁלֹמֹה 8",
+       "blk_de": "Die übrigen Taten Salomos 8"
+      },
+      {
+       "ref": "8:7-10",
+       "text": "עובדי המס",
+       "text_de": "Die Fronarbeiter",
+       "blk": "שְׁאָר מַעֲשֵׂי שְׁלֹמֹה 8",
+       "blk_de": "Die übrigen Taten Salomos 8"
+      },
+      {
+       "ref": "8:11",
+       "text": "הבית לבת-פרעה",
+       "text_de": "Das Haus für die Tochter des Pharao",
+       "blk": "שְׁאָר מַעֲשֵׂי שְׁלֹמֹה 8",
+       "blk_de": "Die übrigen Taten Salomos 8"
+      },
+      {
+       "ref": "8:17-18",
+       "text": "כבוש עציון-גבר ואילות והסחר עם אופיר",
+       "text_de": "Die Eroberung von Ezjon-Geber und Elat und der Handel mit Ofir",
+       "blk": "שְׁאָר מַעֲשֵׂי שְׁלֹמֹה 8",
+       "blk_de": "Die übrigen Taten Salomos 8"
+      }
+     ]
+    },
+    {
+     "ref": "8:12-16",
+     "text": "הקרבת קרבנות וסידור משמרות המקדש",
+     "place": "ירושלים",
+     "par": "סידורים ע\"י דוד: דברי הימים א' פרקים כג-כו",
+     "text_de": "Darbringung von Opfern und Ordnung der Tempelabteilungen",
+     "text_en": "Offering sacrifices and arranging the Temple divisions",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Ordnungen durch David: 1 Chronik 23–26",
+     "par_en": "Arrangements by David: I Chronicles 23–26",
+     "sub": [
+      {
+       "ref": "8:12-16",
+       "text": "עבודת התמיד בבית המקדש",
+       "text_de": "Der tägliche Dienst im Tempel",
+       "blk": "שְׁאָר מַעֲשֵׂי שְׁלֹמֹה 8",
+       "blk_de": "Die übrigen Taten Salomos 8"
+      }
+     ]
+    },
+    {
+     "ref": "9:1-12",
+     "text": "ענין מלכת שבא ושלמה",
+     "par": "חזרה על: מלכים א' י א-יג",
+     "text_de": "Die Begegnung der Königin von Saba mit Salomo",
+     "text_en": "The matter of the Queen of Sheba and Solomon",
+     "par_de": "Wiederholung von: 1 Könige 10:1–13",
+     "par_en": "Repeats: I Kings 10:1–13",
+     "sub": [
+      {
+       "ref": "9:1-12",
+       "text": "מעשה מלכת-שבא",
+       "text_de": "Die Geschichte von der Königin von Saba",
+       "blk": "חָכְמַת שְׁלֹמֹה, עָשְׁרוֹ, גְּדֻלָּתוֹ וְתָקְפּוֹ 9",
+       "blk_de": "Salomos Weisheit, Reichtum, Größe und Macht 9"
+      },
+      {
+       "ref": "9:1-28",
+       "text": "פרסומו של שלמה בין העמים וגדלתו בחכמה ועשר",
+       "text_de": "Salomos Ruhm unter den Völkern und seine Größe an Weisheit und Reichtum",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      }
+     ]
+    },
+    {
+     "ref": "9:13-31",
+     "text": "כסא שלמה, עושרו ומיתתו",
+     "time": "ב'תתקס\"ד",
+     "par": "חזרה על: מלכים א' ה א-ח, י יד-כט",
+     "text_de": "Salomos Thron, sein Reichtum und sein Tod",
+     "text_en": "Solomon's throne, his wealth and his death",
+     "par_de": "Wiederholung von: 1 Könige 5:1–8, 1 Könige 10:14–29",
+     "par_en": "Repeats: I Kings 5:1–8, I Kings 10:14–29",
+     "time_de": "2964",
+     "time_en": "2964",
+     "sub": [
+      {
+       "ref": "9:13-21",
+       "text": "עשרו של שלמה",
+       "text_de": "Salomos Reichtum",
+       "blk": "חָכְמַת שְׁלֹמֹה, עָשְׁרוֹ, גְּדֻלָּתוֹ וְתָקְפּוֹ 9",
+       "blk_de": "Salomos Weisheit, Reichtum, Größe und Macht 9"
+      },
+      {
+       "ref": "9:22-28",
+       "text": "גדלת שלמה, תקפו והקף ממלכתו",
+       "text_de": "Salomos Größe, seine Macht und die Ausdehnung seines Reiches",
+       "blk": "חָכְמַת שְׁלֹמֹה, עָשְׁרוֹ, גְּדֻלָּתוֹ וְתָקְפּוֹ 9",
+       "blk_de": "Salomos Weisheit, Reichtum, Größe und Macht 9"
+      },
+      {
+       "ref": "9:29-31",
+       "text": "המקורות למעשי שלמה וספור מותו",
+       "text_de": "Die Quellen zu den Taten Salomos und der Bericht von seinem Tod",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי) שְׁלֹמֹה 1:1-9:31",
+       "blk_de": "Die Geschichte (Taten) Salomos 1:1-9:31"
+      },
+      {
+       "ref": "9:29-31",
+       "text": "חתימה: מות שלמה ושמות הנביאים שכתבו את דבריו על הספר",
+       "text_de": "Abschluss: Salomos Tod und die Namen der Propheten, die seine Geschichte aufgezeichnet haben",
+       "blk": "חָכְמַת שְׁלֹמֹה, עָשְׁרוֹ, גְּדֻלָּתוֹ וְתָקְפּוֹ 9",
+       "blk_de": "Salomos Weisheit, Reichtum, Größe und Macht 9"
+      }
+     ]
+    }
+   ],
+   "head_de": "König Salomo [Sohn Davids]",
+   "head_en": "King Solomon [son of David]"
+  },
+  {
+   "head": "רחבעם בן שלמה",
+   "items": [
+    {
+     "ref": "10",
+     "text": "עצות הזקנים והילדים לרחבעם",
+     "time": "ב'תתקס\"ד",
+     "place": "שכם",
+     "par": "חזרה על: מלכים א' יב א-יט",
+     "text_de": "Ratschläge der Ältesten und der Jungen an Rehabeam",
+     "text_en": "Counsel of the elders and the youths to Rehoboam",
+     "place_de": "Sichem",
+     "place_en": "Shechem",
+     "par_de": "Wiederholung von: 1 Könige 12:1–19",
+     "par_en": "Repeats: I Kings 12:1–19",
+     "time_de": "2964",
+     "time_en": "2964",
+     "sub": [
+      {
+       "ref": "10",
+       "text": "פתיחה: המרד בבית דוד והתפלגות ישראל לשתי ממלכות",
+       "text_de": "Einleitung: Der Aufstand gegen das Haus David und die Teilung Israels in zwei Reiche",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) רְחַבְעָם 10-12",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Rehabeams 10-12"
+      }
+     ]
+    },
+    {
+     "ref": "11:1-4",
+     "text": "ציווי ה' שלא להלחם בירבעם",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים א' יב כ-כד",
+     "text_de": "Gebot des EWIGEN, nicht gegen Jerobeam zu kämpfen",
+     "text_en": "The Lord's command not to fight against Jeroboam",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 1 Könige 12:20–24",
+     "par_en": "Repeats: I Kings 12:20–24",
+     "sub": [
+      {
+       "ref": "11:1-4",
+       "text": "רחבעם נשמע לדבר ה' ונמנע מלהלחם במתמרדים",
+       "text_de": "Rehabeam gehorcht dem Wort des EWIGEN und verzichtet darauf, gegen die Aufständischen zu kämpfen",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) רְחַבְעָם 10-12",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Rehabeams 10-12"
+      }
+     ]
+    },
+    {
+     "ref": "11:5-12",
+     "text": "בנייתו ערי מבצר",
+     "text_de": "Bau von Festungsstädten",
+     "text_en": "Building fortified cities",
+     "sub": [
+      {
+       "ref": "11:5-12",
+       "text": "רחבעם מבצר ערים בממלכתו",
+       "text_de": "Rehabeam befestigt Städte in seinem Reich",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) רְחַבְעָם 10-12",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Rehabeams 10-12"
+      }
+     ]
+    },
+    {
+     "ref": "11:13-17",
+     "text": "התומכים במלכות רחבעם",
+     "text_de": "Die Unterstützer von Rehabeams Königtum",
+     "text_en": "The supporters of Rehoboam's kingship",
+     "sub": [
+      {
+       "ref": "11:13-17",
+       "text": "כל בית הלוי ואנשים משאר שבטי ישראל מסתפחים לממלכת רחבעם",
+       "text_de": "Das ganze Haus Levi und Menschen aus den übrigen Stämmen Israels schließen sich dem Reich Rehabeams an",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) רְחַבְעָם 10-12",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Rehabeams 10-12"
+      }
+     ]
+    },
+    {
+     "ref": "11:18-23",
+     "text": "נשותיו ובניו",
+     "text_de": "Seine Frauen und Söhne",
+     "text_en": "His wives and sons",
+     "sub": [
+      {
+       "ref": "11:18-23",
+       "text": "בני בית רחבעם",
+       "text_de": "Die Söhne und das Haus Rehabeams",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) רְחַבְעָם 10-12",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Rehabeams 10-12"
+      }
+     ]
+    },
+    {
+     "ref": "12:1-12",
+     "text": "עליית שישק על ירושלים",
+     "time": "ב'תתקס\"ט",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה מ: מלכים א' יד כא-כה",
+     "text_de": "Schischaks Zug gegen Jerusalem",
+     "text_en": "Shishak's attack on Jerusalem",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 1 Könige 14:21–25",
+     "par_en": "Repeats and expands on: I Kings 14:21–25",
+     "time_de": "2969",
+     "time_en": "2969",
+     "sub": [
+      {
+       "ref": "12:1-12",
+       "text": "החטא וענשו: פלישת שישק מלך מצרים",
+       "text_de": "Die Sünde und ihre Strafe: Der Einfall Schischaks, des Königs von Ägypten",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) רְחַבְעָם 10-12",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Rehabeams 10-12"
+      }
+     ]
+    },
+    {
+     "ref": "12:13-16",
+     "text": "מיתת רחבעם",
+     "time": "ב'תתקפ\"א",
+     "par": "חזרה על: מלכים א' יד כט-לא",
+     "text_de": "Rehabeams Tod",
+     "text_en": "Death of Rehoboam",
+     "par_de": "Wiederholung von: 1 Könige 14:29–31",
+     "par_en": "Repeats: I Kings 14:29–31",
+     "time_de": "2981",
+     "time_en": "2981",
+     "sub": [
+      {
+       "ref": "12:13-16",
+       "text": "חתימה: סכום דברי ימיו ומעשיו של רחבעם",
+       "text_de": "Abschluss: Zusammenfassung der Geschichte und Taten Rehabeams",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) רְחַבְעָם 10-12",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Rehabeams 10-12"
+      }
+     ]
+    }
+   ],
+   "head_de": "Rehabeam, Sohn Salomos",
+   "head_en": "Rehoboam son of Solomon"
+  },
+  {
+   "head": "אביה בן רחבעם",
+   "items": [
+    {
+     "ref": "13:1-20",
+     "text": "מינויו, מלחמתו עם ירבעם מלך ישראל",
+     "time": "ב'תתקפ\"ב",
+     "place": "ירושלים, הר אפרים",
+     "par": "חזרה והרחבה מ: מלכים א' טו א-ו",
+     "text_de": "Seine Einsetzung, sein Krieg mit Jerobeam, dem König von Israel",
+     "text_en": "His appointment, his war with Jeroboam king of Israel",
+     "place_de": "Jerusalem, Gebirge Ephraim",
+     "place_en": "Jerusalem, Hill country of Ephraim",
+     "par_de": "Wiederholung und Erweiterung von: 1 Könige 15:1–6",
+     "par_en": "Repeats and expands on: I Kings 15:1–6",
+     "time_de": "2982",
+     "time_en": "2982",
+     "sub": [
+      {
+       "ref": "13:1-2",
+       "text": "פתיחה",
+       "text_de": "Einleitung",
+       "blk": "דִּבְרֵי (=עִנְיְנֵי, מַעֲשֵׂי) אֲבִיָּה 13",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Abijas 13"
+      },
+      {
+       "ref": "13:3-14",
+       "text": "מלחמת אביה וירבעם ונאום אביה",
+       "text_de": "Der Krieg zwischen Abija und Jerobeam und Abijas Rede",
+       "blk": "דִּבְרֵי (=עִנְיְנֵי, מַעֲשֵׂי) אֲבִיָּה 13",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Abijas 13"
+      },
+      {
+       "ref": "13:15-20",
+       "text": "המכה בירבעם",
+       "text_de": "Die Niederlage Jerobeams",
+       "blk": "דִּבְרֵי (=עִנְיְנֵי, מַעֲשֵׂי) אֲבִיָּה 13",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Abijas 13"
+      }
+     ]
+    },
+    {
+     "ref": "13:21-23",
+     "text": "מעשיו ומיתתו",
+     "time": "ב'תתקפ\"ד",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים א' טו ז-ח",
+     "text_de": "Seine Taten und sein Tod",
+     "text_en": "His deeds and his death",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 1 Könige 15:7–8",
+     "par_en": "Repeats: I Kings 15:7–8",
+     "time_de": "2984",
+     "time_en": "2984",
+     "sub": [
+      {
+       "ref": "13:21-23",
+       "text": "חתימה",
+       "text_de": "Schluss",
+       "blk": "דִּבְרֵי (=עִנְיְנֵי, מַעֲשֵׂי) אֲבִיָּה 13",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Abijas 13"
+      }
+     ]
+    }
+   ],
+   "head_de": "Abija, Sohn Rehabeams",
+   "head_en": "Abijah son of Rehoboam"
+  },
+  {
+   "head": "אסא בן אביה",
+   "items": [
+    {
+     "ref": "14:1-6",
+     "text": "דרכיו, בניית ערי מבצר",
+     "time": "ב'תתקפ\"ד",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים א' טו ט-טו",
+     "text_de": "Sein Wandel, Bau von Festungsstädten",
+     "text_en": "His ways, building fortified cities",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 1 Könige 15:9–15",
+     "par_en": "Repeats: I Kings 15:9–15",
+     "time_de": "2984",
+     "time_en": "2984",
+     "sub": [
+      {
+       "ref": "14:1-4",
+       "text": "פתיחה: צדקתו וחסידותו של אסא",
+       "text_de": "Einleitung: Asas Gerechtigkeit und Frömmigkeit",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      },
+      {
+       "ref": "14:5-7",
+       "text": "מבצריו וחילותיו",
+       "text_de": "Seine Festungen und Heere",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      }
+     ]
+    },
+    {
+     "ref": "14:7-14",
+     "text": "מלחמתו עם הכושים",
+     "time": "סיון ב'תתקצ\"ט",
+     "place": "מרשה, גרר",
+     "text_de": "Sein Krieg mit den Kuschitern",
+     "text_en": "His war with the Cushites",
+     "place_de": "Marescha, Gerar",
+     "place_en": "Mareshah, Gerar",
+     "time_de": "Siwan 2999",
+     "time_en": "Sivan 2999",
+     "sub": [
+      {
+       "ref": "14:8-14",
+       "text": "המלחמה עם זרח הכושי",
+       "text_de": "Der Krieg gegen Serach, den Kuschiter",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      }
+     ]
+    },
+    {
+     "ref": "15",
+     "text": "ביעור ע\"ז, שבועת העם לעבוד לה'",
+     "place": "ירושלים",
+     "text_de": "Beseitigung des Götzendienstes, Schwur des Volkes, dem EWIGEN zu dienen",
+     "text_en": "Eradication of idolatry, the people's oath to serve the Lord",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "sub": [
+      {
+       "ref": "15:1-7",
+       "text": "נבואת עזריהו בן-עודד",
+       "text_de": "Die Weissagung Asarjas, des Sohnes Odeds",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      },
+      {
+       "ref": "15:8-15",
+       "text": "בעור כל עבודה זרה ואבזריה וחדוש הברית עם ה'",
+       "text_de": "Die Beseitigung aller Götzendienste und ihrer Geräte und die Erneuerung des Bundes mit dem EWIGEN",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      },
+      {
+       "ref": "15:16-19",
+       "text": "עוד ממעשי אסא",
+       "text_de": "Weitere Taten Asas",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      }
+     ]
+    },
+    {
+     "ref": "16:1-10",
+     "text": "מלחמתו עם בעשא מלך ישראל",
+     "time": "ג' אלפים",
+     "place": "רמה, דמשק, גבע בנימין, מצפה",
+     "par": "חזרה על: מלכים א' טו טז-כב",
+     "text_de": "Sein Krieg mit Bascha, dem König von Israel",
+     "text_en": "His war with Baasha king of Israel",
+     "place_de": "Rama, Damaskus, Geba in Benjamin, Mizpa",
+     "place_en": "Ramah, Damascus, Geba of Benjamin, Mizpah",
+     "par_de": "Wiederholung von: 1 Könige 15:16–22",
+     "par_en": "Repeats: I Kings 15:16–22",
+     "time_de": "3000",
+     "time_en": "3000",
+     "sub": [
+      {
+       "ref": "16:1-6",
+       "text": "המלחמה עם בעשא והברית עם ארם",
+       "text_de": "Der Krieg mit Bascha und das Bündnis mit Aram",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      },
+      {
+       "ref": "16:7-10",
+       "text": "תוכחת חנני הראה",
+       "text_de": "Die Zurechtweisung durch Hanani, den Seher",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      }
+     ]
+    },
+    {
+     "ref": "16:11-14",
+     "text": "מיתתו",
+     "time": "ג'כ\"ה",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים א' טו כג-כד",
+     "text_de": "Sein Tod",
+     "text_en": "His death",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 1 Könige 15:23–24",
+     "par_en": "Repeats: I Kings 15:23–24",
+     "time_de": "3025",
+     "time_en": "3025",
+     "sub": [
+      {
+       "ref": "16:11-14",
+       "text": "חתימה לדברי אסא",
+       "text_de": "Abschluss der Geschichte Asas",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) אָסָא בֶּן אֲבִיָּה 14-16",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Asas, des Sohnes Abijas 14-16"
+      }
+     ]
+    }
+   ],
+   "head_de": "Asa, Sohn Abijas",
+   "head_en": "Asa son of Abijah"
+  },
+  {
+   "head": "יהושפט בן אסא",
+   "items": [
+    {
+     "ref": "17:1-9",
+     "text": "מינויו ודרכיו",
+     "time": "ג'כ\"ו",
+     "place": "ירושלים, ערי יהודה",
+     "text_de": "Seine Einsetzung und sein Wandel",
+     "text_en": "His appointment and his ways",
+     "place_de": "Jerusalem, Städte Judas",
+     "place_en": "Jerusalem, Cities of Judah",
+     "time_de": "3026",
+     "time_en": "3026",
+     "sub": [
+      {
+       "ref": "17:1-6",
+       "text": "פתיחה: צדקתו וחסידותו של יהושפט",
+       "text_de": "Einleitung: Joschafats Gerechtigkeit und Frömmigkeit",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      },
+      {
+       "ref": "17:7-9",
+       "text": "יהושפט עושה ללמוד תורה ברבים",
+       "text_de": "Joschafat lässt die Tora öffentlich lehren",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      }
+     ]
+    },
+    {
+     "ref": "17:10-19",
+     "text": "כבודו וגבורתו, שמות גיבוריו",
+     "text_de": "Sein Ansehen und seine Macht, Namen seiner Helden",
+     "text_en": "His honor and might, names of his warriors",
+     "sub": [
+      {
+       "ref": "17:10-19",
+       "text": "תקפו של יהושפט וחילותיו",
+       "text_de": "Joschafats Macht und seine Heere",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      }
+     ]
+    },
+    {
+     "ref": "18",
+     "text": "מלחמתו יחד עם מלך ישראל בארם",
+     "time": "ג'מ\"ג",
+     "place": "רמות גלעד, שומרון",
+     "par": "חזרה על: מלכים א' כב א-לה",
+     "text_de": "Sein Krieg gemeinsam mit dem König von Israel gegen Aram",
+     "text_en": "His war together with the king of Israel against Aram",
+     "place_de": "Ramot in Gilead, Samaria",
+     "place_en": "Ramoth-gilead, Samaria",
+     "par_de": "Wiederholung von: 1 Könige 22:1–35",
+     "par_en": "Repeats: I Kings 22:1–35",
+     "time_de": "3043",
+     "time_en": "3043",
+     "sub": [
+      {
+       "ref": "18:1-3",
+       "text": "יהושפט מתחתן עם אחאב ומתחבר אליו",
+       "text_de": "Joschafat verschwägert sich mit Ahab und verbündet sich mit ihm",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      },
+      {
+       "ref": "18:4-11",
+       "text": "המלחמה המשתפת בארם והדרישה בה'",
+       "text_de": "Der gemeinsame Krieg gegen Aram und die Befragung des EWIGEN",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      },
+      {
+       "ref": "18:12-22",
+       "text": "נבואת מיכיהו בן-ימלא",
+       "text_de": "Die Weissagung Micha ben Jimlas",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      },
+      {
+       "ref": "18:23-27",
+       "text": "בין צדקיהו בן-כנענה למיכיהו בן-ימלא",
+       "text_de": "Zwischen Zidkija ben Kenaana und Micha ben Jimla",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      },
+      {
+       "ref": "18:28-19:1",
+       "text": "מות אחאב",
+       "text_de": "Der Tod Ahabs",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      }
+     ]
+    },
+    {
+     "ref": "19:1-3",
+     "text": "תוכחת הנביא ליהושפט",
+     "place": "ירושלים",
+     "text_de": "Zurechtweisung Joschafats durch den Propheten",
+     "text_en": "The prophet's rebuke of Jehoshaphat",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "sub": [
+      {
+       "ref": "19:2-3",
+       "text": "תוכחת יהוא בן-חנני על ההתחברות עם בית עמרי",
+       "text_de": "Die Zurechtweisung durch Jehu ben Hanani wegen des Bündnisses mit dem Haus Omri",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      }
+     ]
+    },
+    {
+     "ref": "19:4-11",
+     "text": "פעולותיו להקים משפט צדק בישראל",
+     "par": "אזהרות השופטים: שמות כג א-ג ו-ח, ויקרא יט טו, דברים א טז-יז, תהלים פב",
+     "text_de": "Seine Bemühungen, gerechte Rechtsprechung in Israel einzuführen",
+     "text_en": "His efforts to establish righteous judgment in Israel",
+     "par_de": "Mahnungen an die Richter: 2. Mose 23:1–3, 6–8, 3. Mose 19:15, 5. Mose 1:16–17, Psalmen 82",
+     "par_en": "Warnings to the judges: Exodus 23:1–3, 6–8, Leviticus 19:15, Deuteronomy 1:16–17, Psalms 82",
+     "sub": [
+      {
+       "ref": "19:4-11",
+       "text": "יהושפט מעמיד שופטים בכל הארץ",
+       "text_de": "Joschafat setzt Richter im ganzen Land ein",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      }
+     ]
+    },
+    {
+     "ref": "20:1-30",
+     "text": "מלחמתו בעמון ומואב",
+     "par": "נבואה ע\"ז: יואל פרק ד (י\"מ)",
+     "text_de": "Sein Krieg gegen Ammon und Moab",
+     "text_en": "His war against Ammon and Moab",
+     "par_de": "Prophezeiung darüber: Joel 4 (nach manchen)",
+     "par_en": "Prophecy about this: Joel 4 (according to some)",
+     "sub": [
+      {
+       "ref": "20:1-2",
+       "text": "פלישת בני לוט והנספחים עליהם",
+       "text_de": "Der Einfall der Söhne Lots und die Angriffe auf sie",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      },
+      {
+       "ref": "20:3-13",
+       "text": "הצום ותפלת יהושפט",
+       "text_de": "Das Fasten und das Gebet Joschafats",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      },
+      {
+       "ref": "20:14-15",
+       "text": "נבואת יחזיאל מן-בני אסף",
+       "text_de": "Die Weissagung Jachasiëls aus den Söhnen Asafs",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      },
+      {
+       "ref": "20:20-30",
+       "text": "המכה באויב והבזה",
+       "text_de": "Der Schlag gegen den Feind und die Beute",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      }
+     ]
+    },
+    {
+     "ref": "20:31-37",
+     "text": "עסקיו עם אחזיה מלך ישראל, מיתתו",
+     "time": "ג'נ",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה מ: מלכים א' כב מא-נא",
+     "text_de": "Seine Unternehmungen mit Ahasja, dem König von Israel; sein Tod",
+     "text_en": "His dealings with Ahaziah king of Israel; his death",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 1 Könige 22:41–51",
+     "par_en": "Repeats and expands on: I Kings 22:41–51",
+     "time_de": "3050",
+     "time_en": "3050",
+     "sub": [
+      {
+       "ref": "20:31-21:3",
+       "text": "חתימה: סכום מעשי יהושפט",
+       "text_de": "Abschluss: Zusammenfassung der Taten Joschafats",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יְהוֹשָׁפָט 17:1-21:3",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Joschafats 17:1-21:3"
+      }
+     ]
+    }
+   ],
+   "head_de": "Joschafat, Sohn Asas",
+   "head_en": "Jehoshaphat son of Asa"
+  },
+  {
+   "head": "יהורם בן יהושפט",
+   "items": [
+    {
+     "ref": "21:1-7",
+     "text": "מינויו ודרכיו, הריגתו לאחיו ומתנגדיו",
+     "time": "ג'מ\"ח",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה מ: מלכים ב' ח טז-יט",
+     "text_de": "Seine Einsetzung und sein Wandel, Tötung seiner Brüder und Gegner",
+     "text_en": "His appointment and ways, his killing of his brothers and opponents",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 8:16–19",
+     "par_en": "Repeats and expands on: II Kings 8:16–19",
+     "time_de": "3048",
+     "time_en": "3048",
+     "sub": [
+      {
+       "ref": "21:4-7",
+       "text": "פתיחה: רשעת יהורם",
+       "text_de": "Einleitung: Die Bosheit Jehorams",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) יְהוֹרָם בֶּן יְהוֹשָׁפָט 21:4-22:1",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Jehorams, des Sohnes Joschafats 21:4-22:1"
+      }
+     ]
+    },
+    {
+     "ref": "21:8-10",
+     "text": "מרידת אדום ולבנה במלכות יהודה",
+     "place": "ירושלים, אדום",
+     "par": "חזרה על: מלכים ב' ח כ-כב",
+     "text_de": "Abfall Edoms und Libnas vom Königreich Juda",
+     "text_en": "Revolt of Edom and Libnah against the kingdom of Judah",
+     "place_de": "Jerusalem, Edom",
+     "place_en": "Jerusalem, Edom",
+     "par_de": "Wiederholung von: 2 Könige 8:20–22",
+     "par_en": "Repeats: II Kings 8:20–22",
+     "sub": [
+      {
+       "ref": "21:8-11",
+       "text": "מרידת אדום ולבנה",
+       "text_de": "Der Abfall Edoms und Libnas",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) יְהוֹרָם בֶּן יְהוֹשָׁפָט 21:4-22:1",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Jehorams, des Sohnes Joschafats 21:4-22:1"
+      }
+     ]
+    },
+    {
+     "ref": "21:11-20",
+     "text": "עונשיו מאת ה', מיתתו",
+     "time": "ג'נ\"ה",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה מ: מלכים ב' ח כג-כד",
+     "text_de": "Seine Strafen vom EWIGEN, sein Tod",
+     "text_en": "His punishments from the Lord, his death",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 8:23–24",
+     "par_en": "Repeats and expands on: II Kings 8:23–24",
+     "time_de": "3055",
+     "time_en": "3055",
+     "sub": [
+      {
+       "ref": "21:12-15",
+       "text": "מכתב מאליהו הנביא",
+       "text_de": "Der Brief des Propheten Elija",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) יְהוֹרָם בֶּן יְהוֹשָׁפָט 21:4-22:1",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Jehorams, des Sohnes Joschafats 21:4-22:1"
+      },
+      {
+       "ref": "21:16-17",
+       "text": "פשיטת הפלשתים והערבים",
+       "text_de": "Der Einfall der Philister und Araber",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) יְהוֹרָם בֶּן יְהוֹשָׁפָט 21:4-22:1",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Jehorams, des Sohnes Joschafats 21:4-22:1"
+      },
+      {
+       "ref": "21:18-19",
+       "text": "מחלת יהורם ומותו",
+       "text_de": "Jehorams Krankheit und Tod",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) יְהוֹרָם בֶּן יְהוֹשָׁפָט 21:4-22:1",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Jehorams, des Sohnes Joschafats 21:4-22:1"
+      },
+      {
+       "ref": "21:20-22:1",
+       "text": "חתימה: קבורת יהורם והמלכת בנו אחזיהו",
+       "text_de": "Abschluss: Begräbnis Jehorams und Einsetzung seines Sohnes Ahasja als König",
+       "blk": "דִּבְרֵי (=מַעֲשֵׂי, עִנְיְנֵי) יְהוֹרָם בֶּן יְהוֹשָׁפָט 21:4-22:1",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Jehorams, des Sohnes Joschafats 21:4-22:1"
+      }
+     ]
+    }
+   ],
+   "head_de": "Joram, Sohn Joschafats",
+   "head_en": "Jehoram son of Jehoshaphat"
+  },
+  {
+   "head": "אחזיהו בן יהורם",
+   "items": [
+    {
+     "ref": "22:1-9",
+     "text": "מינויו ודרכיו, הריגתו ע\"י יהוא",
+     "time": "ג'נ\"ה",
+     "place": "ירושלים, רמות גלעד, יזרעאל",
+     "par": "חזרה והרחבה מ: מלכים ב' ח כה-כט",
+     "text_de": "Seine Einsetzung und sein Wandel, seine Tötung durch Jehu",
+     "text_en": "His appointment and ways, his killing by Jehu",
+     "place_de": "Jerusalem, Ramot in Gilead, Jesreel",
+     "place_en": "Jerusalem, Ramoth-gilead, Jezreel",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 8:25–29",
+     "par_en": "Repeats and expands on: II Kings 8:25–29",
+     "time_de": "3055",
+     "time_en": "3055"
+    }
+   ],
+   "head_de": "Ahasja, Sohn Jorams",
+   "head_en": "Ahaziah son of Jehoram"
+  },
+  {
+   "head": "עתליה אם אחזיהו",
+   "items": [
+    {
+     "ref": "22:10-12",
+     "text": "מלכותה והריגתה לכל בית אחזיהו",
+     "time": "ג'נ\"ו",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' יא א-ג",
+     "text_de": "Ihre Herrschaft und ihre Tötung des ganzen Hauses Ahasjas",
+     "text_en": "Her reign and her killing of the entire house of Ahaziah",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 11:1–3",
+     "par_en": "Repeats: II Kings 11:1–3",
+     "time_de": "3056",
+     "time_en": "3056",
+     "sub": [
+      {
+       "ref": "22:10-12",
+       "text": "עתליהו, אשת יהורם, תופסת את השלטון ביהודה, ויהושבעת מסתירה את היונק יואש בן אחזיהו",
+       "text_de": "Atalja, die Frau Jehorams, ergreift die Macht in Juda, und Joscheba verbirgt den kleinen Joasch, den Sohn Ahasjas",
+       "blk": "מַלְכוּת עֲתַלְיָהוּ וְהַקֶּשֶׁר שֶׁל יְהוֹיָדָע הַכֹּהֵן 22:10-23:21",
+       "blk_de": "Die Herrschaft Ataljas und die Verschwörung des Priesters Jojada 22:10-23:21"
+      }
+     ]
+    },
+    {
+     "ref": "22:21-23:7",
+     "text": "ההכנות שעשה יהוידע 'הכהן הראש' לקשר",
+     "text_de": "Die Vorbereitungen des Oberpriesters Jojada für die Verschwörung",
+     "blk": "מַלְכוּת עֲתַלְיָהוּ וְהַקֶּשֶׁר שֶׁל יְהוֹיָדָע הַכֹּהֵן 22:10-23:21",
+     "blk_de": "Die Herrschaft Ataljas und die Verschwörung des Priesters Jojada 22:10-23:21",
+     "orph": 1
+    }
+   ],
+   "head_de": "Atalja, Mutter Ahasjas",
+   "head_en": "Athaliah, mother of Ahaziah"
+  },
+  {
+   "head": "יואש בן אחזיהו",
+   "items": [
+    {
+     "ref": "23",
+     "text": "הריגת עתליה והמלכת יואש",
+     "time": "ג'ס\"א",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' יא ד-כ",
+     "text_de": "Tötung Ataljas und Krönung Joaschs",
+     "text_en": "Killing of Athaliah and crowning of Joash",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 11:4–20",
+     "par_en": "Repeats: II Kings 11:4–20",
+     "time_de": "3061",
+     "time_en": "3061",
+     "sub": [
+      {
+       "ref": "23:8-11",
+       "text": "יואש נמשח למלך בידי יהוידע ובניו",
+       "text_de": "Joasch wird von Jojada und seinen Söhnen zum König gesalbt",
+       "blk": "מַלְכוּת עֲתַלְיָהוּ וְהַקֶּשֶׁר שֶׁל יְהוֹיָדָע הַכֹּהֵן 22:10-23:21",
+       "blk_de": "Die Herrschaft Ataljas und die Verschwörung des Priesters Jojada 22:10-23:21"
+      },
+      {
+       "ref": "23:12-15",
+       "text": "מיתת עתליהו",
+       "text_de": "Der Tod Ataljas",
+       "blk": "מַלְכוּת עֲתַלְיָהוּ וְהַקֶּשֶׁר שֶׁל יְהוֹיָדָע הַכֹּהֵן 22:10-23:21",
+       "blk_de": "Die Herrschaft Ataljas und die Verschwörung des Priesters Jojada 22:10-23:21"
+      },
+      {
+       "ref": "23:16-21",
+       "text": "מעשה הברית",
+       "text_de": "Der Bundesschluss",
+       "blk": "מַלְכוּת עֲתַלְיָהוּ וְהַקֶּשֶׁר שֶׁל יְהוֹיָדָע הַכֹּהֵן 22:10-23:21",
+       "blk_de": "Die Herrschaft Ataljas und die Verschwörung des Priesters Jojada 22:10-23:21"
+      }
+     ]
+    },
+    {
+     "ref": "24:1-14",
+     "text": "חיזוק יואש לבדק הבית",
+     "time": "ג'פ\"ד",
+     "par": "חזרה על: מלכים ב' יב א-יז",
+     "text_de": "Joaschs Instandsetzung des Tempels",
+     "text_en": "Joash's repair of the Temple",
+     "par_de": "Wiederholung von: 2 Könige 12:1–17",
+     "par_en": "Repeats: II Kings 12:1–17",
+     "time_de": "3084",
+     "time_en": "3084",
+     "sub": [
+      {
+       "ref": "24:1-2",
+       "text": "פתיחה: יואש עשה את הישר בעיני ה' כל-ימי יהוידע",
+       "text_de": "Einleitung: Joasch tat, was recht war in den Augen des EWIGEN, solange Jojada lebte",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יוֹאָשׁ בֶּן אֲחַזְיָהוּ 24:1-27",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Joasch, des Sohnes Ahasjas 24:1-27"
+      },
+      {
+       "ref": "24:3-14",
+       "text": "בנין בית דוד וחדוש בית ה'",
+       "text_de": "Die Instandsetzung des Hauses Davids und die Erneuerung des Hauses des EWIGEN",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יוֹאָשׁ בֶּן אֲחַזְיָהוּ 24:1-27",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Joasch, des Sohnes Ahasjas 24:1-27"
+      }
+     ]
+    },
+    {
+     "ref": "24:15-19",
+     "text": "מיתת יהוידע, חטא העם בע\"ז",
+     "text_de": "Tod Jojadas, Sünde des Volkes durch Götzendienst",
+     "text_en": "Death of Jehoiada, the people's sin of idolatry",
+     "sub": [
+      {
+       "ref": "24:15-16",
+       "text": "מות יהוידע והערכת פעלו",
+       "text_de": "Der Tod Jojadas und die Würdigung seines Wirkens",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יוֹאָשׁ בֶּן אֲחַזְיָהוּ 24:1-27",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Joasch, des Sohnes Ahasjas 24:1-27"
+      },
+      {
+       "ref": "24:17-19",
+       "text": "החטא",
+       "text_de": "Die Sünde",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יוֹאָשׁ בֶּן אֲחַזְיָהוּ 24:1-27",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Joasch, des Sohnes Ahasjas 24:1-27"
+      }
+     ]
+    },
+    {
+     "ref": "24:20-22",
+     "text": "תוכחת זכריה והריגתו",
+     "time": "י' תשרי ג'ק",
+     "par": "הזכרה: איכה ב כ",
+     "text_de": "Sacharjas Mahnrede und seine Ermordung",
+     "text_en": "Zechariah's rebuke and his killing",
+     "par_de": "erwähnt: Klagelieder 2:20",
+     "par_en": "Mentioned: Lamentations 2:20",
+     "time_de": "10. Tischri 3100",
+     "time_en": "10 Tishrei 3100",
+     "sub": [
+      {
+       "ref": "24:20-22",
+       "text": "תוכחת זכריה בן יהוידע ומותו בחצר בית ה'",
+       "text_de": "Die Mahnrede Secharjas, des Sohnes Jojadas, und sein Tod im Vorhof des Hauses des EWIGEN",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יוֹאָשׁ בֶּן אֲחַזְיָהוּ 24:1-27",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Joasch, des Sohnes Ahasjas 24:1-27"
+      }
+     ]
+    },
+    {
+     "ref": "24:23-27",
+     "text": "מלחמת ארם, הריגתו",
+     "time": "ג'ק\"א",
+     "par": "חזרה והרחבה: מלכים ב' יב יח-כב",
+     "text_de": "Krieg mit Aram, seine Ermordung",
+     "text_en": "War with Aram, his killing",
+     "par_de": "Wiederholung und Erweiterung: 2 Könige 12:18–22",
+     "par_en": "Repeats and expands: II Kings 12:18–22",
+     "time_de": "3101",
+     "time_en": "3101",
+     "sub": [
+      {
+       "ref": "24:23-24",
+       "text": "הענש: עלית ארם על יהודה וירושלים",
+       "text_de": "Die Strafe: Der Angriff Arams auf Juda und Jerusalem",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יוֹאָשׁ בֶּן אֲחַזְיָהוּ 24:1-27",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Joasch, des Sohnes Ahasjas 24:1-27"
+      },
+      {
+       "ref": "24:25-27",
+       "text": "חתימה: מות יואש",
+       "text_de": "Abschluss: Der Tod des Joasch",
+       "blk": "דִּבְרֵי (=עִנְיָנֵי, מַעֲשֵׂי) יוֹאָשׁ בֶּן אֲחַזְיָהוּ 24:1-27",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Joasch, des Sohnes Ahasjas 24:1-27"
+      }
+     ]
+    }
+   ],
+   "head_de": "Joasch, Sohn Ahasjas",
+   "head_en": "Joash son of Ahaziah"
+  },
+  {
+   "head": "אמציהו בן יואש",
+   "items": [
+    {
+     "ref": "25:1-4",
+     "text": "מינויו ודרכיו",
+     "time": "ג'ק\"א",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' יד א-ו\nחטא אבות לבנים: דברים כד טז, ירמיה לא כח-כט",
+     "text_de": "Seine Einsetzung und sein Wandel",
+     "text_en": "His appointment and his ways",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 14:1–6\nSünde von Vätern und Söhnen: 5. Mose 24:16, Jeremia 31:28–29",
+     "par_en": "Repeats: II Kings 14:1–6\nSin of fathers and sons: Deuteronomy 24:16, Jeremiah 31:28–29",
+     "time_de": "3101",
+     "time_en": "3101",
+     "sub": [
+      {
+       "ref": "25:1-4",
+       "text": "פתיחה: מעשי אמציהו הראשונים",
+       "text_de": "Einleitung: Die ersten Taten Amazjas",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אֲמַצְיָהוּ בֶּן יוֹאָשׁ 25:1-26:2",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Amazjas, des Sohnes des Joasch 25:1-26:2"
+      }
+     ]
+    },
+    {
+     "ref": "25:5-16",
+     "text": "מלחמתו באדום, חטאו באלהי אדום",
+     "time": "ג'קי\"ג",
+     "place": "גיא המלח",
+     "par": "הרחבה מ: מלכים ב' יד ז",
+     "text_de": "Sein Krieg gegen Edom, seine Sünde mit den Göttern Edoms",
+     "text_en": "His war against Edom, his sin with the gods of Edom",
+     "place_de": "Salztal",
+     "place_en": "Valley of Salt",
+     "par_de": "Erweiterung von: 2 Könige 14:7",
+     "par_en": "Expands on: II Kings 14:7",
+     "time_de": "3113",
+     "time_en": "3113",
+     "sub": [
+      {
+       "ref": "25:5-10",
+       "text": "אמציהו מגיס את צבאו ושוכר חילים נוספים מישראל; תוכחת הנביא",
+       "text_de": "Amazja mustert sein Heer und wirbt weitere Truppen aus Israel an; die Mahnrede des Propheten",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אֲמַצְיָהוּ בֶּן יוֹאָשׁ 25:1-26:2",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Amazjas, des Sohnes des Joasch 25:1-26:2"
+      },
+      {
+       "ref": "25:11-13",
+       "text": "נצחון אמציהו באדום ופשיטת 'הגדוד' ביהודה",
+       "text_de": "Amazjas Sieg über Edom und der Streifzug der Räuberschar in Juda",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אֲמַצְיָהוּ בֶּן יוֹאָשׁ 25:1-26:2",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Amazjas, des Sohnes des Joasch 25:1-26:2"
+      },
+      {
+       "ref": "25:14-16",
+       "text": "אמציהו דורש לאלילי אדום; תוכחת הנביא",
+       "text_de": "Amazja wendet sich den Götzen Edoms zu; die Mahnrede des Propheten",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אֲמַצְיָהוּ בֶּן יוֹאָשׁ 25:1-26:2",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Amazjas, des Sohnes des Joasch 25:1-26:2"
+      }
+     ]
+    },
+    {
+     "ref": "25:17-24",
+     "text": "מלחמתו ביואש מלך ישראל",
+     "place": "בית שמש",
+     "par": "חזרה על: מלכים ב' יד ח-יד",
+     "text_de": "Sein Krieg gegen Joasch, den König von Israel",
+     "text_en": "His war against Joash king of Israel",
+     "place_de": "Bet-Schemesch",
+     "place_en": "Beth-shemesh",
+     "par_de": "Wiederholung von: 2 Könige 14:8–14",
+     "par_en": "Repeats: II Kings 14:8–14",
+     "sub": [
+      {
+       "ref": "25:17-24",
+       "text": "מלחמת אמציהו ביואש מלך ישראל וכשלונו",
+       "text_de": "Amazjas Krieg gegen Joasch, den König von Israel, und seine Niederlage",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אֲמַצְיָהוּ בֶּן יוֹאָשׁ 25:1-26:2",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Amazjas, des Sohnes des Joasch 25:1-26:2"
+      }
+     ]
+    },
+    {
+     "ref": "25:25-28",
+     "text": "הריגתו",
+     "time": "ג'ק\"ל",
+     "place": "ירושלים, לכיש",
+     "par": "חזרה על: מלכים ב' יד יז-כ",
+     "text_de": "Seine Ermordung",
+     "text_en": "His killing",
+     "place_de": "Jerusalem, Lachisch",
+     "place_en": "Jerusalem, Lachish",
+     "par_de": "Wiederholung von: 2 Könige 14:17–20",
+     "par_en": "Repeats: II Kings 14:17–20",
+     "time_de": "3130",
+     "time_en": "3130",
+     "sub": [
+      {
+       "ref": "25:25-26:2",
+       "text": "חתימה: מעשי אמציהו האחרונים",
+       "text_de": "Abschluss: Die letzten Taten Amazjas",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אֲמַצְיָהוּ בֶּן יוֹאָשׁ 25:1-26:2",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Amazjas, des Sohnes des Joasch 25:1-26:2"
+      }
+     ]
+    }
+   ],
+   "head_de": "Amazja, Sohn Joaschs",
+   "head_en": "Amaziah son of Joash"
+  },
+  {
+   "head": "עוזיהו בן אמציה",
+   "items": [
+    {
+     "ref": "26:1-5",
+     "text": "מינויו ודרכיו",
+     "time": "ג'קט\"ו",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' יד כא-כב, טו א-ד",
+     "text_de": "Seine Einsetzung und sein Wandel",
+     "text_en": "His appointment and his ways",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 14:21–22, 2 Könige 15:1–4",
+     "par_en": "Repeats: II Kings 14:21–22, II Kings 15:1–4",
+     "time_de": "3115",
+     "time_en": "3115",
+     "sub": [
+      {
+       "ref": "26:3-5",
+       "text": "פתיחה",
+       "text_de": "Einleitung",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) עֻזִּיָּהוּ בֶּן אֲמַצְיָה 26:3-23",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Usijas, des Sohnes Amazjas 26:3-23"
+      }
+     ]
+    },
+    {
+     "ref": "26:6-15",
+     "text": "גדולתו, גבורתו ומלחמותיו",
+     "place": "ירושלים וערי הארץ",
+     "text_de": "Seine Größe, Macht und Kriege",
+     "text_en": "His greatness, might and wars",
+     "place_de": "Jerusalem und die Städte des Landes",
+     "place_en": "Jerusalem and the cities of the Land",
+     "sub": [
+      {
+       "ref": "26:6-10",
+       "text": "עזיהו מרחיב את תחומי הממלכה ועוסק בישובה",
+       "text_de": "Usija erweitert die Grenzen des Reiches und widmet sich seiner Besiedlung",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) עֻזִּיָּהוּ בֶּן אֲמַצְיָה 26:3-23",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Usijas, des Sohnes Amazjas 26:3-23"
+      },
+      {
+       "ref": "26:11-15",
+       "text": "חילותיו ותחמשתם",
+       "text_de": "Seine Heere und ihre Bewaffnung",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) עֻזִּיָּהוּ בֶּן אֲמַצְיָה 26:3-23",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Usijas, des Sohnes Amazjas 26:3-23"
+      }
+     ]
+    },
+    {
+     "ref": "26:16-23",
+     "text": "חטאו בהקטרת קטורת, ענישתו בצרעת ומיתתו",
+     "time": "ג'קמ\"ב - ג'קס\"ז",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' טו ה-ז",
+     "text_de": "Seine Sünde beim Räucheropfer, Bestrafung mit Aussatz und sein Tod",
+     "text_en": "His sin of offering incense, his punishment with leprosy and his death",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 15:5–7",
+     "par_en": "Repeats: II Kings 15:5–7",
+     "time_de": "3142–3167",
+     "time_en": "3142–3167",
+     "sub": [
+      {
+       "ref": "26:16-20",
+       "text": "החטא וענשו",
+       "text_de": "Die Sünde und ihre Strafe",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) עֻזִּיָּהוּ בֶּן אֲמַצְיָה 26:3-23",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Usijas, des Sohnes Amazjas 26:3-23"
+      },
+      {
+       "ref": "26:21-23",
+       "text": "חתימה",
+       "text_de": "Schluss",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) עֻזִּיָּהוּ בֶּן אֲמַצְיָה 26:3-23",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Usijas, des Sohnes Amazjas 26:3-23"
+      }
+     ]
+    }
+   ],
+   "head_de": "Usija, Sohn Amazjas",
+   "head_en": "Uzziah son of Amaziah"
+  },
+  {
+   "head": "יותם בן עוזיהו",
+   "items": [
+    {
+     "ref": "27:1-9",
+     "text": "מינויו ודרכיו, מלחמתו בעמון, מיתתו",
+     "time": "ג'קס\"ח - ג'קפ\"ג",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה מ: מלכים ב' טו לב-לח",
+     "text_de": "Seine Einsetzung und sein Wandel, sein Krieg gegen Ammon, sein Tod",
+     "text_en": "His appointment and ways, his war against Ammon, his death",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 15:32–38",
+     "par_en": "Repeats and expands on: II Kings 15:32–38",
+     "time_de": "3168–3183",
+     "time_en": "3168–3183",
+     "sub": [
+      {
+       "ref": "27:1-2",
+       "text": "פתיחה",
+       "text_de": "Einleitung",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יוֹתָם בֶּן עֻזִּיָּהוּ 27:1-9",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Jotams, des Sohnes Usijas 27:1-9"
+      },
+      {
+       "ref": "27:3-6",
+       "text": "עקר מעשי יותם",
+       "text_de": "Die wesentlichen Taten Jotams",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יוֹתָם בֶּן עֻזִּיָּהוּ 27:1-9",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Jotams, des Sohnes Usijas 27:1-9"
+      },
+      {
+       "ref": "27:7-9",
+       "text": "חתימה",
+       "text_de": "Schluss",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יוֹתָם בֶּן עֻזִּיָּהוּ 27:1-9",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Jotams, des Sohnes Usijas 27:1-9"
+      }
+     ]
+    }
+   ],
+   "head_de": "Jotam, Sohn Usijas",
+   "head_en": "Jotham son of Uzziah"
+  },
+  {
+   "head": "אחז בן יותם",
+   "items": [
+    {
+     "ref": "28:1-4",
+     "text": "מינויו ודרכיו",
+     "time": "ג'קפ\"ג",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' טז א-ד",
+     "text_de": "Seine Einsetzung und sein Wandel",
+     "text_en": "His appointment and his ways",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 16:1–4",
+     "par_en": "Repeats: II Kings 16:1–4",
+     "time_de": "3183",
+     "time_en": "3183",
+     "sub": [
+      {
+       "ref": "28:1-4",
+       "text": "פתיחה: רשעת אחז",
+       "text_de": "Einleitung: Die Bosheit des Ahas",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אָחָז בֶּן יוֹתָם 28:1-27",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Ahas, des Sohnes Jotams 28:1-27"
+      }
+     ]
+    },
+    {
+     "ref": "28:5-16,20-21",
+     "text": "מפלתו לפני ארם וישראל, פנייתו למלך אשור",
+     "place": "ירושלים, שומרון",
+     "par": "חזרה והרחבה: מלכים ב' טז ה-יח, ישעיה פרק ז",
+     "text_de": "Seine Niederlage gegen Aram und Israel, seine Hinwendung an den König von Assur",
+     "text_en": "His defeat by Aram and Israel, his appeal to the king of Assyria",
+     "place_de": "Jerusalem, Samaria",
+     "place_en": "Jerusalem, Samaria",
+     "par_de": "Wiederholung und Erweiterung: 2 Könige 16:5–18, Jesaja 7",
+     "par_en": "Repeats and expands: II Kings 16:5–18, Isaiah 7"
+    },
+    {
+     "ref": "28:5-8",
+     "text": "העונש: המכה והשבי",
+     "text_de": "Die Strafe: Niederlage und Gefangenschaft",
+     "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אָחָז בֶּן יוֹתָם 28:1-27",
+     "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Ahas, des Sohnes Jotams 28:1-27",
+     "orph": 1
+    },
+    {
+     "ref": "28:9-15",
+     "text": "תוכחת עודד והחזרת השבויים לעריהם",
+     "text_de": "Die Mahnrede Odeds und die Rückführung der Gefangenen in ihre Städte",
+     "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אָחָז בֶּן יוֹתָם 28:1-27",
+     "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Ahas, des Sohnes Jotams 28:1-27",
+     "orph": 1
+    },
+    {
+     "ref": "28:16-21",
+     "text": "'ארם מקדם ופלשתים מאחור' תוקפים את ממלכת יהודה, ואחז מבקש סיוע ממלכי אשור",
+     "text_de": "„Aram von Osten und die Philister von Westen“ greifen das Königreich Juda an, und Ahas bittet die Könige von Assur um Hilfe",
+     "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אָחָז בֶּן יוֹתָם 28:1-27",
+     "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Ahas, des Sohnes Jotams 28:1-27",
+     "orph": 1
+    },
+    {
+     "ref": "28:17-19,22-27",
+     "text": "מלחמות האומות ביהודה, חטאיו, מיתתו",
+     "time": "ג'קצ\"ח",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה מ: מלכים ב' טז יט-כ",
+     "text_de": "Kriege der Völker gegen Juda, seine Sünden, sein Tod",
+     "text_en": "Wars of the nations against Judah, his sins, his death",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 16:19–20",
+     "par_en": "Repeats and expands on: II Kings 16:19–20",
+     "time_de": "3198",
+     "time_en": "3198"
+    },
+    {
+     "ref": "28:22-25",
+     "text": "אחז מוסיף חטאים על פשעיו הקודמים",
+     "text_de": "Ahas fügt seinen früheren Vergehen weitere Sünden hinzu",
+     "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אָחָז בֶּן יוֹתָם 28:1-27",
+     "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Ahas, des Sohnes Jotams 28:1-27",
+     "orph": 1
+    },
+    {
+     "ref": "28:26-27",
+     "text": "חתימה",
+     "text_de": "Schluss",
+     "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) אָחָז בֶּן יוֹתָם 28:1-27",
+     "blk_de": "Die Geschichte (Angelegenheiten, Taten) des Ahas, des Sohnes Jotams 28:1-27",
+     "orph": 1
+    }
+   ],
+   "head_de": "Ahas, Sohn Jotams",
+   "head_en": "Ahaz son of Jotham"
+  },
+  {
+   "head": "חזקיהו בן אחז",
+   "items": [
+    {
+     "ref": "29:1-2",
+     "text": "מינויו ודרכיו",
+     "time": "ג'קצ\"ח",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה מ: מלכים ב' יח א-ח",
+     "text_de": "Seine Einsetzung und sein Wandel",
+     "text_en": "His appointment and his ways",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 18:1–8",
+     "par_en": "Repeats and expands on: II Kings 18:1–8",
+     "time_de": "3198",
+     "time_en": "3198",
+     "sub": [
+      {
+       "ref": "29:1-2",
+       "text": "פתיחה",
+       "text_de": "Einleitung",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      }
+     ]
+    },
+    {
+     "ref": "29:3-19",
+     "text": "טיהור המקדש",
+     "text_de": "Reinigung des Tempels",
+     "text_en": "Purification of the Temple",
+     "sub": [
+      {
+       "ref": "29:3-11",
+       "text": "יחזקיהו מדבר על לב הכהנים והלויים לטהר את הבית ולחדש בו את עבודת התמיד",
+       "text_de": "Hiskia redet den Priestern und Leviten zu, das Haus zu reinigen und darin den täglichen Dienst zu erneuern",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "29:12-19",
+       "text": "טהור הבית מכל טמאה",
+       "text_de": "Die Reinigung des Hauses von aller Unreinheit",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      }
+     ]
+    },
+    {
+     "ref": "29:20-36",
+     "text": "הקרבת קרבנות בשמחה ובשירה",
+     "text_de": "Darbringung von Opfern mit Freude und Gesang",
+     "text_en": "Offering sacrifices with joy and song",
+     "sub": [
+      {
+       "ref": "29:20-36",
+       "text": "מעשה המלואים וחנכת הבית והשבת העבודה כתקנה וכסדרה",
+       "text_de": "Die Einsetzung der Priester, die Einweihung des Hauses und die Wiederherstellung des Dienstes nach Vorschrift und Ordnung",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      }
+     ]
+    },
+    {
+     "ref": "30:1-31:1",
+     "text": "הקרבת קרבן פסח",
+     "place": "ירושלים, ערי הארץ",
+     "par": "הציווי: שמות יב יד-כ, ויקרא כג ד-ח, דברים טז א-ח\nראה עוד: יהושע ה י, עזרא ו יט-כב, להלן לה א-יח",
+     "text_de": "Darbringung des Pessachopfers",
+     "text_en": "Offering the Passover sacrifice",
+     "place_de": "Jerusalem, Städte des Landes",
+     "place_en": "Jerusalem, Cities of the Land",
+     "par_de": "Gebot: 2. Mose 12:14–20, 3. Mose 23:4–8, 5. Mose 16:1–8\nSiehe auch: Josua 5:10, Esra 6:19–22, 2 Chronik 35:1–18 (unten)",
+     "par_en": "Commandment: Exodus 12:14–20, Leviticus 23:4–8, Deuteronomy 16:1–8\nSee also: Joshua 5:10, Ezra 6:19–22, II Chronicles 35:1–18 (below)",
+     "sub": [
+      {
+       "ref": "30:1-12",
+       "text": "יחזקיהו מדבר על לב כל שבטי ישראל לעשות את הפסח בירושלים",
+       "text_de": "Hiskia ruft alle Stämme Israels auf, das Passa in Jerusalem zu feiern",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "30:13-21",
+       "text": "פסח יחזקיהו",
+       "text_de": "Das Passa Hiskias",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "30:22-27",
+       "text": "יחזקיהו מדבר על לב הלויים שישכילו את העם ועושה שבעה ימי שמחה נוספים",
+       "text_de": "Hiskia redet den Leviten zu, das Volk zu unterweisen, und hält weitere sieben Freudentage",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "31:1",
+       "text": "עקירת עבודה זרה מיהודה ומישראל",
+       "text_de": "Die Beseitigung des Götzendienstes aus Juda und aus Israel",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      }
+     ]
+    },
+    {
+     "ref": "31:2-21",
+     "text": "תקנות לחיזוק התרומות והמעשרות",
+     "text_de": "Anordnungen zur Stärkung der Abgaben und Zehnten",
+     "text_en": "Ordinances to reinforce the contributions and tithes",
+     "sub": [
+      {
+       "ref": "31:2-19",
+       "text": "יחזקיהו מעמיד את מחלקות הלויים על תקנן ומתקין תקנות חדשות לחלקת מתנות כהנה ולויה",
+       "text_de": "Hiskia stellt die Abteilungen der Leviten wieder ordnungsgemäß auf und erlässt neue Bestimmungen zur Verteilung der Abgaben für Priester und Leviten",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "31:20-21",
+       "text": "צדקת יחזקיהו",
+       "text_de": "Die Frömmigkeit Hiskias",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      }
+     ]
+    },
+    {
+     "ref": "32:1-23",
+     "text": "ביאת סנחריב למלחמה והתשועה מאת ה'",
+     "time": "ט\"ו ניסן ג'רי\"א",
+     "place": "לכיש, ירושלים",
+     "par": "חזרה והרחבה מ: מלכים ב' יח יג - כ כא, ישעיה לו-לט",
+     "text_de": "Sanheribs Kriegszug und die Rettung durch den EWIGEN",
+     "text_en": "Sennacherib's coming to war and the deliverance from the Lord",
+     "place_de": "Lachisch, Jerusalem",
+     "place_en": "Lachish, Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 18:13–20:21, Jesaja 36–39",
+     "par_en": "Repeats and expands on: II Kings 18:13–20:21, Isaiah 36–39",
+     "time_de": "15. Nisan 3211",
+     "time_en": "15 Nisan 3211",
+     "sub": [
+      {
+       "ref": "32:1-8",
+       "text": "יחזקיהו מבצר את ירושלים ואת שאר ערי הממלכה מפני סנחריב",
+       "text_de": "Hiskia befestigt Jerusalem und die übrigen Städte des Reiches gegen Sanherib",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "32:9-19",
+       "text": "שלוחי סנחריב ודברי הגדוף שהשמיעו",
+       "text_de": "Die Gesandten Sanheribs und die Lästerreden, die sie führten",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "32:20-23",
+       "text": "תפלת יחזקיהו וישעיהו ומפלת סנחריב",
+       "text_de": "Das Gebet Hiskias und Jesajas und der Untergang Sanheribs",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      }
+     ]
+    },
+    {
+     "ref": "32:24-33",
+     "text": "חליו, מעשיו ומיתתו",
+     "time": "חלה בי\"ג ניסן ג'רי\"א, מת בשנת ג'רכ\"ו",
+     "place": "ירושלים",
+     "par": "נבואות ע\"ז: ישעיה ז יח - ט ו, י ה-לד, כט א-ה, ל כז-לג, לא ד - לב ח, מה יד-יז, תהלים סח (י\"מ)",
+     "text_de": "Seine Krankheit, seine Taten und sein Tod",
+     "text_en": "His illness, his deeds and his death",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Prophezeiungen darüber: Jesaja 7:18–9:6, Jesaja 10:5–34, Jesaja 29:1–5, Jesaja 30:27–33, Jesaja 31:4–32:8, Jesaja 45:14–17, Psalmen 68 (nach manchen)",
+     "par_en": "Prophecies about this: Isaiah 7:18–9:6, Isaiah 10:5–34, Isaiah 29:1–5, Isaiah 30:27–33, Isaiah 31:4–32:8, Isaiah 45:14–17, Psalms 68 (according to some)",
+     "time_de": "Erkrankte am 13. Nisan 3211, starb im Jahr 3226",
+     "time_en": "Fell ill on 13 Nisan 3211, died in the year 3226",
+     "sub": [
+      {
+       "ref": "32:24",
+       "text": "מחלת יחזקיהו ורפויו",
+       "text_de": "Die Krankheit Hiskias und seine Genesung",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "32:25-26",
+       "text": "החטא וענשו",
+       "text_de": "Die Sünde und ihre Strafe",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "32:27-31",
+       "text": "עשרו של יחזקיהו ומעשיו האחרים",
+       "text_de": "Der Reichtum Hiskias und seine übrigen Taten",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      },
+      {
+       "ref": "32:32-33",
+       "text": "חתימה",
+       "text_de": "Schluss",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) יְחִזְקִיָּהוּ בֶּן אָחָז 29-32",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Hiskias, des Sohnes des Ahas 29-32"
+      }
+     ]
+    }
+   ],
+   "head_de": "Hiskia, Sohn des Ahas",
+   "head_en": "Hezekiah son of Ahaz"
+  },
+  {
+   "head": "מנשה בן חזקיהו",
+   "items": [
+    {
+     "ref": "33:1-9",
+     "text": "מינויו ודרכיו",
+     "time": "ג'רכ\"ז",
+     "place": "ירושלים",
+     "par": "חזרה והרחבה: מלכים ב' כא א-טז",
+     "text_de": "Seine Einsetzung und sein Wandel",
+     "text_en": "His appointment and his ways",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung und Erweiterung: 2 Könige 21:1–16",
+     "par_en": "Repeats and expands: II Kings 21:1–16",
+     "time_de": "3227",
+     "time_en": "3227",
+     "sub": [
+      {
+       "ref": "33:1",
+       "text": "פתיחה",
+       "text_de": "Einleitung",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) מְנַשֶּׁה בֶּן־יְחִזְקִיָּהוּ 33:1-20",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Manasses, des Sohnes Hiskias 33:1-20"
+      },
+      {
+       "ref": "33:2-9",
+       "text": "חטאות מנשה",
+       "text_de": "Die Sünden Manasses",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) מְנַשֶּׁה בֶּן־יְחִזְקִיָּהוּ 33:1-20",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Manasses, des Sohnes Hiskias 33:1-20"
+      }
+     ]
+    },
+    {
+     "ref": "33:10-20",
+     "text": "הגלייתו לבבל ושחרורו, מיתתו",
+     "time": "ג'רל\"ט, ג'רפ\"ב",
+     "place": "בבל, ירושלים",
+     "par": "חזרה והרחבה מ: מלכים ב' כא יז-יח\nנבואות עליו: ירמיה טו ב-ד, יחזקאל ה ח-יז (י\"מ), כב א-טז (י\"מ)",
+     "text_de": "Seine Verbannung nach Babel und seine Freilassung, sein Tod",
+     "text_en": "His exile to Babylon and his release, his death",
+     "place_de": "Babel, Jerusalem",
+     "place_en": "Babylon, Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 21:17–18\nProphezeiungen über ihn: Jeremia 15:2–4, Ezechiel 5:8–17 (nach manchen), Ezechiel 22:1–16 (nach manchen)",
+     "par_en": "Repeats and expands on: II Kings 21:17–18\nProphecies about him: Jeremiah 15:2–4, Ezekiel 5:8–17 (according to some), Ezekiel 22:1–16 (according to some)",
+     "time_de": "3239, 3282",
+     "time_en": "3239, 3282",
+     "sub": [
+      {
+       "ref": "33:10-13",
+       "text": "ענשו ותשובתו",
+       "text_de": "Seine Strafe und seine Umkehr",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) מְנַשֶּׁה בֶּן־יְחִזְקִיָּהוּ 33:1-20",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Manasses, des Sohnes Hiskias 33:1-20"
+      },
+      {
+       "ref": "33:14-17",
+       "text": "מעשי מנשה לאחר שחזר בתשובה",
+       "text_de": "Die Taten Manasses nach seiner Umkehr",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) מְנַשֶּׁה בֶּן־יְחִזְקִיָּהוּ 33:1-20",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Manasses, des Sohnes Hiskias 33:1-20"
+      },
+      {
+       "ref": "33:18-20",
+       "text": "חתימה",
+       "text_de": "Schluss",
+       "blk": "דִּבְרֵי (עִנְיָנֵי, מַעֲשֵׂי) מְנַשֶּׁה בֶּן־יְחִזְקִיָּהוּ 33:1-20",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) Manasses, des Sohnes Hiskias 33:1-20"
+      }
+     ]
+    }
+   ],
+   "head_de": "Manasse, Sohn Hiskias",
+   "head_en": "Manasseh son of Hezekiah"
+  },
+  {
+   "head": "אמון בן מנשה",
+   "items": [
+    {
+     "ref": "33:21-25",
+     "text": "מינויו, דרכיו והריגתו",
+     "time": "ג'רפ\"ג - ג'רפ\"ה",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' כא יט-כו",
+     "text_de": "Seine Einsetzung, sein Wandel und seine Ermordung",
+     "text_en": "His appointment, his ways and his killing",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 21:19–26",
+     "par_en": "Repeats: II Kings 21:19–26",
+     "time_de": "3283–3285",
+     "time_en": "3283–3285"
+    }
+   ],
+   "head_de": "Amon, Sohn Manasses",
+   "head_en": "Amon son of Manasseh"
+  },
+  {
+   "head": "יאשיהו בן אמון",
+   "items": [
+    {
+     "ref": "34:1-2",
+     "text": "מינויו ודרכיו",
+     "time": "ג'רפ\"ה",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' כב א-ב",
+     "text_de": "Seine Einsetzung und sein Wandel",
+     "text_en": "His appointment and his ways",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 22:1–2",
+     "par_en": "Repeats: II Kings 22:1–2",
+     "time_de": "3285",
+     "time_en": "3285",
+     "sub": [
+      {
+       "ref": "34:1-2",
+       "text": "פתיחה",
+       "text_de": "Einleitung",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      }
+     ]
+    },
+    {
+     "ref": "34:3-7",
+     "text": "ביעור ע\"ז מכל הארץ",
+     "time": "ג'רצ\"ז",
+     "place": "ירושלים, ערי הארץ",
+     "par": "חזרה והרחבה: מלכים ב' כג ד-כ, כד",
+     "text_de": "Beseitigung des Götzendienstes aus dem ganzen Land",
+     "text_en": "Eradication of idolatry from the whole Land",
+     "place_de": "Jerusalem, Städte des Landes",
+     "place_en": "Jerusalem, Cities of the Land",
+     "par_de": "Wiederholung und Erweiterung: 2 Könige 23:4–20, 24",
+     "par_en": "Repeats and expands: II Kings 23:4–20, 24",
+     "time_de": "3297",
+     "time_en": "3297",
+     "sub": [
+      {
+       "ref": "34:3-5",
+       "text": "טהור יהודה וירושלים מעבודה זרה",
+       "text_de": "Die Reinigung Judas und Jerusalems vom Götzendienst",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      },
+      {
+       "ref": "34:6-7",
+       "text": "טהור כל ארץ ישראל מעבודה זרה",
+       "text_de": "Die Reinigung des ganzen Landes Israel vom Götzendienst",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      }
+     ]
+    },
+    {
+     "ref": "34:8-19",
+     "text": "חיזוק בדק הבית ומציאת ספר התורה",
+     "time": "ג'ש\"ג",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' כב ג-יא",
+     "text_de": "Instandsetzung des Tempels und Auffinden des Torabuches",
+     "text_en": "Repair of the Temple and the finding of the Torah scroll",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 22:3–11",
+     "par_en": "Repeats: II Kings 22:3–11",
+     "time_de": "3303",
+     "time_en": "3303",
+     "sub": [
+      {
+       "ref": "34:8-13",
+       "text": "חזוק בדקי בית המקדש",
+       "text_de": "Die Verstärkung der Instandsetzungsarbeiten am Tempel",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      },
+      {
+       "ref": "34:14-19",
+       "text": "מציאת ספר התורה הכתוב 'ביד משה'",
+       "text_de": "Die Auffindung des Buches der Tora, geschrieben „durch Mose“",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      }
+     ]
+    },
+    {
+     "ref": "34:20-33",
+     "text": "נבואת חולדה, כריתת ברית",
+     "par": "חזרה על: מלכים ב' כב יב - כג ג",
+     "text_de": "Prophezeiung der Hulda, Schließung des Bundes",
+     "text_en": "Huldah's prophecy, making of a covenant",
+     "par_de": "Wiederholung von: 2 Könige 22:12–23:3",
+     "par_en": "Repeats: II Kings 22:12–23:3",
+     "sub": [
+      {
+       "ref": "34:20-21",
+       "text": "יאשיהו שולח את שריו לדרש בה' בעדו 'ובעד הנשאר בישראל וביהודה'",
+       "text_de": "Josia schickt seine Beamten, um den EWIGEN für ihn zu befragen, „und für den Rest in Israel und Juda“",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      },
+      {
+       "ref": "34:22-28",
+       "text": "נבואת חלדה",
+       "text_de": "Die Weissagung der Hulda",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      },
+      {
+       "ref": "34:29-33",
+       "text": "מעשי כריתת הברית וגמר טהור הארץ מכל עבודה זרה",
+       "text_de": "Der Bundesschluss und die Vollendung der Reinigung des Landes von allem Götzendienst",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      }
+     ]
+    },
+    {
+     "ref": "35:1-19",
+     "text": "הקרבת קרבן פסח",
+     "par": "חזרה והרחבה מ: מלכים ב' כג כא-כג",
+     "text_de": "Darbringung des Pessachopfers",
+     "text_en": "Offering the Passover sacrifice",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 23:21–23",
+     "par_en": "Repeats and expands on: II Kings 23:21–23",
+     "sub": [
+      {
+       "ref": "35:1-19",
+       "text": "פסח יאשיהו",
+       "text_de": "Das Passa Josias",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      }
+     ]
+    },
+    {
+     "ref": "35:20-27",
+     "text": "הריגתו במלחמה עם מצרים",
+     "time": "ג'שט\"ז",
+     "place": "מגידו, ירושלים",
+     "par": "חזרה והרחבה מ: מלכים ב' כג כה-ל\nהזכרה: זכריה יב יא (י\"מ), איכה ד כ (י\"מ)",
+     "text_de": "Sein Tod im Krieg mit Ägypten",
+     "text_en": "His killing in the war with Egypt",
+     "place_de": "Megiddo, Jerusalem",
+     "place_en": "Megiddo, Jerusalem",
+     "par_de": "Wiederholung und Erweiterung von: 2 Könige 23:25–30\nerwähnt: Sacharja 12:11 (nach manchen), Klagelieder 4:20 (nach manchen)",
+     "par_en": "Repeats and expands on: II Kings 23:25–30\nMentioned: Zechariah 12:11 (according to some), Lamentations 4:20 (according to some)",
+     "time_de": "3316",
+     "time_en": "3316",
+     "sub": [
+      {
+       "ref": "35:20-24",
+       "text": "מות יאשיהו",
+       "text_de": "Der Tod Josias",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      },
+      {
+       "ref": "35:25-27",
+       "text": "חתימה",
+       "text_de": "Schluss",
+       "blk": "'דִּבְרֵי' (מַעֲשֵׂי, עִנְיָנֵי) יֹאשִׁיָּהוּ בֶּן אָמוֹן 34-35",
+       "blk_de": "Die Geschichte (Taten, Angelegenheiten) Josias, des Sohnes Amons 34-35"
+      }
+     ]
+    }
+   ],
+   "head_de": "Josia, Sohn Amons",
+   "head_en": "Josiah son of Amon"
+  },
+  {
+   "head": "יהואחז בן יאשיהו",
+   "items": [
+    {
+     "ref": "36:1-4",
+     "text": "מינויו ודרכיו, הגלייתו למצרים",
+     "time": "ג'שט\"ז",
+     "place": "ירושלים, מצרים",
+     "par": "חזרה על: מלכים ב' כג לא-לה\nנבואות עליו: ירמיה כב יא-יב (י\"מ), יחזקאל יט א-ג (י\"מ)",
+     "text_de": "Seine Einsetzung und sein Wandel, seine Verbannung nach Ägypten",
+     "text_en": "His appointment and ways, his exile to Egypt",
+     "place_de": "Jerusalem, Ägypten",
+     "place_en": "Jerusalem, Egypt",
+     "par_de": "Wiederholung von: 2 Könige 23:31–35\nProphezeiungen über ihn: Jeremia 22:11–12 (nach manchen), Ezechiel 19:1–3 (nach manchen)",
+     "par_en": "Repeats: II Kings 23:31–35\nProphecies about him: Jeremiah 22:11–12 (according to some), Ezekiel 19:1–3 (according to some)",
+     "time_de": "3316",
+     "time_en": "3316",
+     "sub": [
+      {
+       "ref": "36:1-4",
+       "text": "'דברי' יהואחז בן יאשיהו",
+       "text_de": "Die Geschichte Joahas', des Sohnes Josias",
+       "blk": "'דִּבְרֵי' (עִנְיָנֵי, מַעֲשֵׂי) בְּנֵי יֹאשִׁיָּהוּ 36:1-21",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) der Söhne Josias 36:1-21"
+      }
+     ]
+    }
+   ],
+   "head_de": "Joahas, Sohn Josias",
+   "head_en": "Jehoahaz son of Josiah"
+  },
+  {
+   "head": "יהויקים בן יאשיהו",
+   "items": [
+    {
+     "ref": "36:5-8",
+     "text": "מינויו ודרכיו, הריגתו",
+     "time": "ג'שט\"ז - ג'שכ\"ז",
+     "place": "ירושלים, בבל",
+     "par": "חזרה והרחבה: מלכים ב' כג לו - כד ז, דניאל א א-ב\nנבואות עליו והרחבה: ירמיה כב יג-יט (י\"מ), כה-כז (י\"מ), לה-לו, מה א - מו יב, יחזקאל יט ה-ט, כג יז-לה (י\"מ)",
+     "text_de": "Seine Einsetzung und sein Wandel, seine Tötung",
+     "text_en": "His appointment and ways, his killing",
+     "place_de": "Jerusalem, Babel",
+     "place_en": "Jerusalem, Babylon",
+     "par_de": "Wiederholung und Erweiterung: 2 Könige 23:36–24:7, Daniel 1:1–2\nProphezeiungen über ihn und Erweiterung: Jeremia 22:13–19 (nach manchen), Jeremia 25–27 (nach manchen), Jeremia 35–36, Jeremia 45:1–46:12, Ezechiel 19:5–9, Ezechiel 23:17–35 (nach manchen)",
+     "par_en": "Repeats and expands: II Kings 23:36–24:7, Daniel 1:1–2\nProphecies about him and expansion: Jeremiah 22:13–19 (according to some), Jeremiah 25–27 (according to some), Jeremiah 35–36, Jeremiah 45:1–46:12, Ezekiel 19:5–9, Ezekiel 23:17–35 (according to some)",
+     "time_de": "3316–3327",
+     "time_en": "3316–3327",
+     "sub": [
+      {
+       "ref": "36:5-8",
+       "text": "'דברי' יהויקים בן יאשיהו",
+       "text_de": "Die Geschichte Jojakims, des Sohnes Josias",
+       "blk": "'דִּבְרֵי' (עִנְיָנֵי, מַעֲשֵׂי) בְּנֵי יֹאשִׁיָּהוּ 36:1-21",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) der Söhne Josias 36:1-21"
+      }
+     ]
+    }
+   ],
+   "head_de": "Jojakim, Sohn Josias",
+   "head_en": "Jehoiakim son of Josiah"
+  },
+  {
+   "head": "יהויכין בן יאשיהו",
+   "items": [
+    {
+     "ref": "36:9-10",
+     "text": "מינויו ודרכיו, הגלייתו לבבל",
+     "time": "ג'שכ\"ז",
+     "place": "ירושלים, בבל",
+     "par": "חזרה והרחבה: מלכים ב' כד ח-יז\nנבואות עליו: ירמיה יג יח-כז, כב יא-יב (י\"מ), יחזקאל יט י-יד (י\"מ)",
+     "text_de": "Seine Einsetzung und sein Wandel, seine Verbannung nach Babel",
+     "text_en": "His appointment and ways, his exile to Babylon",
+     "place_de": "Jerusalem, Babel",
+     "place_en": "Jerusalem, Babylon",
+     "par_de": "Wiederholung und Erweiterung: 2 Könige 24:8–17\nProphezeiungen über ihn: Jeremia 13:18–27, Jeremia 22:11–12 (nach manchen), Ezechiel 19:10–14 (nach manchen)",
+     "par_en": "Repeats and expands: II Kings 24:8–17\nProphecies about him: Jeremiah 13:18–27, Jeremiah 22:11–12 (according to some), Ezekiel 19:10–14 (according to some)",
+     "time_de": "3327",
+     "time_en": "3327",
+     "sub": [
+      {
+       "ref": "36:9-10",
+       "text": "'דברי' יהויכין בן יהויקים",
+       "text_de": "Die Geschichte Jojachins, des Sohnes Jojakims",
+       "blk": "'דִּבְרֵי' (עִנְיָנֵי, מַעֲשֵׂי) בְּנֵי יֹאשִׁיָּהוּ 36:1-21",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) der Söhne Josias 36:1-21"
+      }
+     ]
+    }
+   ],
+   "head_de": "Jojachin, Sohn Josias",
+   "head_en": "Jehoiachin son of Josiah"
+  },
+  {
+   "head": "צדקיהו בן יאשיהו",
+   "items": [
+    {
+     "ref": "36:11-16",
+     "text": "מינויו ודרכיו, חטאי העם",
+     "time": "ג'שכ\"ז",
+     "place": "ירושלים",
+     "par": "חזרה על: מלכים ב' כד יח-כ\nנבואות עליו: ירמיה כא א - כב יב (י\"מ), כד, כז, לד, יחזקאל יז ה-יד (י\"מ), כג יז-לה (י\"מ)",
+     "text_de": "Seine Einsetzung und sein Wandel, Sünden des Volkes",
+     "text_en": "His appointment and ways, the sins of the people",
+     "place_de": "Jerusalem",
+     "place_en": "Jerusalem",
+     "par_de": "Wiederholung von: 2 Könige 24:18–20\nProphezeiungen über ihn: Jeremia 21:1–22:12 (nach manchen), Jeremia 24, Jeremia 27, Jeremia 34, Ezechiel 17:5–14 (nach manchen), Ezechiel 23:17–35 (nach manchen)",
+     "par_en": "Repeats: II Kings 24:18–20\nProphecies about him: Jeremiah 21:1–22:12 (according to some), Jeremiah 24, Jeremiah 27, Jeremiah 34, Ezekiel 17:5–14 (according to some), Ezekiel 23:17–35 (according to some)",
+     "time_de": "3327",
+     "time_en": "3327",
+     "sub": [
+      {
+       "ref": "36:11-13",
+       "text": "'דברי' צדקיהו בן יאשיהו",
+       "text_de": "Die Geschichte Zidkijas, des Sohnes Josias",
+       "blk": "'דִּבְרֵי' (עִנְיָנֵי, מַעֲשֵׂי) בְּנֵי יֹאשִׁיָּהוּ 36:1-21",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) der Söhne Josias 36:1-21"
+      },
+      {
+       "ref": "36:14-21",
+       "text": "סכום דברי החטא והענש",
+       "text_de": "Zusammenfassung der Geschichte von Sünde und Strafe",
+       "blk": "'דִּבְרֵי' (עִנְיָנֵי, מַעֲשֵׂי) בְּנֵי יֹאשִׁיָּהוּ 36:1-21",
+       "blk_de": "Die Geschichte (Angelegenheiten, Taten) der Söhne Josias 36:1-21"
+      }
+     ]
+    },
+    {
+     "ref": "36:17-21",
+     "text": "חורבן בית המקדש, גלות בבל",
+     "time": "ט' באב ג'של\"ח",
+     "place": "ירושלים, בבל",
+     "par": "חזרה והרחבה: מלכים ב' כה א-כא, ירמיה נב א-ל\nנבואות ע\"ז: ויקרא כו יד-מו, דברים כח טו-סח, ירמיה לב א-ה, יחזקאל יב א-טז, תהלים עט (י\"מ), קלז\nקינות על החורבן: מגילת איכה",
+     "text_de": "Zerstörung des Tempels, Babylonisches Exil",
+     "text_en": "Destruction of the Temple, Babylonian exile",
+     "place_de": "Jerusalem, Babel",
+     "place_en": "Jerusalem, Babylon",
+     "par_de": "Wiederholung und Erweiterung: 2 Könige 25:1–21, Jeremia 52:1–30\nProphezeiungen darüber: 3. Mose 26:14–46, 5. Mose 28:15–68, Jeremia 32:1–5, Ezechiel 12:1–16, Psalmen 79 (nach manchen), Psalmen 137\nKlagen über die Zerstörung: Klagelieder",
+     "par_en": "Repeats and expands: II Kings 25:1–21, Jeremiah 52:1–30\nProphecies about this: Leviticus 26:14–46, Deuteronomy 28:15–68, Jeremiah 32:1–5, Ezekiel 12:1–16, Psalms 79 (according to some), Psalms 137\nLaments over the destruction: Lamentations",
+     "time_de": "9. Aw 3338",
+     "time_en": "9 Av 3338"
+    }
+   ],
+   "head_de": "Zidkija, Sohn Josias",
+   "head_en": "Zedekiah son of Josiah"
+  },
+  {
+   "head": "חיתום",
+   "items": [
+    {
+     "ref": "36:22-23",
+     "text": "רשות כורש לבנות את בית המקדש",
+     "time": "ג'ש\"צ",
+     "place": "בבל",
+     "par": "חזרה על והרחבה: עזרא א",
+     "text_de": "Erlaubnis des Kyros zum Bau des Tempels",
+     "text_en": "Cyrus's authorization to build the Temple",
+     "place_de": "Babel",
+     "place_en": "Babylon",
+     "par_de": "Wiederholung und Erweiterung von: Esra 1",
+     "par_en": "Repeats and expands on: Ezra 1",
+     "time_de": "3390",
+     "time_en": "3390"
+    }
+   ],
+   "head_de": "Abschluss",
+   "head_en": "Conclusion"
+  }
+ ],
+ "title_de": "Inhalt des Buches 2 Chronik",
+ "title_en": "Contents of the Book of II Chronicles",
+ "note_de": "Abgeschrieben aus Fotos einer Übersichtstabelle. Kapitel- und Verszählung sowie Daten (jüdische Zählung) wie in der Vorlage gedruckt. Unterpunkte aus der Gliederung von „Da'at Mikra“ (Teilpunkte mit Versangaben, mit Hinweis auf den jeweiligen Abschnitt) ergänzt und ins Deutsche übersetzt.",
+ "note_en": "Transcribed from photos of a summary table. Chapter and verse numbering and dates (Jewish reckoning) as printed in the source. Sub-points from the Da'at Mikra outlines (parts with verse references, labelled with their section) added; German translation."
+}
