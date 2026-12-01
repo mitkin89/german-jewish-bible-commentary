@@ -80,6 +80,10 @@ Original notices are preserved: 58 files are marked Public Domain, 3 `unknown`, 
 Use [CITATION.cff](CITATION.cff) and cite the commit or released version used. Credit the original translators and editions as well as the collection editor. The first release is version **1.0.0**. Archived release: [10.5281/zenodo.24532254](https://doi.org/10.5281/zenodo.24532254).
 
 
+## Changes in 1.1.1 (2026-12-01)
+
+- Zenodo metadata (`.zenodo.json`) now gives the correct version; content unchanged from 1.1.0.
+
 ## Changes in 1.1.0 (2026-12-01)
 
 - Synchronize the Safran-derived files and source references with commit e4f755c, including older citation spellings, Mishnah references without an M prefix, folio/column citations and Midrash forms.

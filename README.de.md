@@ -80,6 +80,10 @@ Die ursprünglichen Angaben bleiben erhalten: 58 Textdateien sind als Public Dom
 Bitte [CITATION.cff](CITATION.cff) verwenden und den benutzten Commit oder die veröffentlichte Version nennen. Neben dem Herausgeber der Sammlung sind die ursprünglichen Übersetzer und Ausgaben zu würdigen. Die erste Veröffentlichung ist Version **1.0.0**. Archivierte Version: [10.5281/zenodo.24532254](https://doi.org/10.5281/zenodo.24532254).
 
 
+## Änderungen in 1.1.1 (2026-12-01)
+
+- Zenodo-Metadaten (`.zenodo.json`) mit richtiger Versionsangabe; Inhalt wie 1.1.0.
+
 ## Änderungen in 1.1.0 (2026-12-01)
 
 - Quellenverweise mit Safran e4f755c synchronisiert: ältere Zitationsschreibungen, Mischna ohne vorangestelltes M sowie Blatt-/Spalten- und Midraschangaben.
