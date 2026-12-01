@@ -56,7 +56,7 @@ Dies ist **kein vollständiges manuelles Korrektorat jedes Satzes gegen seine Dr
 
 ## Nachvollziehbarkeit
 
-Der Safran-Anteil beruht auf Commit [`e4f755c`](https://github.com/mitkin89/Safran/commit/e4f755c629c9cb6ee380d350359d413b9f8942ab), Unterordner `app/`. [manifest.json](manifest.json) enthält SHA-256-Prüfsummen aller Quelleingaben und aller 851 exportierten Dateien.
+Der Safran-Anteil beruht auf Commit [`e4f755c`](https://github.com/mitkin89/Safran/commit/e4f755c629c9cb6ee380d350359d413b9f8942ab), Unterordner `app/`. [manifest.json](manifest.json) enthält SHA-256-Prüfsummen aller Quelleingaben und aller 854 exportierten Dateien.
 
 Eine eigenständige Kopie lässt sich mit Python ab Version 3.9 prüfen; Safran und Netzwerkzugriff sind dafür nicht erforderlich:
 
