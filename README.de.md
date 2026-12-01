@@ -56,7 +56,7 @@ Dies ist **kein vollständiges manuelles Korrektorat jedes Satzes gegen seine Dr
 
 ## Nachvollziehbarkeit
 
-Der Safran-Anteil beruht auf Commit [`47c3a2f`](https://github.com/mitkin89/Safran/commit/47c3a2fd1aac61c3c53b9f9e4c9b1d7a8f30b198), Unterordner `app/`. [manifest.json](manifest.json) enthält SHA-256-Prüfsummen aller Quelleingaben und aller 851 exportierten Dateien.
+Der Safran-Anteil beruht auf Commit [`e4f755c`](https://github.com/mitkin89/Safran/commit/e4f755c629c9cb6ee380d350359d413b9f8942ab), Unterordner `app/`. [manifest.json](manifest.json) enthält SHA-256-Prüfsummen aller Quelleingaben und aller 851 exportierten Dateien.
 
 Eine eigenständige Kopie lässt sich mit Python ab Version 3.9 prüfen; Safran und Netzwerkzugriff sind dafür nicht erforderlich:
 
@@ -78,3 +78,10 @@ Der Safran-Export akzeptiert ausschließlich getrackte öffentliche Quellen und 
 Die ursprünglichen Angaben bleiben erhalten: 58 Textdateien sind als Public Domain gekennzeichnet, 3 als `unknown`; bei 204 fehlt ein Lizenzfeld. Neue redaktionelle Aufbereitung und Dokumentation stehen unter CC BY 4.0, Skripte unter MIT. Diese Angaben ersetzen keine bestehenden Rechte an den Quellen. Einzelheiten stehen in [LICENSE.md](LICENSE.md).
 
 Bitte [CITATION.cff](CITATION.cff) verwenden und den benutzten Commit oder die veröffentlichte Version nennen. Neben dem Herausgeber der Sammlung sind die ursprünglichen Übersetzer und Ausgaben zu würdigen. Die erste Veröffentlichung ist Version **1.0.0**. Archivierte Version: [10.5281/zenodo.24532254](https://doi.org/10.5281/zenodo.24532254).
+
+
+## Änderungen in 1.1.0 (2026-12-01)
+
+- Quellenverweise mit Safran e4f755c synchronisiert: ältere Zitationsschreibungen, Mischna ohne vorangestelltes M sowie Blatt-/Spalten- und Midraschangaben.
+- Archivierte Interlinear-Werkzeuge und Quellendokumentation aktualisiert; vorhandene Mitwirkendenporträts eingebunden.
+- Standalone-Prüfung bestanden: 265 Texte, 507 eingebettete Abbildungen, 75.585 ausgerichtete Verse und 1.027.683 Wortgruppen; 854 exportierte Dateien geprüft.

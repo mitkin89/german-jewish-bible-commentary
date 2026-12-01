@@ -56,7 +56,7 @@ This is **not a complete manual line-by-line collation of every text against pri
 
 ## Reproducibility
 
-The Safran portion is pinned to commit [`47c3a2f`](https://github.com/mitkin89/Safran/commit/47c3a2fd1aac61c3c53b9f9e4c9b1d7a8f30b198), source subdirectory `app/`. [manifest.json](manifest.json) records SHA-256 hashes of all source inputs and all 851 exported files.
+The Safran portion is pinned to commit [`e4f755c`](https://github.com/mitkin89/Safran/commit/e4f755c629c9cb6ee380d350359d413b9f8942ab), source subdirectory `app/`. [manifest.json](manifest.json) records SHA-256 hashes of all source inputs and all 854 exported files.
 
 Validate a standalone checkout using Python 3.9 or newer, without Safran or network access:
 
@@ -78,3 +78,9 @@ The Safran export accepts only tracked public source files and rejects modified 
 Original notices are preserved: 58 files are marked Public Domain, 3 `unknown`, and 204 have no source license field. New editorial preparation and documentation are CC BY 4.0; scripts are MIT. These terms do not replace underlying source-specific rights. See [LICENSE.md](LICENSE.md).
 
 Use [CITATION.cff](CITATION.cff) and cite the commit or released version used. Credit the original translators and editions as well as the collection editor. The first release is version **1.0.0**. Archived release: [10.5281/zenodo.24532254](https://doi.org/10.5281/zenodo.24532254).
+
+
+## Changes in 1.1.0 (2026-12-01)
+
+- Synchronize the Safran-derived files and source references with commit e4f755c, including older citation spellings, Mishnah references without an M prefix, folio/column citations and Midrash forms.
+- Retain the documented edition selection, source-specific rights, reference structure and unresolved editorial limitations. Standalone validation passes.
