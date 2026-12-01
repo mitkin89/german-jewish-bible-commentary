@@ -2,6 +2,112 @@
 
 **English** · [Deutsch](SOURCES.de.md)
 
+## Mishnaic morphology pilot: Berakhot
+
+Original automatic candidate analyses for the pointed Be’eri edition based on
+Kaufmann A50, limited to Berakhot 1–9 (57 mishnah units, 2,159 running-word
+positions). Grammatical sources: M. H. Segal, *A Grammar of Mishnaic Hebrew*
+(Oxford 1927), and Miguel Pérez Fernández, *An Introductory Grammar of Rabbinic
+Hebrew*, trans. John Elwolde (Brill 1997). Verified citations, original rules,
+lexical candidates and tests: `tools/mishnah-morph/`. The books and uploaded PDFs
+are not redistributed. Hebrew surface forms from Safran's Bavli lexicon are
+additional lexical hints, not transferred contextually reviewed Mishnah tags.
+
+Source text and vowels remain unchanged, with alternative candidates retained.
+Coverage is not an accuracy measure. Readable user-provided Accordance MISH-T
+4.3 screenshots were compared across all 57 Berakhot units (chapters 1–9):
+2,159 source positions examined, 2,153 grammatically comparable, 1,885
+compatible candidates, 268 strict feature or convention differences,
+five wording variants and one source-only word. This is not an accuracy score
+and the differences are not automatically errors. A separate assessment accounts for 47 through documented class/headword conventions; The subsequent review covers all 226 residual positions: 167 conventions, 46 retained with support, twelve corrected and one unresolved (after a second grammar-based pass on 29 November 2026). Four suffix positions were
+confirmed by word details; 205 lack separately visible suffix tags, including
+three מצותן occurrences with form-level 3mp evidence. No Accordance module or
+private reference transcription is distributed. Card meanings are original
+editorial glosses or visibly labelled biblical glosses from `oshb-lemmas.js`,
+not validated contextual translations.
+
+## Kaufmann A50 Berakhot: pointing read from the manuscript images
+
+*Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images* is a
+separate Berakhot edition. Its letters are the unchanged Digital Mishnah
+transcription (CC BY 4.0). All vowel signs were read from the Kaufmann page
+images (archive.org): 470 letters decided by eye on enlarged crops (330 by Igor
+Mendel Itkin, 140 by Claude) and 2,367 automatic mark readings accepted only
+where a comparison edition, used solely as a check, has the same vowel on the
+same letter; 2,781 vowel signs on 8,457 letters. No reference edition supplied
+any vowel. Dagesh, shin/sin dots, holam and all undecided letters stay
+unpointed. Decisions and build: `tools/mishnah/kaufmann-image-pointing/`.
+Word cards for this edition carry Safran’s own Be’eri-based candidate analyses
+over to the same diplomatic word positions (2,073 of 2,171 tokens; spelling or
+abbreviation differences are aligned by consonants). The Kaufmann pointing can
+differ from Be’eri’s; the analyses remain candidates. Build:
+`tools/mishnah/build_kaufmann_image_morph.cjs`.
+
+Mishnah Peah has the same kind of edition (fol. 5r–9v): so far only the 2,417
+automatic readings confirmed in the same way; the visual review of the remaining
+positions is in progress (`tools/mishnah/kaufmann-image-pointing/peah/`).
+The same procedure covers the other nine tractates of Seder Zeraim (Demai to
+Bikkurim, fol. 10r–42v): 20,454 automatic readings confirmed by comparison;
+visual review of the remaining positions is in progress.
+Seder Moed (Shabbat to Moed Katan, fol. 42v–84r) follows the same procedure:
+29,222 automatic readings confirmed by comparison. Folio 63v (Yoma 4:2–5:2) is
+missing from the archive.org scan set, so those positions have no image
+reading.
+The abbreviation ר׳ (רבי) is pointed with segol throughout these editions, an
+editorial rule confirmed by the reviewer after all 44 image decisions on this
+abbreviation showed segol. Likewise the final letters ם ן ף ץ and ה at the end of a word are left without a vowel by editorial rule (decidedBy "rule"), confirmed by the reviewer after a sample of image decisions without a counter-example. The abbreviations חכמ׳ and וחכמ׳ (and the short forms חכ׳ / וחכ׳) are pointed חֲכָמ׳ / וַחֲכָמ׳ by the same kind of rule, following the reviewer's image decisions (one exception each for ו and כ, which are kept). Further rules of this kind: אמ׳ / ואמ׳ as אָמַ׳, אומ׳ / ואומ׳ as (וְ)אוֹמֵ׳, and a holam read on the letter before ו is placed on the ו (holam male), as the reviewer directed. Sixteen frequent words (e.g. יהושע, עקיבה, אבל, הרי, אין, אפילו, גמליא׳, שנ׳) are pointed uniformly at the remaining open positions where all earlier decisions agreed, with at most one exception. The final or quiescent letters of על, את, אלא, עליה, חייב, אין, מפני and עד stay without a vowel by rule, after a reviewer sample of 48 positions that all showed none. A patah that the image shows just before a word-final ח or ע counts as agreeing with the comparison edition when that edition has the patah furtivum under the guttural; it is placed under the guttural. For words the earlier transfer could not place (different spelling or word division in the manuscript), the comparison is a letter-by-letter alignment with the Accordance text supplied by the reviewer; there an automatic reading is accepted only when the image classifier agrees as well (739 positions). The Accordance text itself is not part of this repository. Holam and shureq, which the first detector did not look for (it searched below the letters only), come from a second detector for dots above the letter and inside the vav; they are accepted only where the comparison text has the same sign on the same letter (8,394 holam, 4,632 shureq; dotDetector: true).
+
+A further 1,549 positions in Zeraim and Moed come from an image classifier trained on
+the reviewer's decisions. They are accepted only where the comparison edition has the
+same vowel on the same letter (decidedBy "model"; about 98–99% correct for patah and qamats in cross-validation; schwa, segol, hatef patah and hiriq were adopted after a reviewer sample of 44 positions with no error, tsere and “no vowel” were not).
+
+## Kaufmann A50: manuscript evidence on the word
+
+In the Digital-Mishnah-based Kaufmann editions (pointing read from the images,
+vocalized after Be’eri, diplomatic scaffold) words with an entry in the
+Digital Mishnah transcription carry a subtle colour; their card lists it:
+corrections and additions with place and hand (the second hand of Kaufmann is
+the pointer), letters implied by the pointer, deleted letters, abbreviations
+with their expansion, line fillers (not words), damage, gaps, uncertain
+readings, the editors’ notes (in English, as transcribed), ligatures and other
+letter forms, blank spaces and numerals. The reading text keeps the corrected
+version. Words that the TEI split by mere line layout (אד ם, ישרא ל) are joined
+(1,248 places, each checked against the Be’eri word forms; 53 stay word
+boundaries); transposition marks and alternative letters (ס/ם) appear on the
+card only. All vowel decisions moved with their letters. Colours: brown correction, grey damage, blue abbreviation, violet
+note, green script feature. The same labels appear in the Kaufmann, Parma and
+Cambridge comparison rows. Builder: `tools/mishnah/build_kaufmann_notes.cjs`.
+
+## Kaufmann A50: interlinear reading and word cards in Zeraim and Moed
+
+The image-pointing Kaufmann edition is the reading line of the interlinear view in all 23 Zeraim and Moed
+tractates: Kaufmann (Digital Mishnah), Parma and Cambridge stand word by word beneath it. Its words
+carry word cards with Safran’s own candidate analyses at 39,570 of 50,884 word positions (78 %),
+carried to each aligned position; the Moed analyses were extended with Safran’s rule and dictionary
+engine (4,395 further forms). Candidates only, not reviewed. Builder:
+`tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`. Grammar rules after Segal and Pérez Fernández: no singular in -י with a 3rd-plural suffix for words ending in -ים/-ין (Segal §§71–72; PF Unit 4.4–9); construct state for an article-less masculine noun before a noun (Segal §§379–381; PF Unit 11.2–5).
+
+Ma’agarim (Historical Dictionary Project, Academy of the Hebrew Language): for 4,277 Moed word positions the reviewer looked up Ma’agarim’s analysis of the Kaufmann Mishnah at that passage (`tools/mishnah-morph/maagarim-moed-evidence.json`, built by `maagarim-evidence.py`; only lemma, homonym, gloss, stem/tense and the passage link are kept). In the image-pointing reading editions, Safran candidates that agree with Ma’agarim’s lemma (and stem/tense) are kept, others give way to forms built from Ma’agarim’s lemma; person, gender, number, state and prefixes are read from the word form (`tools/mishnah-morph/maagarim.cjs`). The word card shows the Ma’agarim lemma with a link to the passage. A word form that the reviewer looked up at two or more passages with one and the same result is also filled at its other passages where Safran has no candidate (other spellings are not pooled, since ו/י often mark a different form). Words still without analysis are taken from Krauss, *Griechische und lateinische Lehnwörter* II, where the article for that headword cites the very passage (`tools/mishnah-morph/krauss-loanwords.cjs`); the card then shows the Greek form Krauss gives.
+
+## Vocalized Kaufmann-based Mishnah
+
+**No longer in the library since 30 Nov 2026:** the Be’eri edition (63 tractates) and the Berakhot edition “vocalized after Be’eri” are no longer shown or shipped with the app; copies already imported are removed at the next start. Be’eri remains only an internal basis for the word analyses and the word-boundary check. The Kaufmann editions (image pointing, diplomatic scaffold) stay.
+
+All 63 tractates (525 chapters, 4,192 mishnah segments) of *Mishnah based on the
+Kaufmann manuscript, edited by Dan Be’eri* are bundled as a separate Hebrew
+edition. Digital text: [Sefaria](https://www.sefaria.org/digitized-by-sefaria).
+The [original edition by Rabbi Dan Be’eri](https://archive.org/details/MishnaCorrectedKaufman00WHOLE)
+is licensed **CC BY-SA 3.0**. This is an edited reading based on Kaufmann A50,
+including corrections, supplements and conventional numbering, rather than a
+diplomatic transcription. Its supplemental sixth chapter of Avot is retained.
+The separate Digital Mishnah Berakhot transcription is unaffected.
+
+Text, vowels, editorial marks and notes are retained unchanged from explicitly
+named exports, without merging editions or generating vocalization. License
+metadata are normalized to the original edition's CC BY-SA 3.0; Sefaria's
+original metadata (61 PD; Ta’anit and Avot `unknown`) are also retained. Source
+URLs, hashes, importer and coverage report: `tools/kaufmann/`.
+
 ## Sefaria source and licenses
 
 Greek **Testaments of the Twelve Patriarchs, Pseudo-Phocylides, 3 Baruch and eight Enoch witnesses**: [Online Critical Pseudepigrapha](https://github.com/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha), **CC BY 4.0**; the Testaments additionally retain the Greek Wikisource **CC BY-SA 4.0** notice and its provisional, uncollated text status. Stanza 1.11.0 / Stanford NLP Group supplies a separately distributed automatic analysis layer (Perseus POS, PROIEL lemmas) under **CC BY-NC-SA 4.0**; the matching OGA 0.2.0 entries retain **CC BY-SA 4.0**. No model weights are bundled. Original word forms, fragments, native numbering and witness alternatives remain; no German text changes. Full bibliography, model/training-data notices and modifications: [LICENSE-PSEUDEPIGRAPHA.md](LICENSE-PSEUDEPIGRAPHA.md); exact revisions and per-passage coverage: [tools/pseudepigrapha/README.md](tools/pseudepigrapha/README.md).
@@ -63,7 +169,9 @@ Source and license: Original work of the Open Scriptures Hebrew Bible, <https://
 
 - **Levy's dictionaries** – Jacob Levy, *Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim* (vols. 1–4, 2nd ed. Berlin/Vienna 1924, with the supplements of Fleischer and Goldschmidt) and *Chaldäisches Wörterbuch über die Targumim* (vols. 1–2), public domain; own transcription from page images in eScriptorium with Claude (2026), abbreviations and references marked by script (`tools/levy-talmud/`, `tools/levy-targum/`). Also published as a dataset of its own: [mitkin89/levy-dictionaries](https://github.com/mitkin89/levy-dictionaries), DOI [10.5281/zenodo.24465108](https://doi.org/10.5281/zenodo.24465108) (CC BY 4.0).
 - **Krauss** – Samuel Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*, part II (Berlin 1899, with notes by Immanuel Löw) and *Talmudische Archäologie* (vols. I–III, Leipzig 1910–1912, scans of the Getty Research Institute on the Internet Archive), public domain; own transcription from page images in eScriptorium with Claude (2026), abbreviations and references marked by script. Also published as a dataset of its own: [mitkin89/krauss-works](https://github.com/mitkin89/krauss-works), DOI [10.5281/zenodo.24465261](https://doi.org/10.5281/zenodo.24465261) (CC BY 4.0).
+- **Löw** – Immanuel Löw, *Die Flora der Juden*, vol. I: Kryptogamae, Acanthaceae–Graminaceae (Veröffentlichungen der Alexander Kohut Memorial Foundation IV, Vienna and Leipzig 1926/1928) vol. II: Iridaceae–Papilionaceae (ibid. vol. II, 1924) vol. III: Pedaliaceae–Zygophyllaceae (ibid. vol. III, 1924) and vol. IV: summary, addenda, corrigenda, indexes (ibid. vol. VI, Vienna 1934; scan of the Universitätsbibliothek J. C. Senckenberg, Frankfurt a. M.), public domain; own transcription from page images in eScriptorium with Claude (2026), not proofread (uncertain readings marked [?], Syriac unchecked). Abbreviations resolved on hover, citations linked; the citations appear under “Everything on this passage” in the box “Flora of the Jews (Löw)”. The plant-name indexes of vol. IV are also included as a dictionary (“Löw, Flora der Juden – Pflanzennamen”), each name linked to its passages in vols. I–IV. A second dictionary, “Löw, Flora der Juden – Pflanzen-Steckbriefe”, holds 399 plant profiles (names in all languages, Löw’s identification, link to the article) compiled with Claude from Löw’s text, not proofread.
 - **Hamburger** – Jacob Hamburger, *Real-Encyclopädie für Bibel und Talmud* (Abtheilung I, 2nd ed. 1884; Abtheilung II, 1883; supplement volumes I–VI, 1886–1901), public domain; own transcription from the BSB scans (supplement volumes V–VI from the Internet Archive) in eScriptorium with Claude (2026), abbreviations and references marked by script. Also published as a dataset of its own: [mitkin89/hamburger-realencyclopaedie](https://github.com/mitkin89/hamburger-realencyclopaedie), DOI [10.5281/zenodo.24465434](https://doi.org/10.5281/zenodo.24465434) (CC BY 4.0).
+- **Hoffmann, word explanations** – footnotes of David Hoffmann's German Mishnah translation (*Mischnajot mit deutscher Übersetzung und Erklärung*, Berlin 1887–1933), public domain; Seder Zeraim, taken from Sefaria; the footnotes that explain a Hebrew headword are extracted by `tools/mishnah-commentary/build-hoffmann-glosses.cjs` and shipped as a small dictionary.
 - **German Talmud translations** – Lazarus Goldschmidt's complete translation of the Babylonian Talmud (Berlin 1929–1936; public domain, digitized for Sefaria in 2021) and the 19th-century translations of Pinner (1842), Sammter (1876), Rawicz (1883–1908) and Straschun (1883), public domain; the 19th-century texts are own transcriptions from page images with Claude (2026). Also published as a dataset of its own: [mitkin89/german-talmud-translations](https://github.com/mitkin89/german-talmud-translations), DOI [10.5281/zenodo.24466136](https://doi.org/10.5281/zenodo.24466136) (Goldschmidt CC0, otherwise CC BY 4.0).
 - **Mendelssohn** – Moses Mendelssohn's Pentateuch: the Biur and the Taitsch (*Netivot ha-Shalom*, Vienna 1795) and the German translation in Latin script (Dessau 1815), public domain; own transcription from page images in eScriptorium with Claude (2026), with a word alignment of the Dessau text. Also published as a dataset of its own: [mitkin89/mendelssohn-pentateuch](https://github.com/mitkin89/mendelssohn-pentateuch), DOI [10.5281/zenodo.24466528](https://doi.org/10.5281/zenodo.24466528) (CC BY 4.0).
 
@@ -93,3 +201,5 @@ The interface is available in German, English and Hebrew (⋯ menu → Sprache /
 ## License of this project
 
 The source code of this app is released under the [MIT License](../LICENSE).
+
+Mishnah–Tosefta parallels (all tractates except the reviewed Berakhot pilot): link references from Digital Mishnah `standoff/mtalignment` (umd-mith/mishnah-data, commit 39389be, CC BY 4.0; 7,837 links), placed on the Kaufmann words and, automatically, in the public-domain Tosefta (mechon-mamre via Sefaria, `tools/mishnah/sources/tosefta-public-domain-all.json.gz`; 7,722 passages found, with match score and highlighted words). Built by `tools/mishnah/build_tosefta.py`; no Digital Mishnah reference-text transcription is redistributed.

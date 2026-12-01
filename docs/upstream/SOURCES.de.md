@@ -2,6 +2,125 @@
 
 [English](SOURCES.md) · **Deutsch**
 
+## Morphologie-Pilot für Mischna Berakhot
+
+Eigene automatische Analysekandidaten für die vokalisierte Kaufmann-Lesefassung
+(Dan Be’eri), ausschließlich Berakhot 1–9: 57 Mischnajot, 2.159 laufende
+Wortpositionen. Regelgrundlage: M. H. Segal, *A Grammar of Mishnaic Hebrew*
+(Oxford 1927), und Miguel Pérez Fernández, *An Introductory Grammar of Rabbinic
+Hebrew*, übers. John Elwolde (Brill 1997). Geprüfte Grammatikstellen, eigene
+Regelimplementierung und lexikalische Kandidaten: `tools/mishnah-morph/`.
+Die Bücher und hochgeladenen PDFs werden nicht mitgeliefert. Hebräische Formen
+von Safrans Bavli-Lexikon dienen als zusätzliche lexikalische Hinweise; dessen
+kontextuelle Bestimmungen werden nicht zu geprüften Mischna-Analysen erklärt.
+
+Der Pilot bewahrt Wortlaut und Vokalisation; mehrere mögliche Bestimmungen
+bleiben sichtbar. Die Abdeckung ist keine Genauigkeitsangabe. Lesbare Accordance-Screenshots
+MISH-T 4.3 wurden über alle 57 Mischnajot von Berakhot (Kapitel 1–9) verglichen:
+2.159 Quellwortpositionen untersucht, 2.153 grammatisch vergleichbar,
+1.885 mit sichtbaren Angaben vereinbare Kandidaten, 268 strenge Merkmals- oder
+Konventionsunterschiede, fünf Wortlautvarianten und ein nur bei Be’eri
+vorhandenes Wort. Dies ist keine Genauigkeitsquote; die Unterschiede sind
+nicht automatisch Fehler. Eine gesonderte Bewertung erklärt davon 47 durch belegte Wortart- oder Lemmakonventionen; Der anschließende Durchgang prüft alle 226 Reststellen: 167 Konventionen, 46 beleggestützt beibehaltene Analysen, zwölf Korrekturen und eine unentscheidbare Stelle (nach einem zweiten grammatischen Durchgang am 29. November 2026). Vier Suffixpositionen sind durch Wortdetails
+bestätigt; 205 haben keinen separat sichtbaren Suffix-Tag, darunter drei
+מצותן-Vorkommen mit Formnachweis (3mp). Accordance-Modul und private
+Referenztranskription werden nicht verteilt. Kurzbedeutungen in Wortkarten
+sind eigene redaktionelle Glossen oder sichtbar als biblisch gekennzeichnete
+Bedeutungen aus `oshb-lemmas.js`, keine geprüften Kontextübersetzungen.
+
+## Kaufmann A50 Berakhot: Punktierung nach den Handschriftenbildern
+
+*Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images* ist
+eine eigene Berakhot-Fassung. Die Buchstaben sind die unveränderte Transkription
+der Digital Mishnah (CC BY 4.0). Alle Vokalzeichen stammen aus den
+Kaufmann-Seitenbildern (archive.org): 470 Buchstaben wurden an vergrößerten
+Ausschnitten von Hand entschieden (330 von Igor Mendel Itkin, 140 von Claude),
+dazu 2.367 automatisch erkannte Zeichen, die nur übernommen wurden, wo eine
+Vergleichsausgabe – allein als Prüfwerkzeug – am selben Buchstaben denselben
+Vokal hat; zusammen 2.781 Vokalzeichen bei 8.457 Buchstaben. Keine
+Vergleichsausgabe hat Vokale beigesteuert. Dagesch, Schin-/Sin-Punkte, Cholem
+und alle nicht entschiedenen Buchstaben bleiben unpunktiert. Entscheidungen und
+Aufbau: `tools/mishnah/kaufmann-image-pointing/`.
+Die Wortkarten dieser Fassung übernehmen Safrans eigene, auf Be’eri gestützte
+Analysekandidaten an denselben diplomatischen Wortpositionen (2.073 von 2.171
+Wörtern; abweichende Schreibung und Abkürzungen über die Konsonanten
+zugeordnet). Die Kaufmann-Punktierung kann von Be’eri abweichen; die Analysen
+bleiben Kandidaten. Aufbau: `tools/mishnah/build_kaufmann_image_morph.cjs`.
+
+Für Mischna Peah gibt es dieselbe Art Fassung (fol. 5r–9v): bisher nur die
+2.417 automatisch erkannten und ebenso bestätigten Zeichen; die Prüfung der
+übrigen Stellen am Bild läuft (`tools/mishnah/kaufmann-image-pointing/peah/`).
+Dasselbe Verfahren deckt die übrigen neun Traktate von Seder Seraim ab (Demai
+bis Bikkurim, fol. 10r–42v): 20.454 automatisch erkannte und durch Vergleich
+bestätigte Zeichen; die Prüfung der übrigen Stellen am Bild läuft.
+Seder Moed (Schabbat bis Moed Katan, fol. 42v–84r) folgt demselben Verfahren:
+29.222 automatisch erkannte und durch Vergleich bestätigte Zeichen. Fol. 63v
+(Joma 4:2–5:2) fehlt im Bildbestand auf archive.org; dort gibt es keine
+Bildlesung.
+Die Abkürzung ר׳ (רבי) trägt in diesen Fassungen durchgehend Segol. Das ist eine
+vom Prüfer bestätigte redaktionelle Regel: Alle 44 Entscheidungen am Bild zu
+dieser Abkürzung ergaben Segol. Ebenso bleiben die Endbuchstaben ם ן ף ץ und ה am Wortende nach einer redaktionellen Regel ohne Vokal (decidedBy „rule“); der Prüfer hat sie nach einer Stichprobe von Bildentscheidungen ohne Gegenbeispiel bestätigt. Die Abkürzungen חכמ׳ und וחכמ׳ (sowie die Kurzformen חכ׳ / וחכ׳) sind nach derselben Art von Regel als חֲכָמ׳ / וַחֲכָמ׳ vokalisiert, entsprechend den Bildentscheidungen des Prüfers (je eine Ausnahme bei ו und כ bleibt erhalten). Weitere Regeln dieser Art: אמ׳ / ואמ׳ als אָמַ׳, אומ׳ / ואומ׳ als (וְ)אוֹמֵ׳, und ein Cholem, das am Buchstaben vor einem ו gelesen wurde, steht auf Anweisung des Prüfers auf dem ו (Cholem male). Sechzehn häufige Wörter (z. B. יהושע, עקיבה, אבל, הרי, אין, אפילו, גמליא׳, שנ׳) sind an den noch offenen Stellen einheitlich vokalisiert, wo alle bisherigen Entscheidungen bis auf höchstens eine Ausnahme übereinstimmten. Die End- bzw. Lesebuchstaben von על, את, אלא, עליה, חייב, אין, מפני und עד bleiben nach Regel ohne Vokal, nachdem eine Stichprobe des Prüfers von 48 Stellen durchweg keinen Vokal zeigte. Ein Patach, den das Bild kurz vor einem ח oder ע am Wortende zeigt, gilt als übereinstimmend mit der Vergleichsausgabe, wenn diese dort ein Patach furtivum unter dem Kehllaut hat; er wird unter den Kehllaut gesetzt. Für Wörter, die bei der früheren Übertragung nicht zugeordnet werden konnten (abweichende Schreibung oder Worttrennung in der Handschrift), dient als Vergleich eine buchstabengenaue Zuordnung zum vom Prüfer gelieferten Accordance-Text; dort wird eine automatische Lesung nur übernommen, wenn auch der Bildklassifikator übereinstimmt (739 Stellen). Der Accordance-Text selbst liegt nicht in diesem Repository. Cholem und Schurek, nach denen der erste Detektor nicht suchte (er prüfte nur unter den Buchstaben), stammen aus einem zweiten Detektor für Punkte über dem Buchstaben und im ו; sie sind nur übernommen, wo der Vergleichstext dasselbe Zeichen auf demselben Buchstaben hat (8.394 Cholem, 4.632 Schurek; dotDetector: true).
+
+Weitere 1.549 Stellen in Seraim und Moed stammen von einem Bildklassifikator, der an den
+Entscheidungen des Prüfers trainiert wurde. Sie sind nur übernommen, wo die
+Vergleichsausgabe denselben Vokal auf demselben Buchstaben hat (decidedBy „model“;
+bei Patach und Qamats in der Kreuzvalidierung etwa 98–99 % richtig; Schwa, Segol, Chatef-Patach und Chiriq wurden nach einer Stichprobe des Prüfers von 44 Stellen ohne Fehler übernommen, Zere und „ohne Vokal“ nicht).
+
+## Kaufmann A50: Befund der Handschrift am Wort
+
+In den Kaufmann-Fassungen auf Grundlage der Digital Mishnah (Punktierung nach
+den Bildern, nach Be’eri, diplomatisches Gerüst) sind Wörter mit einem Eintrag
+in der Transkription dezent eingefärbt; die Wortkarte nennt ihn: Korrekturen
+und Nachträge mit Ort und Hand (die zweite Hand der Kaufmann-Handschrift ist der
+Punktator), vom Punktator vorausgesetzte Buchstaben, getilgte Buchstaben,
+Abkürzungen mit Auflösung, Zeilenfüller (keine Wörter), Beschädigungen, Lücken,
+unsichere Lesungen, Anmerkungen der Bearbeiter (englisch, wie transkribiert),
+Ligaturen und andere Buchstabenformen, Freiräume und Zahlzeichen. Im Lesetext
+steht die korrigierte Fassung. Wörter, die das TEI durch bloße Zeilenformatierung trennte (אד ם, ישרא ל),
+sind zusammengeführt (1.248 Stellen; jede gegen die Be’eri-Wortformen geprüft,
+53 bleiben Wortgrenze); Umstellungszeichen und alternative Buchstaben (ס/ם)
+stehen nur auf der Karte. Alle Vokalentscheidungen sind mit ihren Buchstaben
+umgezogen.
+Farben: braun Korrektur, grau Beschädigung, blau Abkürzung, violett Anmerkung,
+grün Schriftbefund. Dieselben Bezeichnungen stehen in den Vergleichszeilen von
+Kaufmann, Parma und Cambridge. Aufbau: `tools/mishnah/build_kaufmann_notes.cjs`.
+
+## Kaufmann A50: Interlinear-Lesefassung und Wortkarten in Seraim und Moed
+
+Die Kaufmann-Fassung mit der Punktierung nach den Handschriftenbildern ist in allen 23 Traktaten von
+Seraim und Moed die Lesezeile der Interlinear-Ansicht: Kaufmann (Digital Mishnah), Parma und Cambridge
+stehen Wort für Wort darunter. Ihre Wörter haben Wortkarten mit Safrans eigenen Bestimmungsvorschlägen
+an 39.570 von 50.884 Wortpositionen (78 %); die Moed-Bestimmungen wurden mit Safrans Regel- und
+Wörterbuch-Engine erweitert (4.395 weitere Formen). Nur Vorschläge, nicht geprüft. Aufbau:
+`tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`. Grammatikregeln nach Segal und Pérez Fernández: kein Singular auf -י mit Suffix der 3. Pl. bei Wörtern auf -ים/-ין (Segal §§71–72; PF Unit 4.4–9); Status constructus für ein artikelloses maskulines Nomen vor einem Nomen (Segal §§379–381; PF Unit 11.2–5).
+
+Ma’agarim (Historisches Wörterbuch, Akademie für die hebräische Sprache): Für 4.277 Wortstellen in Moed hat der Bearbeiter die Analyse von Ma’agarim für die Mischna nach Hs. Kaufmann an der Stelle abgefragt (`tools/mishnah-morph/maagarim-moed-evidence.json`, erzeugt mit `maagarim-evidence.py`; nur Grundform, Homonymnummer, Glosse, Stamm/Zeitform und Stellenlink). In den Ausgaben mit Bild-Punktierung bleiben Safran-Kandidaten, die mit der Grundform (und Stamm/Zeitform) übereinstimmen; andere weichen Formen, die aus der Ma’agarim-Grundform gebildet werden; Person, Genus, Numerus, Status und Vorsilben werden aus der Wortform gelesen (`tools/mishnah-morph/maagarim.cjs`). Die Wortkarte zeigt die Ma’agarim-Grundform mit Link zur Stelle. Eine Wortform, die an mindestens zwei Stellen mit demselben Ergebnis nachgeschlagen wurde, wird auch an ihren übrigen Stellen ergänzt, wenn Safran dort keinen Kandidaten hat (andere Schreibweisen werden nicht zusammengelegt, weil ו/י oft eine andere Form anzeigen). Wörter ohne Analyse werden aus Krauss, *Griechische und lateinische Lehnwörter* II, übernommen, wenn der Artikel zu diesem Stichwort genau diese Stelle zitiert (`tools/mishnah-morph/krauss-loanwords.cjs`); die Wortkarte zeigt dann die griechische Form nach Krauss.
+
+## Vokalisierte Kaufmann-Mischna
+
+**Seit 30.11.2026 nicht mehr in der Bibliothek:** Die Be’eri-Ausgabe (63 Traktate) und die Berakhot-Fassung „nach Be’eri punktiert“ werden nicht mehr angezeigt und nicht mehr mit der App ausgeliefert; bereits eingebundene Exemplare werden beim nächsten Start entfernt. Be’eri dient nur noch intern als Grundlage der Wortbestimmungen und der Wortgrenzenprüfung. Die Kaufmann-Fassungen (Bild-Punktierung, diplomatisches Gerüst) bleiben.
+
+Alle 63 Traktate (525 Kapitel, 4.192 Mischna-Abschnitte) der Ausgabe
+*Mishnah based on the Kaufmann manuscript, edited by Dan Be’eri* sind als eigene
+hebräische Offline-Fassung enthalten. Digitaltext: [Sefaria](https://www.sefaria.org/digitized-by-sefaria);
+Vorlage: [Rabbi Dan Be’eris vollständige Ausgabe](https://archive.org/details/MishnaCorrectedKaufman00WHOLE),
+**CC BY-SA 3.0** laut Lizenzangabe der Originalausgabe.
+
+Die Ausgabe beruht auf Kaufmann A50, ist aber eine bearbeitete Lesefassung mit
+Korrekturen, Ergänzungen und der üblichen Kapitel-/Mischna-Zählung; sie ist keine
+diplomatische Transkription der Handschrift. Auch das ergänzte sechste Kapitel
+von Avot gehört zum übernommenen Ausgabenbestand. Der vorhandene diplomatische
+Berakhot-Vergleich aus Digital Mishnah bleibt eine getrennte Fassung.
+
+Der Wortlaut einschließlich Vokalzeichen, Quellenmarkierungen, HTML und
+Anmerkungen wird unverändert aus den ausdrücklich benannten Sefaria-Exporten
+übernommen; keine Mischung mit `merged` und keine maschinelle Nachvokalisierung.
+Die Lizenzmetadaten wurden nach der Originalausgabe vereinheitlicht: Sefaria
+nennt bei 61 Traktaten PD, bei Ta’anit und Avot `unknown`. Diese Exportangaben
+bleiben zusätzlich im Textdokument erhalten; Safran führt die Ausgabe mit
+Namensnennung und CC BY-SA 3.0. Import, Prüfsummen und Vollständigkeitsbericht:
+`tools/kaufmann/`.
+
 ## Sefaria-Quelle und Lizenzen
 
 Griechische **Testamente der zwölf Patriarchen, Pseudo-Phokylides, 3 Baruch und acht Henoch-Zeugen**: [Online Critical Pseudepigrapha](https://github.com/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha), **CC BY 4.0**; bei den Testamenten zusätzlich griechische Wikisource **CC BY-SA 4.0**, mit Hinweis auf den vorläufigen, nicht am Druck kollationierten Stand. Stanza 1.11.0 / Stanford NLP Group liefert eine getrennt ausgelieferte automatische Analyseschicht (Perseus-Formtags, PROIEL-Lemmata) unter **CC BY-NC-SA 4.0**; passende OGA-0.2.0-Einträge behalten **CC BY-SA 4.0**. Keine Modellgewichte werden mitgeliefert. Wortformen, Fragmente, Originalzählung und Lesarten bleiben erhalten; deutsche Texte bleiben unverändert. Bibliographie, Modell-/Trainingsdatenhinweise und Änderungen: [LICENSE-PSEUDEPIGRAPHA.md](LICENSE-PSEUDEPIGRAPHA.md); Quellstände und abschnittsgenaue Abdeckung: [tools/pseudepigrapha/README.md](tools/pseudepigrapha/README.md).
@@ -63,7 +182,9 @@ Quelle und Lizenz: Original work of the Open Scriptures Hebrew Bible available a
 
 - **Levys Wörterbücher** – Jacob Levy, *Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim* (Bd. 1–4, 2. Aufl. Berlin/Wien 1924, mit den Nachträgen von Fleischer und Goldschmidt) und *Chaldäisches Wörterbuch über die Targumim* (Bd. 1–2), gemeinfrei; eigene Transkription nach den Seitenbildern in eScriptorium mit Claude (2026), Abkürzungen und Stellenangaben per Skript ausgezeichnet (`tools/levy-talmud/`, `tools/levy-targum/`). Auch als eigener Datensatz veröffentlicht: [mitkin89/levy-dictionaries](https://github.com/mitkin89/levy-dictionaries), DOI [10.5281/zenodo.24465108](https://doi.org/10.5281/zenodo.24465108) (CC BY 4.0).
 - **Krauss** – Samuel Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*, Teil II (Berlin 1899, mit Bemerkungen von Immanuel Löw) und *Talmudische Archäologie* (Bd. I–III, Leipzig 1910–1912, Digitalisate des Getty Research Institute im Internet Archive), gemeinfrei; eigene Transkription nach Seitenbildern in eScriptorium mit Claude (2026), Abkürzungen und Stellen per Skript ausgezeichnet. Auch als eigener Datensatz veröffentlicht: [mitkin89/krauss-works](https://github.com/mitkin89/krauss-works), DOI [10.5281/zenodo.24465261](https://doi.org/10.5281/zenodo.24465261) (CC BY 4.0).
+- **Löw** – Immanuel Löw, *Die Flora der Juden*, Band I: Kryptogamae, Acanthaceae–Graminaceae (Veröffentlichungen der Alexander Kohut Memorial Foundation IV, Wien und Leipzig 1926/1928) Band II: Iridaceae–Papilionaceae (ebd. Band II, 1924) Band III: Pedaliaceae–Zygophyllaceae (ebd. Band III, 1924) und Band IV: Zusammenfassung, Nachträge, Berichtigungen, Indizes (ebd. Band VI, Wien 1934; Digitalisat der Universitätsbibliothek J. C. Senckenberg, Frankfurt a. M.), gemeinfrei; eigene Transkription nach Seitenbildern in eScriptorium mit Claude (2026), nicht korrekturgelesen (unsichere Lesungen mit [?] markiert, Syrisch ungeprüft). Abkürzungen mit Auflösung beim Überfahren, Stellenangaben verlinkt; die Zitate erscheinen in „Alles zu dieser Stelle“ im Fach „Flora der Juden (Löw)“. Die Pflanzennamen-Register aus Band IV sind außerdem als Wörterbuch eingebunden („Löw, Flora der Juden – Pflanzennamen“), jeder Name mit Links auf seine Stellen in Band I–IV. Ein zweites Wörterbuch, „Löw, Flora der Juden – Pflanzen-Steckbriefe“, enthält 399 Pflanzensteckbriefe (Namen in allen Sprachen, Löws Bestimmung, Link auf den Artikel), mit Claude aus Löws Text zusammengestellt und nicht korrekturgelesen.
 - **Hamburger** – Jacob Hamburger, *Real-Encyclopädie für Bibel und Talmud* (Abtheilung I, 2. Aufl. 1884; Abtheilung II, 1883; Supplementbände I–VI, 1886–1901), gemeinfrei; eigene Transkription nach den BSB-Digitalisaten (Supplementbände V–VI aus dem Internet Archive) in eScriptorium mit Claude (2026), Abkürzungen und Stellen per Skript ausgezeichnet. Auch als eigener Datensatz veröffentlicht: [mitkin89/hamburger-realencyclopaedie](https://github.com/mitkin89/hamburger-realencyclopaedie), DOI [10.5281/zenodo.24465434](https://doi.org/10.5281/zenodo.24465434) (CC BY 4.0).
+- **Hoffmann, Wortklärungen** – Fußnoten aus David Hoffmanns deutscher Mischna-Übersetzung (*Mischnajot mit deutscher Übersetzung und Erklärung*, Berlin 1887–1933), gemeinfrei; Seder Seraim, von Sefaria; die Fußnoten, die ein hebräisches Stichwort erklären, werden mit `tools/mishnah-commentary/build-hoffmann-glosses.cjs` herausgezogen und als kleines Wörterbuch mitgeliefert.
 - **Deutsche Talmudübersetzungen** – Lazarus Goldschmidts vollständige Übersetzung des Babylonischen Talmud (Berlin 1929–1936; gemeinfrei, 2021 für Sefaria digitalisiert) und die Übersetzungen des 19. Jahrhunderts von Pinner (1842), Sammter (1876), Rawicz (1883–1908) und Straschun (1883), gemeinfrei; die Texte des 19. Jahrhunderts sind eigene Transkriptionen nach Seitenbildern mit Claude (2026). Auch als eigener Datensatz veröffentlicht: [mitkin89/german-talmud-translations](https://github.com/mitkin89/german-talmud-translations), DOI [10.5281/zenodo.24466136](https://doi.org/10.5281/zenodo.24466136) (Goldschmidt CC0, sonst CC BY 4.0).
 - **Mendelssohn** – Moses Mendelssohns Pentateuch: Biur und Taitsch (*Netiwot ha-Schalom*, Wien 1795) und die deutsche Übersetzung in lateinischer Schrift (Dessau 1815), gemeinfrei; eigene Transkription nach Seitenbildern in eScriptorium mit Claude (2026), mit Wortzuordnung des Dessauer Textes. Auch als eigener Datensatz veröffentlicht: [mitkin89/mendelssohn-pentateuch](https://github.com/mitkin89/mendelssohn-pentateuch), DOI [10.5281/zenodo.24466528](https://doi.org/10.5281/zenodo.24466528) (CC BY 4.0).
 
@@ -93,3 +214,5 @@ Die Oberfläche gibt es auf Deutsch, Englisch und Hebräisch (Menü ⋯ → Spra
 ## Lizenz dieses Projekts
 
 Der Quellcode dieser App steht unter der [MIT-Lizenz](../LICENSE).
+
+Mischna–Tosefta-Parallelen (alle Traktate außer der geprüften Berakhot-Pilotfassung): Verknüpfungen aus Digital Mishnah `standoff/mtalignment` (umd-mith/mishnah-data, Commit 39389be, CC BY 4.0; 7.837 Verknüpfungen), auf die Kaufmann-Wörter gelegt und automatisch in der gemeinfreien Tosefta (mechon-mamre über Sefaria, `tools/mishnah/sources/tosefta-public-domain-all.json.gz`) gesucht; 7.722 Stellen gefunden, mit Übereinstimmungswert und hervorgehobenen Wörtern. Erzeugt mit `tools/mishnah/build_tosefta.py`; kein Referenztext von Digital Mishnah wird weitergegeben.
